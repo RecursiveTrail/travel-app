@@ -1,0 +1,253 @@
+@import "./styles/tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--ink);
+  background:
+    radial-gradient(120% 80% at 10% -10%, #fff8e6 0%, transparent 55%),
+    radial-gradient(90% 60% at 100% 0%, #cfe3d6 0%, transparent 50%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.reels-mode {
+  background: var(--reel-bg);
+  color: var(--reel-fg);
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.app-shell {
+  min-height: 100dvh;
+  padding-bottom: calc(var(--nav-h) + var(--safe-bottom));
+}
+
+.app-shell.reels {
+  padding-bottom: 0;
+}
+
+.page {
+  width: min(100%, var(--max));
+  margin: 0 auto;
+  padding: 1.25rem 1.1rem 1.5rem;
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: var(--tap);
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: var(--surface);
+  color: var(--accent);
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--reel-fg);
+  box-shadow: inset 0 0 0 2px rgba(247, 255, 249, 0.35);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.field label {
+  font-size: 0.95rem;
+  color: var(--ink-muted);
+}
+
+.field input,
+.field select,
+.field textarea {
+  min-height: var(--tap);
+  padding: 0.7rem 0.9rem;
+  border: 2px solid #c5d6cb;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.field textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.field-error {
+  color: var(--danger);
+  font-size: 0.85rem;
+  min-height: 1.1em;
+}
+
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  height: 0;
+  width: 0;
+  overflow: hidden;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  min-height: 44px;
+  padding: 0.45rem 0.9rem;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  background: rgba(255, 255, 255, 0.12);
+  color: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.chip.active {
+  border-color: var(--accent-2);
+  background: rgba(232, 163, 23, 0.18);
+}
+
+.list-row {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #c5d6cb;
+}
+
+.list-row a {
+  color: var(--accent);
+  font-weight: 700;
+  word-break: break-all;
+}
+
+.muted {
+  color: var(--ink-muted);
+}
+
+.success-pulse {
+  animation: pulse 1.2s ease;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.25rem;
+  padding: 0.4rem 0.5rem calc(0.4rem + var(--safe-bottom));
+  background: rgba(243, 247, 244, 0.94);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid #c5d6cb;
+}
+
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  text-decoration: none;
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  border-radius: 12px;
+}
+
+.bottom-nav a.active {
+  color: var(--accent);
+  background: rgba(47, 111, 78, 0.1);
+}
+
+.bottom-nav.reels-nav {
+  background: rgba(15, 31, 24, 0.88);
+  border-top-color: rgba(247, 255, 249, 0.12);
+}
+
+.bottom-nav.reels-nav a {
+  color: rgba(247, 255, 249, 0.65);
+}
+
+.bottom-nav.reels-nav a.active {
+  color: var(--accent-2);
+  background: rgba(232, 163, 23, 0.16);
+}

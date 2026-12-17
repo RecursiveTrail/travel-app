@@ -1,0 +1,19 @@
+:root {
+  --bg: #f3f7f4;
+  --bg-deep: #dce8e0;
+  --surface: #ffffff;
+  --ink: #1a2e24;
+  --ink-muted: #4a6356;
+  --accent: #2f6f4e;
+  --accent-2: #e8a317;
+  --danger: #b33a3a;
+  --reel-bg: #0f1f18;
+  --reel-fg: #f7fff9;
+  --radius: 16px;
+  --max: 480px;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+  --tap: 52px;
+  --nav-h: 64px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}

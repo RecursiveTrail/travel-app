@@ -1,0 +1,27 @@
+{
+  "name": "travel-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "catalog:count": "node -e \"const c=require('./src/data/catalog.json'); console.log(c.length)\""
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.5.2",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^6.3.5"
+  }
+}
