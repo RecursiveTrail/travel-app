@@ -2,7 +2,7 @@
 
 Mobile-first static app for road-trip **place logging** and toddler **animal reels**.
 
-- **Live (GitHub Pages):** https://recursivetrail.github.io/travel-app/
+- **Live (GitHub Pages):** https://recursivetrail.com/travel-app/ (also `https://recursivetrail.github.io/travel-app/` → redirects)
 - **Stack:** Vite + React + TypeScript
 - **Brand / tokens:** `docs/design/DESIGN.md`
 - **Requirements:** `docs/specs/2026-12-18-travel-app-requirements.md`
