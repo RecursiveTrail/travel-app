@@ -124,8 +124,36 @@ const ARTICLES = {
 /** Commons search terms for --search (scientific names match xeno-canto mirrors). */
 const SEARCH_TERMS = {
   panda: ['Ailuropoda melanoleuca', 'giant panda'],
-  koala: ['Phascolarctos cinereus', 'koala bellow', 'koala call'],
-  kangaroo: ['Macropus', 'kangaroo'],
+  koala: ['Phascolarctos cinereus', 'koala bellow', 'koala grunt', 'koala sound', 'koala bellowing', 'Phascolarctos'],
+  kangaroo: ['Macropus giganteus', 'Osphranter rufus', 'kangaroo sound', 'wallaby'],
+  rabbit: ['Oryctolagus cuniculus', 'rabbit squeal'],
+  hedgehog: ['Erinaceus europaeus', 'hedgehog'],
+  hippo: ['Hippopotamus amphibius', 'hippopotamus', 'hippo', 'hippopotamus grunt', 'hippo honk', 'Hippopotamus vocalization'],
+  rhino: ['rhinoceros', 'Ceratotherium simum', 'Diceros bicornis'],
+  camel: ['Camelus dromedarius', 'camel', 'Camelus bactrianus'],
+  goat: ['Capra hircus', 'goat bleat', 'goat'],
+  mouse: ['Mus musculus', 'mouse squeak'],
+  hamster: ['hamster', 'Mesocricetus auratus'],
+  otter: ['Lutra lutra', 'otter', 'Enhydra lutris', 'Pteronura brasiliensis', 'otter call', 'Aonyx'],
+  dolphin: ['Tursiops truncatus', 'dolphin whistle', 'dolphin'],
+  cheetah: ['Acinonyx jubatus', 'cheetah'],
+  leopard: ['Panthera pardus', 'leopard', 'leopard sawing', 'leopard call', 'leopard growl'],
+  jaguar: ['Panthera onca', 'jaguar roar'],
+  elephant: ['Elephas maximus', 'Loxodonta africana', 'elephant trumpet', 'elephant trumpeting', 'elephant call'],
+  peacock: ['Pavo cristatus', 'peacock call', 'peafowl'],
+  stork: ['Ciconia ciconia', 'stork clattering', 'Mycteria leucocephala'],
+  macaw: ['Ara macao', 'Ara ararauna', 'macaw'],
+  albatross: ['Phoebastria immutabilis', 'Diomedea', 'albatross', 'albatross call', 'Thalassarche', 'Phoebastria'],
+  ostrich: ['Struthio camelus', 'ostrich', 'ostrich booming', 'Struthio'],
+  emu: ['Dromaius novaehollandiae', 'emu'],
+  bear: ['Ursus arctos', 'bear growl', 'Melursus ursinus'],
+  buffalo: ['Bubalus bubalis', 'water buffalo', 'water buffalo call', 'buffalo grunt', 'carabao', 'Bubalus'],
+  whale: ['Megaptera novaeangliae song', 'humpback whale song', 'Orcinus orca calls'],
+  crocodile: ['Crocodylus', 'crocodile', 'Gavialis'],
+  penguin: ['Spheniscus demersus', 'Spheniscus', 'penguin call'],
+  mouse: ['Apodemus', 'mouse squeaking'],
+  vulture: ['Gyps fulvus', 'vulture'],
+  pelican: ['Pelecanus', 'pelican call'],
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -265,7 +293,7 @@ async function download(url, dest) {
 
 /** Commons full-text search via the core REST API (works where commons.wikimedia.org is blocked). */
 async function searchCommons(term) {
-  const q = new URLSearchParams({ q: `${term} filetype:audio`, limit: '20' })
+  const q = new URLSearchParams({ q: `${term} filetype:audio`, limit: '50' })
   const j = await getJson(`https://api.wikimedia.org/core/v1/commons/search/page?${q}`)
   return (j?.pages ?? []).map((p) => p.title.replace(/^File:/, ''))
 }

@@ -3,10 +3,172 @@
     "id": "lion",
     "file": "sounds/lion.mp3",
     "source": "Wikimedia Commons",
-    "author": "Jonathan Growcott, Alex Lobora, Andrew Markham, Charlotte E. Searle, Johan Wahlström, Matthew Wijers, Benno I. Simmons",
-    "license": "CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Lionroar.wav",
-    "title": "Lionroar.wav"
+    "author": "த*உழவன்",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg",
+    "title": "Lion raring-sound1TamilNadu178.ogg"
+  },
+  {
+    "id": "tiger",
+    "file": "sounds/tiger.mp3",
+    "source": "Wikimedia Commons",
+    "author": "schots",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:439280_schots_angry-tiger.wav",
+    "title": "439280 schots angry-tiger.wav"
+  },
+  {
+    "id": "elephant",
+    "file": "sounds/elephant.mp3",
+    "source": "Wikimedia Commons",
+    "author": "தகவலுழவன்",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg",
+    "title": "Elephant voice - trumpeting.ogg"
+  },
+  {
+    "id": "giraffe",
+    "file": "sounds/giraffe.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Anton Baotic, Florian Sicks and Angela S. Stoeger",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Giraffe_snort.oga",
+    "title": "Giraffe snort.oga"
+  },
+  {
+    "id": "zebra",
+    "file": "sounds/zebra.mp3",
+    "source": "Wikimedia Commons",
+    "author": "DiegoC472",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gr%C3%A9vys_zebra_(Sound_Effects).ogg",
+    "title": "Grévys zebra (Sound Effects).ogg"
+  },
+  {
+    "id": "monkey",
+    "file": "sounds/monkey.mp3",
+    "source": "Wikimedia Commons",
+    "author": "David O'Hara",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Howler_monkey.ogg",
+    "title": "Howler monkey.ogg"
+  },
+  {
+    "id": "panda",
+    "file": "sounds/panda.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Myself",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Giant_panda_twittering.ogg",
+    "title": "Giant panda twittering.ogg"
+  },
+  {
+    "id": "bear",
+    "file": "sounds/bear.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Shizhao",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bear_growl.ogg",
+    "title": "Bear growl.ogg"
+  },
+  {
+    "id": "wolf",
+    "file": "sounds/wolf.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Unknown",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg",
+    "title": "Wolf howls.ogg"
+  },
+  {
+    "id": "fox",
+    "file": "sounds/fox.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Livlandfahrer",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:FuchsSchreit.mp3",
+    "title": "FuchsSchreit.mp3"
+  },
+  {
+    "id": "deer",
+    "file": "sounds/deer.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jugrü",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hirsch_roehrt.ogg",
+    "title": "Hirsch roehrt.ogg"
+  },
+  {
+    "id": "squirrel",
+    "file": "sounds/squirrel.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Subhashish Panigrahi",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_three-striped_palm_squirrel_(Funambulus_palmarum)_chirping_16January2015.oga",
+    "title": "A three-striped palm squirrel (Funambulus palmarum) chirping 16January2015.oga"
+  },
+  {
+    "id": "camel",
+    "file": "sounds/camel.mp3",
+    "source": "Wikimedia Commons",
+    "author": "J.P Longre. S. Mercier. M.Harry. P. Louisons. C. Ferry. G. Muys. K. Lens. B. Picard. V. Sandrilli. H. Van Hoeven. L. Rodriguez. B. Couderc",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cri_du_chameau.ogg",
+    "title": "Cri du chameau.ogg"
+  },
+  {
+    "id": "horse",
+    "file": "sounds/horse.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Beeld en Geluid",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Het_hinniken_van_een_paard_-_SoundCloud_-_Beeld_en_Geluid.ogg",
+    "title": "Het hinniken van een paard - SoundCloud - Beeld en Geluid.ogg"
+  },
+  {
+    "id": "donkey",
+    "file": "sounds/donkey.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Neumann C, Agil M, Widdig A, Engelhardt A",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Personality-of-Wild-Male-Crested-Macaques-(Macaca-nigra)-pone.0069383.s002.oga",
+    "title": "Personality-of-Wild-Male-Crested-Macaques-(Macaca-nigra)-pone.0069383.s002.oga"
+  },
+  {
+    "id": "cow",
+    "file": "sounds/cow.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Secretlondon",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mudchute_cow_1.ogg",
+    "title": "Mudchute cow 1.ogg"
+  },
+  {
+    "id": "goat",
+    "file": "sounds/goat.mp3",
+    "source": "Wikimedia Commons",
+    "author": "stephan",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Herd_of_goats_bleating.ogg",
+    "title": "Herd of goats bleating.ogg"
+  },
+  {
+    "id": "sheep",
+    "file": "sounds/sheep.mp3",
+    "source": "Wikimedia Commons",
+    "author": "earthcalling",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg",
+    "title": "Sheep bleating.ogg"
+  },
+  {
+    "id": "pig",
+    "file": "sounds/pig.mp3",
+    "source": "Wikimedia Commons",
+    "author": "erdie",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pig_grunt_-_Erdie.ogg",
+    "title": "Pig grunt - Erdie.ogg"
   },
   {
     "id": "dog",
@@ -16,5 +178,437 @@
     "license": "CC BY-SA 3.0",
     "url": "https://commons.wikimedia.org/wiki/File:Barking_of_a_dog_2.ogg",
     "title": "Barking of a dog 2.ogg"
+  },
+  {
+    "id": "cat",
+    "file": "sounds/cat.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jeanot",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus.ogg",
+    "title": "Felis silvestris catus.ogg"
+  },
+  {
+    "id": "seal",
+    "file": "sounds/seal.mp3",
+    "source": "Wikimedia Commons",
+    "author": "This illustration is part of Matthieu Weber's travels. If you see a media on his website that you're eager to see on Wikimedia Commons, send an e-mail to the author, he will upload it if possible.",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Phoque_weddell_et_petit.ogv",
+    "title": "Phoque weddell et petit.ogg"
+  },
+  {
+    "id": "dolphin",
+    "file": "sounds/dolphin.mp3",
+    "source": "Wikimedia Commons",
+    "author": "The user Felix.Blume https://freesound.org/people/felix.blume/",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:161691_felixblume_dolphin-screaming-underwater-in-caribbean-sea-mexico.wav",
+    "title": "161691 felixblume dolphin-screaming-underwater-in-caribbean-sea-mexico.wav"
+  },
+  {
+    "id": "whale",
+    "file": "sounds/whale.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Garland E, Gedamke J, Rekdahl M, Noad M, Garrigue C, Gales N",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Humpback-Whale-Song-on-the-Southern-Ocean-Feeding-Grounds-Implications-for-Cultural-Transmission-pone.0079422.s003.oga",
+    "title": "Humpback-Whale-Song-on-the-Southern-Ocean-Feeding-Grounds-Implications-for-Cultural-Transmission-pone.0079422.s003.oga"
+  },
+  {
+    "id": "frog",
+    "file": "sounds/frog.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Gilles San Martin",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rana_temporaria_120329-015849.ogg",
+    "title": "Rana temporaria 120329-015849.ogg"
+  },
+  {
+    "id": "crocodile",
+    "file": "sounds/crocodile.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Borisblue",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Alligatorbellowedit.ogg",
+    "title": "Alligatorbellowedit.ogg"
+  },
+  {
+    "id": "snake",
+    "file": "sounds/snake.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Unknown",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg",
+    "title": "Rattlesnake.ogg"
+  },
+  {
+    "id": "penguin",
+    "file": "sounds/penguin.mp3",
+    "source": "Wikimedia Commons",
+    "author": "This illustration is part of Matthieu Weber's travels. If you see a media on his website that you're eager to see on Wikimedia Commons, send an e-mail to the author, he will upload it if possible.",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Manchotiere_hiver.ogv",
+    "title": "Manchotiere hiver.ogg"
+  },
+  {
+    "id": "cheetah",
+    "file": "sounds/cheetah.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Smirnova D, Volodin I, Demina T, Volodina E",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Acoustic-Structure-and-Contextual-Use-of-Calls-by-Captive-Male-and-Female-Cheetahs-(Acinonyx-pone.0158546.s001.oga",
+    "title": "Acoustic-Structure-and-Contextual-Use-of-Calls-by-Captive-Male-and-Female-Cheetahs-(Acinonyx-pone.0158546.s001.oga"
+  },
+  {
+    "id": "jaguar",
+    "file": "sounds/jaguar.mp3",
+    "source": "Wikimedia Commons",
+    "author": "About Zoos",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jaguar_saw.flac",
+    "title": "Jaguar saw.flac"
+  },
+  {
+    "id": "eagle",
+    "file": "sounds/eagle.mp3",
+    "source": "Wikimedia Commons",
+    "author": "National Park Service",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_Yellowstone_National_Park.ogg",
+    "title": "Bald Eagle Yellowstone National Park.ogg"
+  },
+  {
+    "id": "owl",
+    "file": "sounds/owl.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Unknown",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tawny_Owl_(Strix_aluco)_(W1CDR0001519_BD8).ogg",
+    "title": "Tawny Owl (Strix aluco) (W1CDR0001519 BD8).ogg"
+  },
+  {
+    "id": "parrot",
+    "file": "sounds/parrot.mp3",
+    "source": "Wikimedia Commons",
+    "author": "own source",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Halsbandsittich.ogg",
+    "title": "Halsbandsittich.ogg"
+  },
+  {
+    "id": "peacock",
+    "file": "sounds/peacock.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Ke4roh",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Pavo_cristatus_(call).ogg",
+    "title": "Pavo cristatus (call).ogg"
+  },
+  {
+    "id": "sparrow",
+    "file": "sounds/sparrow.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Gypsypkd",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:House_Sparrow.ogg",
+    "title": "House Sparrow.ogg"
+  },
+  {
+    "id": "crow",
+    "file": "sounds/crow.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Sander Pieterse",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:XC24828_-_Zwarte_Kraai_-_Corvus_corone.ogg",
+    "title": "XC24828 - Zwarte Kraai - Corvus corone.ogg"
+  },
+  {
+    "id": "pigeon",
+    "file": "sounds/pigeon.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Marie-Lan Taÿ Pamart",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Columba_livia_-_Rock_Dove_XC539061.mp3",
+    "title": "Columba livia - Rock Dove XC539061.mp3"
+  },
+  {
+    "id": "duck",
+    "file": "sounds/duck.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jonathon Jongsma",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_-_Mallard_-_XC112828.ogg",
+    "title": "Anas platyrhynchos - Mallard - XC112828.ogg"
+  },
+  {
+    "id": "swan",
+    "file": "sounds/swan.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Hannu",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Cygnus_columbianus,_2012-04.ogg",
+    "title": "Cygnus columbianus, 2012-04.ogg"
+  },
+  {
+    "id": "goose",
+    "file": "sounds/goose.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Vulcano",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Oca_Vulgar.ogg",
+    "title": "Oca Vulgar.ogg"
+  },
+  {
+    "id": "hen",
+    "file": "sounds/hen.mp3",
+    "source": "Wikimedia Commons",
+    "author": "alys",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Chickens_demanding_food.ogg",
+    "title": "Chickens demanding food.ogg"
+  },
+  {
+    "id": "rooster",
+    "file": "sounds/rooster.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Yosef Ben Melamed",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kukuriku.flac",
+    "title": "Kukuriku.flac"
+  },
+  {
+    "id": "flamingo",
+    "file": "sounds/flamingo.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Olaf Oliviero Riemer",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus_(Rosaflamingo_-_Greater_Flamingo)_%E2%80%94_Weltvogelpark_Walsrode_2013.ogg",
+    "title": "Phoenicopterus roseus (Rosaflamingo - Greater Flamingo) — Weltvogelpark Walsrode 2013.ogg"
+  },
+  {
+    "id": "pelican",
+    "file": "sounds/pelican.mp3",
+    "source": "Wikimedia Commons",
+    "author": "U.S. Fish and Wildlife Service",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Baby_pelican.ogg",
+    "title": "Baby pelican.ogg"
+  },
+  {
+    "id": "crane",
+    "file": "sounds/crane.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Wikimalte",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grus_grus_hunneberget.ogg",
+    "title": "Grus grus hunneberget.ogg"
+  },
+  {
+    "id": "stork",
+    "file": "sounds/stork.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jugrü",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Klapperstorch.ogg",
+    "title": "Klapperstorch.ogg"
+  },
+  {
+    "id": "heron",
+    "file": "sounds/heron.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Benoît Van Hecke",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_-_Grey_Heron_XC531166.mp3",
+    "title": "Ardea cinerea - Grey Heron XC531166.mp3"
+  },
+  {
+    "id": "kingfisher",
+    "file": "sounds/kingfisher.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Shajiarikkad",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:W.B.Kingfisher.ogg",
+    "title": "W.B.Kingfisher.ogg"
+  },
+  {
+    "id": "woodpecker",
+    "file": "sounds/woodpecker.mp3",
+    "source": "Wikimedia Commons",
+    "author": "T.Voekler",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Great_Spotted_Woodpecker_drum.ogg",
+    "title": "Great Spotted Woodpecker drum.ogg"
+  },
+  {
+    "id": "hummingbird",
+    "file": "sounds/hummingbird.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jonathon Jongsma",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Calypte_anna_-_Anna%27s_Hummingbird_-_XC109852.ogg",
+    "title": "Calypte anna - Anna's Hummingbird - XC109852.ogg"
+  },
+  {
+    "id": "toucan",
+    "file": "sounds/toucan.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Fabrício Grigolin",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Toco_Toucan_call_(Ramphastos_toco).ogg",
+    "title": "Toco Toucan call (Ramphastos toco).ogg"
+  },
+  {
+    "id": "macaw",
+    "file": "sounds/macaw.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Niels Krabbe",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ara_militaris_-_Military_Macaw_XC250486.mp3",
+    "title": "Ara militaris - Military Macaw XC250486.mp3"
+  },
+  {
+    "id": "cockatoo",
+    "file": "sounds/cockatoo.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Hughesdarren",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pinkandgreygalahsroosting.ogg",
+    "title": "Pinkandgreygalahsroosting.ogg"
+  },
+  {
+    "id": "canary",
+    "file": "sounds/canary.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Markowitz J, Ivie E, Kligler L, Gardner T",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Long-range-Order-in-Canary-Song-pcbi.1003052.s002.oga",
+    "title": "Long-range-Order-in-Canary-Song-pcbi.1003052.s002.oga"
+  },
+  {
+    "id": "robin",
+    "file": "sounds/robin.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Unknown",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:European_Robin_(Erithacus_rubecula)_(W1CDR0001425_BD16).ogg",
+    "title": "European Robin (Erithacus rubecula) (W1CDR0001425 BD16).ogg"
+  },
+  {
+    "id": "bluejay",
+    "file": "sounds/bluejay.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jonathon Jongsma",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cyanocitta_cristata_-_Blue_Jay_-_XC109601.ogg",
+    "title": "Cyanocitta cristata - Blue Jay - XC109601.ogg"
+  },
+  {
+    "id": "cardinal",
+    "file": "sounds/cardinal.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jonathon Jongsma",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cardinalis_cardinalis_cardinalis_-_Northern_Cardinal_-_XC71726.ogg",
+    "title": "Cardinalis cardinalis cardinalis - Northern Cardinal - XC71726.ogg"
+  },
+  {
+    "id": "dove",
+    "file": "sounds/dove.mp3",
+    "source": "Wikimedia Commons",
+    "author": "L. Shyamal",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:S-senegalensis.ogg",
+    "title": "S-senegalensis.ogg"
+  },
+  {
+    "id": "seagull",
+    "file": "sounds/seagull.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Unknown",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Black-headed_Gulls_(Larus_ridibundus)_(W1CDR0001402_BD19).ogg",
+    "title": "Black-headed Gulls (Larus ridibundus) (W1CDR0001402 BD19).ogg"
+  },
+  {
+    "id": "emu",
+    "file": "sounds/emu.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Lütgens, Hans",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_Lue0043_03.wav",
+    "title": "Dromaius novaehollandiae Lue0043 03.wav"
+  },
+  {
+    "id": "kiwi",
+    "file": "sounds/kiwi.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Department of Conservation",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kiwi_Female_North_Island_brown_kiwi_song.ogg",
+    "title": "Kiwi Female North Island brown kiwi song.ogg"
+  },
+  {
+    "id": "falcon",
+    "file": "sounds/falcon.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Sternanita3",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Halc%C3%B3n_peregrino.ogg",
+    "title": "Halcón peregrino.ogg"
+  },
+  {
+    "id": "hawk",
+    "file": "sounds/hawk.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Steven Wilson",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Accipiter_nisus.ogg",
+    "title": "Accipiter nisus.ogg"
+  },
+  {
+    "id": "vulture",
+    "file": "sounds/vulture.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Thomas SIGNEAU",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Buitre_leonado_(Gyps_fulvus).wav",
+    "title": "Buitre leonado (Gyps fulvus).wav"
+  },
+  {
+    "id": "magpie",
+    "file": "sounds/magpie.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Oona Räisänen (Mysid)",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Pica_pica.ogg",
+    "title": "Pica pica.ogg"
+  },
+  {
+    "id": "raven",
+    "file": "sounds/raven.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jonathon Jongsma",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Corvus_corax_-_Northern_Raven_-_XC110257,_noisefiltered-cropped.oga",
+    "title": "Corvus corax - Northern Raven - XC110257, noisefiltered-cropped.oga"
+  },
+  {
+    "id": "starling",
+    "file": "sounds/starling.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Vladimir Yu. Arkhipov, Arkhivov",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris.ogg",
+    "title": "Sturnus vulgaris.ogg"
+  },
+  {
+    "id": "myna",
+    "file": "sounds/myna.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Sudipto Roy",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Acridotheres_tristis_-_Common_Myna_XC129571.ogg",
+    "title": "Acridotheres tristis - Common Myna XC129571.ogg"
   }
 ]

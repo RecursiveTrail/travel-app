@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 /**
  * Rank tagged trial clips per subject (AudioSet tags in scripts/.sound-cache/trials/tags.json,
- * produced by an AST classifier) and print proposals for manual review.
+ * produced by scripts/tag-sounds.py) and print proposals for manual review.
+ *
+ * Pipeline: fetch-sounds.mjs → build-sounds.mjs --trial → tag-sounds.py → propose-sounds.mjs →
+ * edit sound-picks.json by hand → build-sounds.mjs --spectro → tag-sounds.py --final
  *
  *   node scripts/propose-sounds.mjs [ids...]          # table of ranked candidates
  *   node scripts/propose-sounds.mjs --write [ids...]  # also merge top picks into sound-picks.json (keeps manual picks)

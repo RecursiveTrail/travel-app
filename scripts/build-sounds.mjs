@@ -4,7 +4,7 @@
  * write src/data/sounds.json (attribution) + docs/qa/sound-coverage.md.
  *
  * Picks live in scripts/sound-picks.json:
- *   { "<id>": { "file": "<Commons file name>", "start"?: sec, "dur"?: sec, "note"?: "..." } }
+ *   { "<id>": { "file": "<Commons file name>", "start"?: sec, "dur"?: sec, "lowpass"?: Hz, "note"?: "..." } }
  * Without start, the loudest window of `dur` (default 4s, clamped 2–5s) is used.
  *
  *   node scripts/build-sounds.mjs           # build all picks
@@ -40,7 +40,8 @@ const SPECTRO = args.includes('--spectro')
 const only = args.filter((a) => !a.startsWith('--'))
 
 const TARGET_LUFS = -16
-const TRUE_PEAK = -3
+const LIMIT = 0.7 // ≈ −3 dBFS
+const MAX_GAIN_DB = 30
 const FADE = 0.05
 const SR = 8000
 
@@ -90,12 +91,6 @@ function loudestStart(src, dur) {
   return { start: Math.max(0, bestI / 20 - 0.1), dur, total }
 }
 
-function measure(argvIn, filters) {
-  const err = stderrOf([...argvIn, '-af', `${filters}loudnorm=I=${TARGET_LUFS}:TP=${TRUE_PEAK}:LRA=11:print_format=json`, '-f', 'null', '-'])
-  const m = err.slice(err.lastIndexOf('{'))
-  return JSON.parse(m.slice(0, m.indexOf('}') + 1))
-}
-
 function finalLoudness(file) {
   const err = stderrOf(['-i', file, '-af', 'ebur128=peak=true', '-f', 'null', '-'])
   const summary = err.slice(err.lastIndexOf('Summary:'))
@@ -104,19 +99,30 @@ function finalLoudness(file) {
   return { lufs: I, peakDb: peak }
 }
 
-/** Trim → mono → loudness-normalize → limit → 50ms fades → 96k mp3. Clips under 2s are padded with silence. */
+/**
+ * Trim → mono → gain to −16 LUFS → peak limiter (−3 dBFS) → 50ms fades → 96k mp3.
+ * Clips under 2s are padded with silence. Gain is corrected iteratively because the
+ * limiter pulls peaky sounds (snorts, drums) below target on the first pass.
+ */
 export function encodeClip(src, p, out) {
   const want = Math.min(5, Math.max(2, p.dur ?? 4))
   const win = p.start != null ? { start: p.start, dur: want } : loudestStart(src, want)
-  const inArgs = ['-ss', win.start.toFixed(2), '-t', win.dur.toFixed(2), '-i', src]
   const mono = Number(probe(src, 'stream=channels')) >= 2 ? 'pan=mono|c0=0.5*c0+0.5*c1,' : ''
-  const head = `aresample=44100,${mono}highpass=f=70,`
-  const m = measure(inArgs, head)
-  const ln = `loudnorm=I=${TARGET_LUFS}:TP=${TRUE_PEAK}:LRA=11:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true`
-  const pad = win.dur < 2 ? `,apad=whole_dur=2.5` : ''
-  const af = `${head}${ln},alimiter=limit=0.7:level=false,aresample=44100,afade=t=in:d=${FADE},areverse,afade=t=in:d=${FADE},areverse${pad}`
-  ff(['-y', ...inArgs, '-af', af, '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '96k', out])
-  const loud = finalLoudness(out)
+  const tmp = `${out}.wav`
+  ff(['-y', '-ss', win.start.toFixed(2), '-t', win.dur.toFixed(2), '-i', src, '-af', `aresample=44100,${mono}highpass=f=70${p.lowpass ? `,lowpass=f=${p.lowpass}` : ''}`, '-ac', '1', tmp])
+  const pad = win.dur < 2 ? ',apad=whole_dur=2.5' : ''
+  let gain = TARGET_LUFS - finalLoudness(tmp).lufs
+  let loud
+  for (let i = 0; i < 4; i++) {
+    gain = Math.min(MAX_GAIN_DB, gain)
+    const af = `volume=${gain.toFixed(2)}dB,alimiter=limit=${LIMIT}:attack=5:release=60:level=false,afade=t=in:d=${FADE},areverse,afade=t=in:d=${FADE},areverse${pad}`
+    ff(['-y', '-i', tmp, '-af', af, '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '96k', out])
+    loud = finalLoudness(out)
+    const err = TARGET_LUFS - loud.lufs
+    if (Math.abs(err) <= 0.7 || gain >= MAX_GAIN_DB) break
+    gain += err
+  }
+  fs.rmSync(tmp, { force: true })
   const dur = Number(probe(out, 'format=duration').split('\n').pop())
   return { start: win.start, dur, lufs: loud.lufs, peakDb: loud.peakDb, bytes: fs.statSync(out).size }
 }
@@ -141,7 +147,11 @@ function trials() {
     entry.candidates
       .filter((c) => c.licenseOk && c.local)
       .forEach((c, n) => {
-        const out = path.join(dir, id, `${n}.mp3`)
+        const out = path.join(dir, id, `${n}-${c.file.replace(/[^\w]+/g, '_').slice(0, 40)}.mp3`)
+        if (fs.existsSync(out)) {
+          manifest.push({ id, file: c.file, trial: path.relative(root, out) })
+          return
+        }
         try {
           const r = encodeClip(path.join(root, c.local), {}, out)
           manifest.push({ id, file: c.file, trial: path.relative(root, out), ...r })
