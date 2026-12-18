@@ -1,0 +1,739 @@
+{
+  "base": "http://localhost:4180/travel-app/",
+  "results": [
+    {
+      "name": "fresh: no \"Replay\" text anywhere on Watch",
+      "ok": true,
+      "detail": "0 matches"
+    },
+    {
+      "name": "fresh: \"Tap to hear\" shown while audio blocked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "unlock: voiceover EN then HI",
+      "ok": true,
+      "detail": "Lion → शेर"
+    },
+    {
+      "name": "unlock: animal sound loops after voiceover",
+      "ok": true,
+      "detail": "3.87s loop"
+    },
+    {
+      "name": "unlock: \"Tap to hear\" disappears",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after unlock: still no Replay button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tap on photo does not replay speech",
+      "ok": true,
+      "detail": "[\"src.start\",\"src.start\",\"src.start\"]"
+    },
+    {
+      "name": "subject element is not a button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next subject voiceover plays automatically",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "390x844: bottom nav visible",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":778,\"w\":390,\"h\":66}"
+    },
+    {
+      "name": "390x844: labels centered (portrait/desktop layout)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "390x844: chips identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "390x844: pause + sound identical to live",
+      "ok": true,
+      "detail": "[{\"x\":324,\"y\":10,\"w\":54,\"h\":44},{\"x\":334,\"y\":60,\"w\":44,\"h\":44}] vs [{\"x\":324,\"y\":10,\"w\":54,\"h\":44},{\"x\":334,\"y\":60,\"w\":44,\"h\":44}]"
+    },
+    {
+      "name": "390x844: nav identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "390x844: name styles identical to live",
+      "ok": true,
+      "detail": "35.2px/21.45px vs 35.2px/21.45px"
+    },
+    {
+      "name": "390x844: photo dots identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360x800: bottom nav visible",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":734,\"w\":360,\"h\":66}"
+    },
+    {
+      "name": "360x800: labels centered (portrait/desktop layout)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360x800: chips identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360x800: pause + sound identical to live",
+      "ok": true,
+      "detail": "[{\"x\":294,\"y\":10,\"w\":54,\"h\":44},{\"x\":304,\"y\":60,\"w\":44,\"h\":44}] vs [{\"x\":294,\"y\":10,\"w\":54,\"h\":44},{\"x\":304,\"y\":60,\"w\":44,\"h\":44}]"
+    },
+    {
+      "name": "360x800: nav identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360x800: name styles identical to live",
+      "ok": true,
+      "detail": "35.2px/20.8px vs 35.2px/20.8px"
+    },
+    {
+      "name": "360x800: photo dots identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1440x900: bottom nav visible",
+      "ok": true,
+      "detail": "{\"x\":0,\"y\":834,\"w\":1440,\"h\":66}"
+    },
+    {
+      "name": "1440x900: labels centered (portrait/desktop layout)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1440x900: chips identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1440x900: pause + sound identical to live",
+      "ok": true,
+      "detail": "[{\"x\":1374,\"y\":10,\"w\":54,\"h\":44},{\"x\":1384,\"y\":60,\"w\":44,\"h\":44}] vs [{\"x\":1374,\"y\":10,\"w\":54,\"h\":44},{\"x\":1384,\"y\":60,\"w\":44,\"h\":44}]"
+    },
+    {
+      "name": "1440x900: nav identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1440x900: name styles identical to live",
+      "ok": true,
+      "detail": "57.6px/32px vs 57.6px/32px"
+    },
+    {
+      "name": "1440x900: photo dots identical to live",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: bottom nav hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: controls in one slim row",
+      "ok": true,
+      "detail": "row height 34px"
+    },
+    {
+      "name": "844x390: controls don't overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: photo contained",
+      "ok": true,
+      "detail": "{\"fit\":\"contain\",\"boxW\":844,\"boxH\":390,\"rw\":585,\"rh\":390,\"fillsHeight\":true,\"sideGap\":130,\"bgBlur\":\"blur(24px) brightness(0.5)\",\"vw\":844,\"vh\":390}"
+    },
+    {
+      "name": "844x390: photo full height, centered, blurred sides",
+      "ok": true,
+      "detail": "rendered 585x390, side gap 130px"
+    },
+    {
+      "name": "844x390: labels compact bottom-left",
+      "ok": true,
+      "detail": "box 120x106 at 10,274"
+    },
+    {
+      "name": "844x390: labels cover little of the photo",
+      "ok": true,
+      "detail": "3.9% of screen"
+    },
+    {
+      "name": "844x390: controls visible at start",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: controls auto-hide after ~3s",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: labels stay visible while controls hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: hidden controls aren't tappable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: tap brings controls back",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: reveal tap doesn't replay speech",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: chips usable after reveal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: controls hide again after next 3s idle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "844x390: swipe moves to next subject and snaps",
+      "ok": true,
+      "detail": "{\"before\":{\"top\":0,\"h\":390,\"idx\":0,\"slideTop\":0},\"after\":{\"top\":390,\"h\":390,\"idx\":1,\"slideTop\":0}}"
+    },
+    {
+      "name": "800x360: bottom nav hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: controls in one slim row",
+      "ok": true,
+      "detail": "row height 34px"
+    },
+    {
+      "name": "800x360: controls don't overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: photo contained",
+      "ok": true,
+      "detail": "{\"fit\":\"contain\",\"boxW\":800,\"boxH\":360,\"rw\":540,\"rh\":360,\"fillsHeight\":true,\"sideGap\":130,\"bgBlur\":\"blur(24px) brightness(0.5)\",\"vw\":800,\"vh\":360}"
+    },
+    {
+      "name": "800x360: photo full height, centered, blurred sides",
+      "ok": true,
+      "detail": "rendered 540x360, side gap 130px"
+    },
+    {
+      "name": "800x360: labels compact bottom-left",
+      "ok": true,
+      "detail": "box 120x106 at 10,244"
+    },
+    {
+      "name": "800x360: labels cover little of the photo",
+      "ok": true,
+      "detail": "4.4% of screen"
+    },
+    {
+      "name": "800x360: controls visible at start",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: controls auto-hide after ~3s",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: labels stay visible while controls hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: hidden controls aren't tappable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: tap brings controls back",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: reveal tap doesn't replay speech",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: chips usable after reveal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: controls hide again after next 3s idle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "800x360: swipe moves to next subject and snaps",
+      "ok": true,
+      "detail": "{\"before\":{\"top\":0,\"h\":360,\"idx\":0,\"slideTop\":0},\"after\":{\"top\":360,\"h\":360,\"idx\":1,\"slideTop\":0}}"
+    },
+    {
+      "name": "rotate → landscape: same subject",
+      "ok": true,
+      "detail": "elephant → elephant"
+    },
+    {
+      "name": "rotate → landscape: same photo",
+      "ok": true,
+      "detail": "1 → 1"
+    },
+    {
+      "name": "rotate → landscape: snapped exactly",
+      "ok": true,
+      "detail": "{\"top\":780,\"h\":390,\"idx\":2,\"slideTop\":0}"
+    },
+    {
+      "name": "rotate → landscape: nav hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rotate → portrait: same subject",
+      "ok": true,
+      "detail": "elephant → elephant"
+    },
+    {
+      "name": "rotate → portrait: snapped exactly",
+      "ok": true,
+      "detail": "{\"top\":1688,\"h\":844,\"idx\":2,\"slideTop\":0}"
+    },
+    {
+      "name": "rotate → portrait: nav back",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rotate → portrait: controls visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rotation keeps the 10s auto-advance timing",
+      "ok": true,
+      "detail": "9516ms"
+    },
+    {
+      "name": "auto-advance after rotation lands exactly on next subject",
+      "ok": true,
+      "detail": "{\"top\":2532,\"h\":844,\"idx\":3,\"slideTop\":0}"
+    },
+    {
+      "name": "direct open /watch renders app",
+      "ok": true,
+      "detail": "HTTP 404, url /travel-app/watch"
+    },
+    {
+      "name": "reload /watch renders app",
+      "ok": true,
+      "detail": "/travel-app/watch"
+    },
+    {
+      "name": "direct open /places renders app",
+      "ok": true,
+      "detail": "HTTP 404, url /travel-app/places"
+    },
+    {
+      "name": "reload /places renders app",
+      "ok": true,
+      "detail": "/travel-app/places"
+    },
+    {
+      "name": "direct open /log renders app",
+      "ok": true,
+      "detail": "HTTP 404, url /travel-app/log"
+    },
+    {
+      "name": "reload /log renders app",
+      "ok": true,
+      "detail": "/travel-app/log"
+    }
+  ],
+  "parity": {
+    "new-390x844": {
+      "chips": [
+        {
+          "x": 12,
+          "y": 10,
+          "w": 55,
+          "h": 44
+        },
+        {
+          "x": 75,
+          "y": 10,
+          "w": 94,
+          "h": 44
+        },
+        {
+          "x": 177,
+          "y": 10,
+          "w": 71,
+          "h": 44
+        },
+        {
+          "x": 12,
+          "y": 62,
+          "w": 75,
+          "h": 44
+        }
+      ],
+      "pause": {
+        "x": 324,
+        "y": 10,
+        "w": 54,
+        "h": 44
+      },
+      "sound": {
+        "x": 334,
+        "y": 60,
+        "w": 44,
+        "h": 44
+      },
+      "nav": {
+        "x": 0,
+        "y": 778,
+        "w": 390,
+        "h": 66
+      },
+      "enX": 20,
+      "enW": 350,
+      "enFont": "35.2px",
+      "hiFont": "21.45px",
+      "dots": {
+        "x": 0,
+        "y": 70,
+        "w": 390,
+        "h": 7
+      },
+      "labelAlign": "center"
+    },
+    "live-390x844": {
+      "chips": [
+        {
+          "x": 12,
+          "y": 10,
+          "w": 55,
+          "h": 44
+        },
+        {
+          "x": 75,
+          "y": 10,
+          "w": 94,
+          "h": 44
+        },
+        {
+          "x": 177,
+          "y": 10,
+          "w": 71,
+          "h": 44
+        },
+        {
+          "x": 12,
+          "y": 62,
+          "w": 75,
+          "h": 44
+        }
+      ],
+      "pause": {
+        "x": 324,
+        "y": 10,
+        "w": 54,
+        "h": 44
+      },
+      "sound": {
+        "x": 334,
+        "y": 60,
+        "w": 44,
+        "h": 44
+      },
+      "nav": {
+        "x": 0,
+        "y": 778,
+        "w": 390,
+        "h": 66
+      },
+      "enX": 20,
+      "enW": 350,
+      "enFont": "35.2px",
+      "hiFont": "21.45px",
+      "dots": {
+        "x": 0,
+        "y": 70,
+        "w": 390,
+        "h": 7
+      },
+      "labelAlign": "center"
+    },
+    "new-360x800": {
+      "chips": [
+        {
+          "x": 12,
+          "y": 10,
+          "w": 55,
+          "h": 44
+        },
+        {
+          "x": 75,
+          "y": 10,
+          "w": 94,
+          "h": 44
+        },
+        {
+          "x": 177,
+          "y": 10,
+          "w": 71,
+          "h": 44
+        },
+        {
+          "x": 12,
+          "y": 62,
+          "w": 75,
+          "h": 44
+        }
+      ],
+      "pause": {
+        "x": 294,
+        "y": 10,
+        "w": 54,
+        "h": 44
+      },
+      "sound": {
+        "x": 304,
+        "y": 60,
+        "w": 44,
+        "h": 44
+      },
+      "nav": {
+        "x": 0,
+        "y": 734,
+        "w": 360,
+        "h": 66
+      },
+      "enX": 20,
+      "enW": 320,
+      "enFont": "35.2px",
+      "hiFont": "20.8px",
+      "dots": {
+        "x": 0,
+        "y": 70,
+        "w": 360,
+        "h": 7
+      },
+      "labelAlign": "center"
+    },
+    "live-360x800": {
+      "chips": [
+        {
+          "x": 12,
+          "y": 10,
+          "w": 55,
+          "h": 44
+        },
+        {
+          "x": 75,
+          "y": 10,
+          "w": 94,
+          "h": 44
+        },
+        {
+          "x": 177,
+          "y": 10,
+          "w": 71,
+          "h": 44
+        },
+        {
+          "x": 12,
+          "y": 62,
+          "w": 75,
+          "h": 44
+        }
+      ],
+      "pause": {
+        "x": 294,
+        "y": 10,
+        "w": 54,
+        "h": 44
+      },
+      "sound": {
+        "x": 304,
+        "y": 60,
+        "w": 44,
+        "h": 44
+      },
+      "nav": {
+        "x": 0,
+        "y": 734,
+        "w": 360,
+        "h": 66
+      },
+      "enX": 20,
+      "enW": 320,
+      "enFont": "35.2px",
+      "hiFont": "20.8px",
+      "dots": {
+        "x": 0,
+        "y": 70,
+        "w": 360,
+        "h": 7
+      },
+      "labelAlign": "center"
+    },
+    "new-1440x900": {
+      "chips": [
+        {
+          "x": 12,
+          "y": 10,
+          "w": 55,
+          "h": 44
+        },
+        {
+          "x": 75,
+          "y": 10,
+          "w": 94,
+          "h": 44
+        },
+        {
+          "x": 177,
+          "y": 10,
+          "w": 71,
+          "h": 44
+        },
+        {
+          "x": 256,
+          "y": 10,
+          "w": 75,
+          "h": 44
+        }
+      ],
+      "pause": {
+        "x": 1374,
+        "y": 10,
+        "w": 54,
+        "h": 44
+      },
+      "sound": {
+        "x": 1384,
+        "y": 60,
+        "w": 44,
+        "h": 44
+      },
+      "nav": {
+        "x": 0,
+        "y": 834,
+        "w": 1440,
+        "h": 66
+      },
+      "enX": 20,
+      "enW": 1400,
+      "enFont": "57.6px",
+      "hiFont": "32px",
+      "dots": {
+        "x": 0,
+        "y": 70,
+        "w": 1440,
+        "h": 7
+      },
+      "labelAlign": "center"
+    },
+    "live-1440x900": {
+      "chips": [
+        {
+          "x": 12,
+          "y": 10,
+          "w": 55,
+          "h": 44
+        },
+        {
+          "x": 75,
+          "y": 10,
+          "w": 94,
+          "h": 44
+        },
+        {
+          "x": 177,
+          "y": 10,
+          "w": 71,
+          "h": 44
+        },
+        {
+          "x": 256,
+          "y": 10,
+          "w": 75,
+          "h": 44
+        }
+      ],
+      "pause": {
+        "x": 1374,
+        "y": 10,
+        "w": 54,
+        "h": 44
+      },
+      "sound": {
+        "x": 1384,
+        "y": 60,
+        "w": 44,
+        "h": 44
+      },
+      "nav": {
+        "x": 0,
+        "y": 834,
+        "w": 1440,
+        "h": 66
+      },
+      "enX": 20,
+      "enW": 1400,
+      "enFont": "57.6px",
+      "hiFont": "32px",
+      "dots": {
+        "x": 0,
+        "y": 70,
+        "w": 1440,
+        "h": 7
+      },
+      "labelAlign": "center"
+    }
+  }
+}

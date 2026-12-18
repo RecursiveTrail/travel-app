@@ -9,6 +9,20 @@ type Filter = 'all' | CatalogCategory
 const catalog = catalogData as CatalogItem[]
 const AUTO_MS = 10_000
 const FADE_MS = 600
+const CHROME_HIDE_MS = 3000
+const LANDSCAPE_PHONE = '(orientation: landscape) and (max-height: 500px)'
+
+function useMediaQuery(query: string): boolean {
+  const [matches, setMatches] = useState(() => window.matchMedia(query).matches)
+  useEffect(() => {
+    const mq = window.matchMedia(query)
+    const onChange = () => setMatches(mq.matches)
+    onChange()
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [query])
+  return matches
+}
 
 export function WatchPage() {
   const [filter, setFilter] = useState<Filter>('all')
@@ -16,9 +30,64 @@ export function WatchPage() {
   const [userPaused, setUserPaused] = useState(false)
   const [holding, setHolding] = useState(false)
   const [soundOn, toggleSound] = useSoundSetting()
+  const landscape = useMediaQuery(LANDSCAPE_PHONE)
+  const [chromeHidden, setChromeHidden] = useState(false)
+  const [chromeWake, setChromeWake] = useState(0)
+  const [wasLandscape, setWasLandscape] = useState(landscape)
   const scrollerRef = useRef<HTMLDivElement | null>(null)
   const scrollLock = useRef(false)
   const holdTimer = useRef<number | undefined>(undefined)
+  const activeRef = useRef(active)
+
+  if (landscape !== wasLandscape) {
+    setWasLandscape(landscape)
+    setChromeHidden(false)
+  }
+
+  useEffect(() => {
+    activeRef.current = active
+  }, [active])
+
+  const wakeChrome = useCallback(() => {
+    setChromeHidden(false)
+    setChromeWake((n) => n + 1)
+  }, [])
+
+  useEffect(() => {
+    if (!landscape || chromeHidden) return
+    const t = window.setTimeout(() => setChromeHidden(true), CHROME_HIDE_MS)
+    return () => window.clearTimeout(t)
+  }, [landscape, chromeHidden, chromeWake])
+
+  // A height change (rotation, URL bar) leaves scrollTop pointing between pages; pin it back to the current subject.
+  useEffect(() => {
+    const el = scrollerRef.current
+    if (!el) return
+    let release: number | undefined
+    let lastH = el.clientHeight
+    const realign = () => {
+      const h = el.clientHeight
+      if (!h || h === lastH) return
+      lastH = h
+      scrollLock.current = true
+      window.clearTimeout(release)
+      el.scrollTo({ top: activeRef.current * h, behavior: 'instant' })
+      release = window.setTimeout(() => {
+        el.scrollTo({ top: activeRef.current * el.clientHeight, behavior: 'instant' })
+        scrollLock.current = false
+      }, 250)
+    }
+    const ro = new ResizeObserver(realign)
+    ro.observe(el)
+    window.addEventListener('resize', realign)
+    window.addEventListener('orientationchange', realign)
+    return () => {
+      ro.disconnect()
+      window.removeEventListener('resize', realign)
+      window.removeEventListener('orientationchange', realign)
+      window.clearTimeout(release)
+    }
+  }, [])
 
   const items = useMemo(() => {
     if (filter === 'all') return catalog
@@ -32,7 +101,7 @@ export function WatchPage() {
   }, [filter])
 
   const current = items[active]
-  const { needsGesture, replay: speakCurrent } = useSubjectAudio(
+  const { needsGesture, replay: unlockAudio } = useSubjectAudio(
     current,
     items.length > 1 ? items[(active + 1) % items.length] : undefined,
     soundOn,
@@ -78,8 +147,8 @@ export function WatchPage() {
   }
 
   return (
-    <main className="watch-root">
-      <div className="watch-chrome">
+    <main className="watch-root" onPointerDown={wakeChrome}>
+      <div className={`watch-chrome${landscape && chromeHidden ? ' is-hidden' : ''}`}>
         <div className="chip-row">
           {([
             ['all', 'All'],
@@ -97,19 +166,17 @@ export function WatchPage() {
             </button>
           ))}
         </div>
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: '0.4rem', flexShrink: 0 }}>
+        <div className="watch-ctrls">
           <button
             type="button"
-            className="btn btn-ghost"
-            style={{ minHeight: 44, padding: '0.35rem 0.8rem', fontSize: '0.85rem' }}
+            className="btn btn-ghost watch-pause"
             onClick={() => setUserPaused((p) => !p)}
           >
             {userPaused ? 'Play' : 'Pause'}
           </button>
           <button
             type="button"
-            className="btn btn-ghost"
-            style={{ minHeight: 44, minWidth: 44, padding: '0.35rem 0.6rem' }}
+            className="btn btn-ghost watch-sound"
             aria-pressed={soundOn}
             aria-label={soundOn ? 'Sound on' : 'Sound off'}
             title={soundOn ? 'Sound on' : 'Sound off'}
@@ -145,7 +212,7 @@ export function WatchPage() {
                   active={i === active}
                   near={distance === 1}
                   paused={userPaused}
-                  onReplay={speakCurrent}
+                  onUnlock={unlockAudio}
                   needsGesture={needsGesture && i === active}
                 />
               ) : null}
@@ -160,9 +227,27 @@ export function WatchPage() {
           inset: 0;
           width: 100%;
           height: 100%;
+          height: 100dvh;
           background: var(--reel-bg);
           color: var(--reel-fg);
           overflow: hidden;
+        }
+        .watch-ctrls {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-end;
+          gap: 0.4rem;
+          flex-shrink: 0;
+        }
+        .watch-pause {
+          min-height: 44px;
+          padding: 0.35rem 0.8rem;
+          font-size: 0.85rem;
+        }
+        .watch-sound {
+          min-height: 44px;
+          min-width: 44px;
+          padding: 0.35rem 0.6rem;
         }
         .watch-chrome {
           position: absolute;
@@ -198,6 +283,46 @@ export function WatchPage() {
           scroll-snap-stop: always;
           overflow: hidden;
         }
+        @media ${LANDSCAPE_PHONE} {
+          .watch-root {
+            width: 100dvw;
+          }
+          .watch-chrome {
+            align-items: center;
+            flex-wrap: nowrap;
+            padding: calc(0.35rem + env(safe-area-inset-top, 0px))
+              calc(0.6rem + env(safe-area-inset-right, 0px)) 0.9rem
+              calc(0.6rem + env(safe-area-inset-left, 0px));
+            background: linear-gradient(180deg, rgba(15,31,24,0.7), transparent);
+            transition: opacity 400ms ease;
+          }
+          .watch-chrome.is-hidden {
+            opacity: 0;
+          }
+          .watch-chrome.is-hidden .chip-row,
+          .watch-chrome.is-hidden .btn {
+            pointer-events: none;
+          }
+          .watch-chrome .chip-row {
+            flex-wrap: nowrap;
+            gap: 0.35rem;
+          }
+          .watch-chrome .chip {
+            min-height: 34px;
+            padding: 0.2rem 0.7rem;
+            font-size: 0.85rem;
+          }
+          .watch-ctrls {
+            flex-direction: row;
+            align-items: center;
+          }
+          .watch-pause,
+          .watch-sound {
+            min-height: 34px;
+            min-width: 34px;
+            padding: 0.2rem 0.6rem;
+          }
+        }
       `}</style>
     </main>
   )
@@ -208,14 +333,14 @@ function SubjectSlide({
   active,
   near,
   paused,
-  onReplay,
+  onUnlock,
   needsGesture,
 }: {
   item: CatalogItem
   active: boolean
   near: boolean
   paused: boolean
-  onReplay: () => void
+  onUnlock: () => void
   needsGesture: boolean
 }) {
   const photos = useMemo(() => itemImages(item), [item])
@@ -254,14 +379,7 @@ function SubjectSlide({
   const mounted = active ? usable : usable.slice(0, 1)
 
   return (
-    <div
-      className={`subject${active ? ' is-active' : ''}`}
-      onClick={onReplay}
-      role="button"
-      tabIndex={0}
-      aria-label={`${item.nameEn}, ${item.nameHi}. Tap to hear.`}
-      onKeyDown={(e) => e.key === 'Enter' && onReplay()}
-    >
+    <div className={`subject${active ? ' is-active' : ''}`} aria-label={`${item.nameEn}, ${item.nameHi}`}>
       {mounted.map((i) => {
         const photo = photos[i]
         const on = i === shownIdx
@@ -299,16 +417,11 @@ function SubjectSlide({
       <div className="img-labels">
         <h2 className="name-en">{item.nameEn}</h2>
         <p className="name-hi">{item.nameHi}</p>
-        <button
-          type="button"
-          className="btn btn-ghost"
-          onClick={(e) => {
-            e.stopPropagation()
-            onReplay()
-          }}
-        >
-          {needsGesture ? 'Tap to hear' : 'Replay'}
-        </button>
+        {needsGesture ? (
+          <button type="button" className="btn btn-ghost tap-to-hear" onClick={onUnlock}>
+            Tap to hear
+          </button>
+        ) : null}
       </div>
       <style>{`
         .subject {
@@ -316,7 +429,6 @@ function SubjectSlide({
           inset: 0;
           overflow: hidden;
           background: var(--reel-bg);
-          cursor: pointer;
         }
         .photo {
           position: absolute;
@@ -427,6 +539,37 @@ function SubjectSlide({
           font-size: clamp(1.3rem, 5.5vw, 2rem);
           opacity: 0.95;
           text-shadow: 0 2px 10px rgba(0,0,0,0.45);
+        }
+        @media ${LANDSCAPE_PHONE} {
+          .photo-dots {
+            top: auto;
+            left: auto;
+            right: calc(0.9rem + env(safe-area-inset-right, 0px));
+            bottom: calc(0.9rem + env(safe-area-inset-bottom, 0px));
+          }
+          .img-labels {
+            left: calc(0.6rem + env(safe-area-inset-left, 0px));
+            right: auto;
+            bottom: calc(0.6rem + env(safe-area-inset-bottom, 0px));
+            max-width: 45%;
+            padding: 0.4rem 0.75rem 0.45rem;
+            border-radius: 12px;
+            background: rgba(15,31,24,0.62);
+            text-align: left;
+          }
+          .name-en {
+            font-size: 1.6rem;
+          }
+          .name-hi {
+            margin: 0.1rem 0 0;
+            font-size: 1.05rem;
+          }
+          .tap-to-hear {
+            min-height: 34px;
+            margin-top: 0.35rem;
+            padding: 0.2rem 0.7rem;
+            font-size: 0.85rem;
+          }
         }
       `}</style>
     </div>

@@ -251,3 +251,9 @@ img {
   color: var(--accent-2);
   background: rgba(232, 163, 23, 0.16);
 }
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .bottom-nav.reels-nav {
+    display: none;
+  }
+}
