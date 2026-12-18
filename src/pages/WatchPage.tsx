@@ -3,6 +3,7 @@ import catalogData from '../data/catalog.json'
 import type { CatalogCategory, CatalogItem } from '../data/types'
 import { backdropSrc, itemImages } from '../data/types'
 import { useSoundSetting, useSubjectAudio } from '../lib/useSubjectAudio'
+import { useWakeLock } from '../lib/useWakeLock'
 
 type Filter = 'all' | CatalogCategory
 
@@ -31,6 +32,7 @@ export function WatchPage() {
   const [holding, setHolding] = useState(false)
   const [soundOn, toggleSound] = useSoundSetting()
   const landscape = useMediaQuery(LANDSCAPE_PHONE)
+  useWakeLock(!userPaused)
   const [chromeHidden, setChromeHidden] = useState(false)
   const [chromeWake, setChromeWake] = useState(0)
   const [wasLandscape, setWasLandscape] = useState(landscape)
