@@ -5,12 +5,11 @@
     "nameEn": "Lion",
     "nameHi": "शेर",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20leo%20(male).jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Lion%20waiting%20in%20Namibia.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20leo%20at%20Zurich%20Zoo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Asiatic%20lion.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lion%20(Panthera%20leo)%20male%206y.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lion%20male.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lion%20(Panthera%20leo)%20old%20male%20Chobe.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20leo%20(male).jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion%20(Panthera%20leo)%20male%206y.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Panthera leo (male).jpg"
   },
   {
@@ -19,12 +18,11 @@
     "nameEn": "Tiger",
     "nameHi": "बाघ",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20tigris%20tigris.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Siberian%20Tiger%20by%20Sergiy%20Yeliseev%20from%20Moscow%20Russia.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20tigris%20altaica%2013%20-%20Buffalo%20Zoo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bengal%20tiger.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tiger-2.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sibirischer%20tiger%20de%20edit02.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Amur%20Tiger%20Panthera%20tigris%20altaica%20Eye%202112px%20edit.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20tigris%20tigris.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiger-2.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Panthera tigris tigris.jpg"
   },
   {
@@ -33,12 +31,11 @@
     "nameEn": "Elephant",
     "nameHi": "हाथी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Elephant%20at%20Amboseli.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20bush%20elephant.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Asian%20Elephant%20-%20Melbourne%20Zoo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant%20near%20ndutu.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Bush%20Elephant.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Elefantes%20africanos%20de%20sabana%20(Loxodonta%20africana)%2C%20Elephant%20Sands%2C%20Botsuana%2C%202018-07-28%2C%20DD%20114-117%20PAN.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant%20running.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Elephant%20at%20Amboseli.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Bush%20Elephant.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — African Elephant at Amboseli.jpg"
   },
   {
@@ -47,12 +44,11 @@
     "nameEn": "Giraffe",
     "nameHi": "जिराफ़",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffe%20standing.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffe%20reticulated.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Masai%20Giraffe.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffa%20camelopardalis.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Three%20giraffes%2001.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Two%20male%20giraffes%20are%20necking%20in%20San%20Francisco%20Zoo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/006%20Giraffe%20portrait%20in%20the%20Lake%20Manyara%20National%20Park%20Photo%20by%20Giles%20Laurent.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffe%20standing.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Three%20giraffes%2001.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Giraffe standing.jpg"
   },
   {
@@ -61,12 +57,11 @@
     "nameEn": "Zebra",
     "nameHi": "ज़ेबरा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20quagga.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Plains%20Zebra%20Equus%20quagga.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20quagga%20burchellii%20-%20Etosha%202015.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Zebra%20Botswana.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20zebra%20hartmannae%20-%20Etosha%202015.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Zebras%20Ngorongoro%20Crater.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Plains%20Zebra%20Equus%20quagga.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20quagga.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20zebra%20hartmannae%20-%20Etosha%202015.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Equus quagga.jpg"
   },
   {
@@ -75,12 +70,11 @@
     "nameEn": "Monkey",
     "nameHi": "बंदर",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rhesus%20Macaque.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Crab-eating%20macaque%20(Macaca%20fascicularis).jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Barbary%20macaque.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese%20macaque.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Monkey%20eating.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Macaque%20India%203.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20monkey%20(Cercopithecus%20kandti)%20eating.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhesus%20Macaque.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monkey%20eating.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Rhesus Macaque.jpg"
   },
   {
@@ -89,12 +83,11 @@
     "nameEn": "Panda",
     "nameHi": "पाण्डा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Panda%202004-03-19.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ailuropoda%20melanoleuca%20Portrait.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Panda%20eating%20bamboo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Panda%20Cub%20sitting.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lightmatter%20panda.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu-pandas-d10.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ailuropoda%20melanoleuca%20(Panda%20g%C3%A9ant)%20-%20445.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Panda%202004-03-19.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lightmatter%20panda.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Giant Panda 2004-03-19.jpg"
   },
   {
@@ -103,12 +96,11 @@
     "nameEn": "Koala",
     "nameHi": "कोआला",
     "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20in%20Zoo%20Duisburg.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20climbing%20tree.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Phascolarctos%20cinereus%20-%20Brisbane.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20(Phascolarctos%20cinereus).jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping%20koala.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20and%20joey.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20climbing%20tree.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20in%20Zoo%20Duisburg.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Koala climbing tree.jpg"
   },
   {
@@ -117,11 +109,11 @@
     "nameEn": "Kangaroo",
     "nameHi": "कंगारू",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20grey%20kangaroo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20kangaroo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Macropus%20giganteus%20Zoo.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Macropus%20giganteus%20-%20Brunkerville.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20Grey%20Kangaroo%20Feeding%20edited.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20grey%20kangaroo%20dec07%2002.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20grey%20kangaroo.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Macropus%20giganteus%20-%20Brunkerville.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Eastern grey kangaroo.jpg"
   },
   {
@@ -130,12 +122,11 @@
     "nameEn": "Bear",
     "nameHi": "भालू",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20bear.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ursus%20arctos%20-%20Norway.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20black%20bear.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Grizzly%20Bear%20Yellowstone.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kamchatka%20Brown%20Bear%20near%20Dvuhyurtochnoe%20on%202015-07-23.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20bear%20(Ursus%20arctos%20arctos)%20running.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20brown%20bear%20(Ursus%20arctos%20arctos)%20female%201.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20bear.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamchatka%20Brown%20Bear%20near%20Dvuhyurtochnoe%20on%202015-07-23.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Brown bear.jpg"
   },
   {
@@ -144,12 +135,11 @@
     "nameEn": "Wolf",
     "nameHi": "भेड़िया",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Canis%20lupus%20laying.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Gray%20Wolf%20Portrait.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Canis%20lupus%20occidentalis.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Arctic%20wolf.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Front%20view%20of%20a%20resting%20Canis%20lupus%20ssp.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/MC%20Timberwolf.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20wolf%202.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Canis%20lupus%20laying.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Front%20view%20of%20a%20resting%20Canis%20lupus%20ssp.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Canis lupus laying.jpg"
   },
   {
@@ -158,11 +148,11 @@
     "nameEn": "Fox",
     "nameHi": "लोमड़ी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes%20vulpes%20sitting.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox%20(Vulpes%20vulpes).jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Arctic%20fox.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox%20drinking%20from%20a%20lake%20in%20Gennevilliers%2C%20France.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Alaska%20Red%20Fox%20(Vulpes%20vulpes).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20fox%20catches%20a%20vole%20-%20Tolyatti%2C%20Russia.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes%20vulpes%20sitting.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox%20drinking%20from%20a%20lake%20in%20Gennevilliers%2C%20France.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Vulpes vulpes sitting.jpg"
   },
   {
@@ -171,12 +161,11 @@
     "nameEn": "Deer",
     "nameHi": "हिरण",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cervus%20elaphus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/White-tailed%20deer.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20deer%20stag.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Fallow%20deer.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/014%20Wild%20Red%20Deer%20Switzerland%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Deer%20Poing.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/015%20Wild%20Red%20Deer%20Switzerland%20Photo%20by%20Giles%20Laurent.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cervus%20elaphus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/014%20Wild%20Red%20Deer%20Switzerland%20Photo%20by%20Giles%20Laurent.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Cervus elaphus.jpg"
   },
   {
@@ -185,12 +174,11 @@
     "nameEn": "Rabbit",
     "nameHi": "खरगोश",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Oryctolagus%20cuniculus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20rabbit.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Oryctolagus%20cuniculus1.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20rabbit.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oryctolagus%20cuniculus%20Tasmania%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20Rabbit%2009%2005%202025%2002.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20rabbit%20(Oryctolagus%20cuniculus)%20kitten.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oryctolagus%20cuniculus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oryctolagus%20cuniculus%20Tasmania%202.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Oryctolagus cuniculus.jpg"
   },
   {
@@ -199,12 +187,11 @@
     "nameEn": "Squirrel",
     "nameHi": "गिलहरी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sciurus%20vulgaris.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20Gray%20Squirrel.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20squirrel.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sciurus%20carolinensis.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Squirrel%20posing.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20squirrel%20(21808).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sciurus%20vulgaris%20186868985.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sciurus%20vulgaris.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Squirrel%20posing.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Sciurus vulgaris.jpg"
   },
   {
@@ -213,12 +200,11 @@
     "nameEn": "Hedgehog",
     "nameHi": "कांटेदार चूहा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Erinaceus%20europaeus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/West%20European%20hedgehog.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Erinaceus%20europaeus%202.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hedgehog%20curled.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/West%20European%20Hedgehog%20(Erinaceus%20europaeus)1.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Erinaceus%20roumanicus%202020%20G2.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Baby%20Hedgehog%20Sleeping.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erinaceus%20europaeus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/West%20European%20Hedgehog%20(Erinaceus%20europaeus)1.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Erinaceus europaeus.jpg"
   },
   {
@@ -227,12 +213,11 @@
     "nameEn": "Hippo",
     "nameHi": "दरियाई घोड़ा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippopotamus%20amphibius.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippo%20yawn.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippopotamus%20amphibius%20in%20the%20water.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippo%20Kenya.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hipop%C3%B3tamo%20(Hippopotamus%20amphibius)%2C%20parque%20nacional%20de%20Chobe%2C%20Botsuana%2C%202018-07-28%2C%20DD%2082.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hipop%C3%B3tamos%20(Hippopotamus%20amphibius)%2C%20parque%20nacional%20de%20Chobe%2C%20Botsuana%2C%202018-07-28%2C%20DD%2079.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippo%20pod%20edit.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippopotamus%20amphibius.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hipop%C3%B3tamo%20(Hippopotamus%20amphibius)%2C%20parque%20nacional%20de%20Chobe%2C%20Botsuana%2C%202018-07-28%2C%20DD%2082.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Hippopotamus amphibius.jpg"
   },
   {
@@ -241,12 +226,11 @@
     "nameEn": "Rhino",
     "nameHi": "गैंडा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rhinoceros%20unicornis.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20rhinoceros.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20rhinoceros.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Rhinoceros.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rhinoceros%20in%20South%20Africa%20adjusted.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20rhinoceros%20(Rhinoceros%20unicornis)%201.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20rhinoceros%20in%20Kaziranga%20National%20Park%20March%202025%20by%20Tisha%20Mukherjee%2006.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhinoceros%20unicornis.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhinoceros%20in%20South%20Africa%20adjusted.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Rhinoceros unicornis.jpg"
   },
   {
@@ -255,12 +239,11 @@
     "nameEn": "Camel",
     "nameHi": "ऊंट",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Camelus%20dromedarius.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bactrian%20camel.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromedary%20camel.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Camelus%20bactrianus.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/The%20camel%20driver%20and%20the%20dromedary.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Un%20groupe%20de%20dromadaire%20dans%20le%20desert%20tunisien.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromedary%20in%20Thar%20desert.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Camelus%20dromedarius.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20camel%20driver%20and%20the%20dromedary.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Camelus dromedarius.jpg"
   },
   {
@@ -269,12 +252,11 @@
     "nameEn": "Horse",
     "nameHi": "घोड़ा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Horse%20in%20Iceland.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Arabian%20horse.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Horse%20galloping.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20horse.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Biandintz%20eta%20zaldiak%20-%20modified2.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Horse%20December%202014-1.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Horse-drawn%20sleighs%202012%20G1.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Horse%20in%20Iceland.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Biandintz%20eta%20zaldiak%20-%20modified2.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Horse in Iceland.jpg"
   },
   {
@@ -283,12 +265,11 @@
     "nameEn": "Donkey",
     "nameHi": "गधा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20asinus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Donkey%201.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Burro.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Asinara%20donkey.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jielbeaumadier%20ane%20des%20pyrenees%20vda%202010.jpeg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20asinus%20Kadzid%C5%82owo%20001.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20asinus%20Kadzid%C5%82owo%20002.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20asinus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jielbeaumadier%20ane%20des%20pyrenees%20vda%202010.jpeg?width=900",
     "imageAttribution": "Wikimedia Commons — Equus asinus.jpg"
   },
   {
@@ -297,12 +278,11 @@
     "nameEn": "Cow",
     "nameHi": "गाय",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cow%20female%20black%20white.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Holstein%20Friesian%20cattle.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20Swiss%20cow.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dairy%20cows.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/CH%20cow%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dairy%20Cow%20Silhouette%20(NIH%20BioArt%20100%20-%20628685).png?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dairy%20Cow%20Silhouette%20(NIH%20BioArt%20100%20-%20628690).png?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cow%20female%20black%20white.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CH%20cow%202.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Cow female black white.jpg"
   },
   {
@@ -311,12 +291,11 @@
     "nameEn": "Buffalo",
     "nameHi": "भैंस",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Water%20buffalo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bubalus%20bubalis.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cape%20buffalo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Water%20buffalo%20in%20India.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Water%20buffalo%20bathing%20with%20water%20reflection%20at%20golden%20hour%20in%20Don%20Det%20Laos.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Three%20buffaloes%20heads%20above%20water%20in%20Si%20Phan%20Don.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bubalus%20bubalis%20(water%20buffalo)%20calf%2C%20looking%20at%20the%20viewer%2C%20the%20feet%20in%20a%20pond%2C%20in%20Laos.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Water%20buffalo.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Water%20buffalo%20bathing%20with%20water%20reflection%20at%20golden%20hour%20in%20Don%20Det%20Laos.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Water buffalo.jpg"
   },
   {
@@ -325,12 +304,11 @@
     "nameEn": "Goat",
     "nameHi": "बकरी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Goat%20portrait.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20goat.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Alpine%20goat.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Boer%20goat.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20goat%20kid%20in%20capeweed.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Gorge%20du%20Verdon%20Goat%200254.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Boer%20goat444.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goat%20portrait.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20goat%20kid%20in%20capeweed.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Goat portrait.jpg"
   },
   {
@@ -339,12 +317,11 @@
     "nameEn": "Sheep",
     "nameHi": "भेड़",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20sheep.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Merino%20sheep.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sheep%20flock.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dorset%20Horn%20sheep.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Flock%20of%20sheep.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sheep%20skeleton%20at%20MAV-USP.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20sheep%20(unidentified%20breed).jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20sheep.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flock%20of%20sheep.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Domestic sheep.jpg"
   },
   {
@@ -353,12 +330,11 @@
     "nameEn": "Pig",
     "nameHi": "सूअर",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sus%20scrofa%20domesticus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20pig.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sus%20scrofa%20domesticus%20head.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Piglet.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cerdo%20negro%20canario.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pot-bellied%20pigs%20in%20Lisbon%20Zoo%202008.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20pig%20heart.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sus%20scrofa%20domesticus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerdo%20negro%20canario.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Sus scrofa domesticus.jpg"
   },
   {
@@ -367,12 +343,11 @@
     "nameEn": "Dog",
     "nameHi": "कुत्ता",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20retriever%20smiling.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Labrador%20Retriever.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/German%20Shepherd%20Dog.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Beagle%20puppy.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Human%E2%80%93canine%20friendship%20-%20girl%20hugging%20her%20dog%20tightly%20at%20golden%20hour%20in%20Laos.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dhole(Asiatic%20wild%20dog).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/DSC09611a%20Search%20and%20Rescue%20Dog%2C%20Austrian%20Red%20Cross%20Perchtoldsdorf%2C%202024-10.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20retriever%20smiling.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Human%E2%80%93canine%20friendship%20-%20girl%20hugging%20her%20dog%20tightly%20at%20golden%20hour%20in%20Laos.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Golden retriever smiling.jpg"
   },
   {
@@ -381,12 +356,11 @@
     "nameEn": "Cat",
     "nameHi": "बिल्ली",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20poster%201.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20November%202010-1a.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Felis%20catus-cat%20on%20snow.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Orange%20tabby%20cat.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20December%202006-1.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20playing%20with%20a%20lizard.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20poster%201.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20November%202010-1a.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Cat poster 1.jpg"
   },
   {
@@ -395,12 +369,11 @@
     "nameEn": "Mouse",
     "nameHi": "चूहा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/House%20mouse.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%20musculus%20domesticus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Wood%20mouse.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Field%20mouse.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ardea%20alba%20with%20prey%20at%20Sacramento%20National%20Wildlife%20Refuge-1670.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BC%D1%8B%D1%88%D1%8C%20(Mus%20musculus)%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/House%20mouse%20(taxidermy)%2C%20Bosnia%20and%20Herzegovina%20National%20Museum.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20mouse.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardea%20alba%20with%20prey%20at%20Sacramento%20National%20Wildlife%20Refuge-1670.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — House mouse.jpg"
   },
   {
@@ -409,12 +382,11 @@
     "nameEn": "Hamster",
     "nameHi": "हैम्स्टर",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20hamster.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Syrian%20hamster.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Campbells%20dwarf%20hamster.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hamster%20eating.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Baby%20Hamster%20-%202%20Weeks%20Old.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peach%20the%20pet%20hamster.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Hamster.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20hamster.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baby%20Hamster%20-%202%20Weeks%20Old.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Golden hamster.jpg"
   },
   {
@@ -423,12 +395,11 @@
     "nameEn": "Otter",
     "nameHi": "ऊदबिलाव",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Lutra%20lutra.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/North%20American%20river%20otter.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Asian%20small-clawed%20otter.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sea%20otter.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20otter%2002.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20otter%2001.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/IN%20DEN%20OTTER%20van%20Theresia%20van%20der%20Pant.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lutra%20lutra.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/European%20otter%2002.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Lutra lutra.jpg"
   },
   {
@@ -437,12 +408,11 @@
     "nameEn": "Seal",
     "nameHi": "सील",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor%20seal.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Weddell%20seal.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Grey%20seal.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor%20seal%20California.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/021%20Wild%20smiling%20harbor%20seal%20at%20J%C3%B6kuls%C3%A1rl%C3%B3n%20(Iceland)%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor%20seal%20(Phoca%20vitulina)%20at%20Magdalen%20fjord%2C%20Svalbard%20(1).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/020%20Wild%20harbor%20seal%20at%20J%C3%B6kuls%C3%A1rl%C3%B3n%20(Iceland)%20Photo%20by%20Giles%20Laurent.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor%20seal.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/021%20Wild%20smiling%20harbor%20seal%20at%20J%C3%B6kuls%C3%A1rl%C3%B3n%20(Iceland)%20Photo%20by%20Giles%20Laurent.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Harbor seal.jpg"
   },
   {
@@ -451,12 +421,11 @@
     "nameEn": "Dolphin",
     "nameHi": "डॉल्फ़िन",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bottlenose%20dolphin.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20bottlenose%20dolphin.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Spinner%20dolphin.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dolphin%20jump.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/010%20Atlantic%20bottlenose%20dolphin%20jumping%20at%20Pelican%20point%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tursiops%20truncatus%2001.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/NMMP%20dolphin%20with%20locator.jpeg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bottlenose%20dolphin.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/010%20Atlantic%20bottlenose%20dolphin%20jumping%20at%20Pelican%20point%20Photo%20by%20Giles%20Laurent.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Bottlenose dolphin.jpg"
   },
   {
@@ -465,12 +434,11 @@
     "nameEn": "Whale",
     "nameHi": "व्हेल",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Humpback%20whale%20breaching.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20whale.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Orca.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sperm%20whale.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/031%20Humpback%20whale%20lobtailing%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/026b%20Humpback%20whale%20jump%20and%20splash%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/001%20Humpback%20whale%20breaching%20in%20Ballena%20Marine%20National%20Park%20Photo%20by%20Giles%20Laurent.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Humpback%20whale%20breaching.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/031%20Humpback%20whale%20lobtailing%20Photo%20by%20Giles%20Laurent.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Humpback whale breaching.jpg"
   },
   {
@@ -479,12 +447,11 @@
     "nameEn": "Shark",
     "nameHi": "शार्क",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20white%20shark.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Whale%20shark.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Tiger%20shark.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hammerhead%20shark.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20shark.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20White%20Shark%20(14730796397).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20white%20shark%20south%20africa.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20white%20shark.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/White%20shark.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Great white shark.jpg"
   },
   {
@@ -493,12 +460,11 @@
     "nameEn": "Turtle",
     "nameHi": "कछुआ",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20turtle%20swimming.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hawksbill%20turtle.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Loggerhead%20sea%20turtle.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Box%20turtle.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hawaii%20turtle%202.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20Sea%20Turtle%20grazing%20seagrass.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20sea%20turtle%20(Chelonia%20mydas)%20Moorea.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20turtle%20swimming.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hawaii%20turtle%202.JPG?width=900",
     "imageAttribution": "Wikimedia Commons — Green turtle swimming.jpg"
   },
   {
@@ -507,12 +473,11 @@
     "nameEn": "Frog",
     "nameHi": "मेंढक",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20frog.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Tree%20frog.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Poison%20dart%20frog.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20bullfrog.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20Common%20Frog%20Rana%20temporaria.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rana%20temporaria%20in%20nature%20park%20Trho%C5%88%20in%202014%20(2).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grasfrosch-Rana-temporaria-side.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20frog.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/European%20Common%20Frog%20Rana%20temporaria.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Common frog.jpg"
   },
   {
@@ -521,12 +486,11 @@
     "nameEn": "Crocodile",
     "nameHi": "मगरमच्छ",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Nile%20crocodile.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Saltwater%20crocodile.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20crocodile.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Crocodylus%20niloticus.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nile%20crocodile%20head.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cocodrilo%20del%20Nilo%20(Crocodylus%20niloticus)%2C%20parque%20nacional%20de%20Chobe%2C%20Botsuana%2C%202018-07-28%2C%20DD%2086.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nile%20crocodile%20(Crocodylus%20niloticus)%20and%20Egyptian%20geese%20Serengeti.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nile%20crocodile.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nile%20crocodile%20head.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Nile crocodile.jpg"
   },
   {
@@ -535,12 +499,11 @@
     "nameEn": "Snake",
     "nameHi": "साँप",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20tree%20python.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ball%20python.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/King%20cobra.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Corn%20snake.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20tree%20snake%20(Dendrelaphis%20punctulatus)%20Daintree%204.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Viperine%20water%20snake%20(Natrix%20maura).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ahaetulla%20prasina%2C%20oriental%20whipsnake%20-%20Kaeng%20Krachan%20National%20Park.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20tree%20python.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20tree%20snake%20(Dendrelaphis%20punctulatus)%20Daintree%204.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Green tree python.jpg"
   },
   {
@@ -549,12 +512,11 @@
     "nameEn": "Lizard",
     "nameHi": "छिपकली",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Lacerta%20agilis.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20iguana.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Monitor%20lizard.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Gecko.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bosc's%20fringe-toed%20lizard%20(Acanthodactylus%20boskianus%20asper)%20juvenile.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20playing%20with%20a%20lizard.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Three-eyed%20lizard%20(Chalarodon%20madagascariensis)%20male%20Toliara.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lacerta%20agilis.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosc's%20fringe-toed%20lizard%20(Acanthodactylus%20boskianus%20asper)%20juvenile.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Lacerta agilis.jpg"
   },
   {
@@ -563,12 +525,11 @@
     "nameEn": "Chameleon",
     "nameHi": "गिरगिट",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Chamaeleo%20calyptratus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Panther%20chameleon.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Veiled%20chameleon.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Jackson%20chameleon.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Montagne%20d'Ambre%20leaf%20chameleon%20(Brookesia%20tuberculata)%20male%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Panther%20chameleon%20(Furcifer%20pardalis)%20male%20Nosy%20Be.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nice%20chameleon%20portrait.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chamaeleo%20calyptratus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Montagne%20d'Ambre%20leaf%20chameleon%20(Brookesia%20tuberculata)%20male%202.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Chamaeleo calyptratus.jpg"
   },
   {
@@ -577,12 +538,11 @@
     "nameEn": "Penguin",
     "nameHi": "पेंगुइन",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Emperor%20penguins.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Adelie%20Penguin.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Penguin.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Chinstrap%20Penguin.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Penguin%20in%20Antarctica%20jumping%20out%20of%20the%20water.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/PENGUIN%20LIFECYCLE%20H.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Emperor%20Penguin%20Manchot%20empereur.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emperor%20penguins.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Penguin%20in%20Antarctica%20jumping%20out%20of%20the%20water.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Emperor penguins.jpg"
   },
   {
@@ -591,12 +551,11 @@
     "nameEn": "Cheetah",
     "nameHi": "चीता",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20Kruger.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Acinonyx%20jubatus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20cubs.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20running.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20(Acinonyx%20jubatus)%20female%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20at%20Sunset.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/003%20Cheetah%20hissing%20after%20a%20meal%20in%20Kalahari%20Desert%20Photo%20by%20Giles%20Laurent.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20Kruger.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20(Acinonyx%20jubatus)%20female%202.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Cheetah Kruger.jpg"
   },
   {
@@ -605,12 +564,11 @@
     "nameEn": "Leopard",
     "nameHi": "तेंदुआ",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20leopard.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20leopard.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Snow%20leopard.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Leopard%20Namibia.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Leopard%20(Panthera%20pardus%20pardus)%20Kruger.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Charging%20Leopard-001.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Leopard%20Near%20Okevi%20Waterhole%20Etosha%20Namibia.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20leopard.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopard%20(Panthera%20pardus%20pardus)%20Kruger.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — African leopard.jpg"
   },
   {
@@ -619,12 +577,11 @@
     "nameEn": "Jaguar",
     "nameHi": "जैगुआर",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20head%20shot.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20(Panthera%20onca).jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20Pantanal.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20onca%20at%20the%20Toronto%20Zoo.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20(Panthera%20onca%20palustris)%20male%20Rio%20Negro%202.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20(Panthera%20onca%20palustris)%20male%20Three%20Brothers%20River%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20(Panthera%20onca%20palustris)%20female%20Piquiri%20River%202.JPG?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20head%20shot.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20(Panthera%20onca%20palustris)%20male%20Rio%20Negro%202.JPG?width=900",
     "imageAttribution": "Wikimedia Commons — Jaguar head shot.jpg"
   },
   {
@@ -633,12 +590,11 @@
     "nameEn": "Eagle",
     "nameHi": "चील",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20Eagle%20Portrait.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Eagle.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20eagle%20in%20flight.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/White-tailed%20Eagle.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20Eagle%20Head%20sq.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20Eagle%20-%20%22Helga%22%20-%20Haliaeetus%20leucocephalus2.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Juvenile%20Bald%20Eagle%20(head).jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20Eagle%20Portrait.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20Eagle%20Head%20sq.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Bald Eagle Portrait.jpg"
   },
   {
@@ -647,12 +603,11 @@
     "nameEn": "Owl",
     "nameHi": "उल्लू",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Athene%20noctua.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Grey%20Owl.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Barn%20Owl.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Snowy%20Owl.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20screech%20owl%20rehabilitated%20after%20eye%20injury%20(44333).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20eagle-owl%20(44088).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Western%20burrowing%20owl%2C%20Glenn%20County-0550.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Athene%20noctua.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20screech%20owl%20rehabilitated%20after%20eye%20injury%20(44333).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Athene noctua.jpg"
   },
   {
@@ -661,12 +616,11 @@
     "nameEn": "Parrot",
     "nameHi": "तोता",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20grey%20parrot.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon%20parrot.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Budgerigar.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ara%20ararauna.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ara%20ararauna%20Luc%20Viatour.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vernal%20Hanging-Parrot%20in%20Saswad%20August%202025%20by%20Tisha%20Mukherjee%2020.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vernal%20Hanging-Parrot%20in%20Saswad%20August%202025%20by%20Tisha%20Mukherjee%2009.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20grey%20parrot.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ara%20ararauna%20Luc%20Viatour.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Ara ararauna.jpg"
   },
   {
@@ -675,12 +629,11 @@
     "nameEn": "Peacock",
     "nameHi": "मोर",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Peacock%20with%20open%20feathers.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Peafowl.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Peafowl%20display.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pavo%20cristatus.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Feather%20of%20male%20Pavo%20cristatus%20(Indian%20peafowl).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Paonroue.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/012%20Indian%20peafowl%20in%20Keoladeo%20National%20Park%20Photo%20by%20Giles%20Laurent.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peacock%20with%20open%20feathers.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Feather%20of%20male%20Pavo%20cristatus%20(Indian%20peafowl).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Peacock with open feathers.jpg"
   },
   {
@@ -689,12 +642,11 @@
     "nameEn": "Sparrow",
     "nameHi": "गौरैया",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Passer%20domesticus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/House%20Sparrow%20male.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Tree%20sparrow.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20Tree%20Sparrow.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/House%20sparrow%20male%20in%20Prospect%20Park%20(53532).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/House%20sparrow%20mother%20and%20chicks%20(30608).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/House%20Sparrow%20%E2%80%93%20wr%C3%B3bel%20zwyczajny%20%E2%80%93%20Passer%20domesticus.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Passer%20domesticus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20sparrow%20male%20in%20Prospect%20Park%20(53532).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Passer domesticus.jpg"
   },
   {
@@ -703,12 +655,11 @@
     "nameEn": "Crow",
     "nameHi": "कौआ",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corone.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Crow.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion%20Crow.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hooded%20Crow.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion%20crow%20(Corvus%20corone)%20head.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion%20crow%20with%20some%20berries%20(05931).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion%20Crow%20in%20Jersey.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corone.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion%20crow%20(Corvus%20corone)%20head.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Corvus corone.jpg"
   },
   {
@@ -717,12 +668,11 @@
     "nameEn": "Pigeon",
     "nameHi": "कबूतर",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Columba%20livia.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rock%20dove.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Feral%20pigeon.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Wood%20pigeon.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rock%20dove%20-%20natures%20pics.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rock%20doves%20in%20flight.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Fonte%20Gaia%20-%20she%20wolf%20detail.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Columba%20livia.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock%20dove%20-%20natures%20pics.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Columba livia.jpg"
   },
   {
@@ -731,12 +681,11 @@
     "nameEn": "Duck",
     "nameHi": "बत्तख",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mallard%20duck.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Wood%20duck.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mandarin%20duck.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Peking%20duck.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Male%20mallard%20duck%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Female%20Mallard%20Duck%20Rest%203.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Anas%20platyrhynchos%20(Male)%20on%20the%20ground.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mallard%20duck.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Male%20mallard%20duck%202.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Mallard duck.jpg"
   },
   {
@@ -745,12 +694,11 @@
     "nameEn": "Swan",
     "nameHi": "हंस",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mute%20swan.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20swan.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Whooper%20swan.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Trumpeter%20swan.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/093%20Wild%20Mute%20swan%20at%20Lake%20Geneva%20during%20sunset%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mute%20swan%20cygnet%20pontoon%20in%20Prospect%20Park%20(80364).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mute%20swan%20(Cygnus%20olor)%20looking%20for%20food%20in%20waves%2C%20Windermere%2C%20England.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mute%20swan.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/093%20Wild%20Mute%20swan%20at%20Lake%20Geneva%20during%20sunset%20Photo%20by%20Giles%20Laurent.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Mute swan.jpg"
   },
   {
@@ -759,12 +707,11 @@
     "nameEn": "Goose",
     "nameHi": "हंस पक्षी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Greylag%20goose.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Canada%20goose.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian%20goose.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Snow%20goose.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/20260424%20greylag%20goose%20ford%20lake%20PD07556.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/20260424%20greylag%20goose%20ford%20lake%20PD07591.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/20260424%20greylag%20goose%20ford%20lake%20PD07554.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Greylag%20goose.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20260424%20greylag%20goose%20ford%20lake%20PD07556.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Greylag goose.jpg"
   },
   {
@@ -773,12 +720,11 @@
     "nameEn": "Hen",
     "nameHi": "मुर्गी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Gallus%20gallus%20domesticus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken%20white.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rhode%20Island%20Red%20chicken.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hen%20with%20chicks.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hen%20with%20chicks%2C%20Raisen%20district%2C%20MP%2C%20India.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/HEN%20AND%20CHICKEN.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/3%20Chickens.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gallus%20gallus%20domesticus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hen%20with%20chicks%2C%20Raisen%20district%2C%20MP%2C%20India.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Gallus gallus domesticus.jpg"
   },
   {
@@ -787,12 +733,11 @@
     "nameEn": "Rooster",
     "nameHi": "मुर्गा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster%20portrait.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Junglefowl%20rooster.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster%20crowing.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sicilian%20Buttercup%20rooster.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster04%20adjusted.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/A%2095%20year%20old%20woman%20with%20her%20pet%20rooster%2C%20Havana%2C%20Cuba.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster%20portrait2.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster%20portrait.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster04%20adjusted.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Rooster portrait.jpg"
   },
   {
@@ -801,12 +746,11 @@
     "nameEn": "Flamingo",
     "nameHi": "फ्लेमिंगो",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Flamingo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Greater%20Flamingo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Chilean%20flamingo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Flamingo%20flock.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Reflection%20of%20the%20Flamingo%20Hotel%20in%20front%20of%20the%20Bellagio.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/017%20Greater%20flamingo%20drinking%20in%20the%20Camargue%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/001%20Greater%20flamingo%20in%20flight%20in%20the%20Camargue%20Photo%20by%20Giles%20Laurent.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Flamingo.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reflection%20of%20the%20Flamingo%20Hotel%20in%20front%20of%20the%20Bellagio.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — American Flamingo.jpg"
   },
   {
@@ -815,12 +759,11 @@
     "nameEn": "Pelican",
     "nameHi": "हवासील",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pelecanus%20onocrotalus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20pelican.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20white%20pelican.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dalmatian%20pelican.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/128%20Great%20white%20pelican%20in%20flight%20at%20Pelican%20point%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%83%D0%B4%D1%80%D1%8F%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%D0%BD.%20%D0%9E%D0%B7%D0%B5%D1%80%D0%BE%20%D0%9A%D0%B0%D1%80%D0%B0%D0%BA%D0%BE%D0%BB%D1%8C%2C%20%D0%9C%D0%B0%D0%BD%D0%B3%D0%B8%D1%81%D1%82%D0%B0%D1%83.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Australian%20Pelican%20Kioloa.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelecanus%20onocrotalus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/128%20Great%20white%20pelican%20in%20flight%20at%20Pelican%20point%20Photo%20by%20Giles%20Laurent.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Pelecanus onocrotalus.jpg"
   },
   {
@@ -829,12 +772,11 @@
     "nameEn": "Crane",
     "nameHi": "सारस",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Grus%20grus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sandhill%20Crane.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Whooping%20Crane.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Red-crowned%20Crane.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/CH.VD.Bex%202007-09-02%20Airshow%20287%2016x9-R%205120x2880.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grus%20grus%20-%20Common%20Crane%2004.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20crane%20grus%20grus.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grus%20grus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CH.VD.Bex%202007-09-02%20Airshow%20287%2016x9-R%205120x2880.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Grus grus.jpg"
   },
   {
@@ -843,12 +785,11 @@
     "nameEn": "Stork",
     "nameHi": "सारस बगुला",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ciconia%20ciconia.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ciconia%20ciconia%20-%2001.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/White%20Stork.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Marabou%20stork.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Wood%20stork.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/P%C3%A1%C5%99en%C3%AD%20%C4%8D%C3%A1p%C5%AF%20b%C3%ADl%C3%BDch.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciconia%20ciconia.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciconia%20ciconia%20-%2001.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Ciconia ciconia.jpg"
   },
   {
@@ -857,12 +798,11 @@
     "nameEn": "Heron",
     "nameHi": "बगुला",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Grey%20Heron.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Blue%20Heron.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Black-crowned%20Night%20Heron.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Purple%20Heron.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ardea%20cinerea%20-%20Pak%20Thale.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ardea%20cinerea%20(Grey%20heron)%20eating%20fish.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grey%20Heron%202023-10-11.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grey%20Heron.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardea%20cinerea%20-%20Pak%20Thale.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Grey Heron.jpg"
   },
   {
@@ -871,12 +811,11 @@
     "nameEn": "Kingfisher",
     "nameHi": "किलकिला",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Kingfisher.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Belted%20Kingfisher.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sacred%20Kingfisher.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/White-throated%20Kingfisher.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Kingfisher%20Alcedo%20atthis.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20kingfisher%20(Alcedo%20atthis%20ispida)%20female%20with%20dragonfly%20larva.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Alcedo%20atthis%20-%20Riserve%20naturali%20e%20aree%20contigue%20della%20fascia%20fluviale%20del%20Po.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Kingfisher.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Kingfisher%20Alcedo%20atthis.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Common Kingfisher.jpg"
   },
   {
@@ -885,12 +824,11 @@
     "nameEn": "Woodpecker",
     "nameHi": "कठफोड़वा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrocopos%20major.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pileated%20Woodpecker.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Spotted%20Woodpecker.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Downy%20Woodpecker.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Greater%20Spotted%20Woodpecker%20(41554059345).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrocopos%20major%20hondoensis-male%20Gumma-ken%20Japan%2020251204%205403162-A8.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20spotted%20woodpecker%20Larvik.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrocopos%20major.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Greater%20Spotted%20Woodpecker%20(41554059345).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Dendrocopos major.jpg"
   },
   {
@@ -899,12 +837,11 @@
     "nameEn": "Hummingbird",
     "nameHi": "चिड़चिड़िया",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ruby-throated%20hummingbird.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20hummingbird.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rufous%20hummingbird.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Broad-billed%20hummingbird.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Colibr%C3%AD%20Cola%20de%20Oro%20(Golden-tailed%20Sapphire%20Hummingbird)%20Bigger%20File.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vervain%20hummingbird%20(Mellisuga%20minima).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Haeckel%20Trochilidae.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruby-throated%20hummingbird.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Colibr%C3%AD%20Cola%20de%20Oro%20(Golden-tailed%20Sapphire%20Hummingbird)%20Bigger%20File.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Ruby-throated hummingbird.jpg"
   },
   {
@@ -913,12 +850,11 @@
     "nameEn": "Toucan",
     "nameHi": "टुकन",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ramphastos%20toco.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Keel-billed%20toucan.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Channel-billed%20Toucan.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Toucan%20toco.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/006%20Toco%20toucan%20in%20Encontro%20das%20%C3%81guas%20State%20Park%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Toco%20Toucan%20(Ramphastos%20toco)%20-%2048153967707.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Toco%20toucan%20(Ramphastos%20toco)%20drinking%20composite.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramphastos%20toco.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/006%20Toco%20toucan%20in%20Encontro%20das%20%C3%81guas%20State%20Park%20Photo%20by%20Giles%20Laurent.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Ramphastos toco.jpg"
   },
   {
@@ -927,12 +863,11 @@
     "nameEn": "Macaw",
     "nameHi": "मकाओ",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlet%20Macaw.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Blue-and-yellow%20macaw.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyacinth%20macaw.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Green-winged%20macaw.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlet%20macaw%20(Ara%20macao%20cyanopterus)%20Copan.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlet%20macaw%20(Ara%20macao%20cyanopterus)%20head%20Copan.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlet%20macaws%20(Ara%20macao%20macao)%20pair%20Yasuni.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlet%20Macaw.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlet%20macaw%20(Ara%20macao%20cyanopterus)%20Copan.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Scarlet Macaw.jpg"
   },
   {
@@ -941,12 +876,11 @@
     "nameEn": "Cockatoo",
     "nameHi": "कॉकटू",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sulphur-crested%20cockatoo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Umbrella%20Cockatoo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Galah.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Major%20Mitchell%20cockatoo.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Palm%20Cockatoo%200A2A7769.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Major%20Mitchell%20Cockatoo%202018.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Probosciger%20aterrimus%2C%20Cape%20York%201.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sulphur-crested%20cockatoo.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm%20Cockatoo%200A2A7769.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Sulphur-crested cockatoo.jpg"
   },
   {
@@ -955,12 +889,11 @@
     "nameEn": "Canary",
     "nameHi": "कैनरी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Yellow%20canary.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Atlantic%20canary.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria%20domestica.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria%20MHNT%20223%20Tenerife%202000m%20pin%20RdN.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria%20-Parque%20Rural%20del%20Nublo%2C%20Gran%20Canaria%2C%20Spain%20-male-8a.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Atlantic%20canary%20(Serinus%20canaria).jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria%20MHNT%20223%20Tenerife%202000m%20pin%20RdN.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Serinus canaria.jpg"
   },
   {
@@ -969,12 +902,11 @@
     "nameEn": "Robin",
     "nameHi": "रॉबिन",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Erithacus%20rubecula.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Robin.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20robin.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Erithacus%20rubecula%202.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20robin%20(Erithacus%20rubecula)%20juvenile.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Erithacus%20rubecula%20with%20cocked%20head.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20robin%20Cr%C3%A9teil%202.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erithacus%20rubecula.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/European%20robin%20(Erithacus%20rubecula)%20juvenile.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Erithacus rubecula.jpg"
   },
   {
@@ -983,12 +915,11 @@
     "nameEn": "Blue Jay",
     "nameHi": "ब्लू जे",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cyanocitta%20cristata.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20Jay.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Stellers%20Jay.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cyanocitta%20cristata%20Florida.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20jay%20in%20PP%20(30960).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20jay%20fledgling%20(53513).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cyanocitta-cristata-004.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyanocitta%20cristata.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20jay%20in%20PP%20(30960).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Cyanocitta cristata.jpg"
   },
   {
@@ -997,12 +928,11 @@
     "nameEn": "Cardinal",
     "nameHi": "कार्डिनल",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Cardinal.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Cardinal%20male.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cardinalis%20cardinalis%20female.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Cardinal%20in%20snow.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Male%20northern%20cardinal%20in%20Central%20Park%20(52612).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Female%20northern%20cardinal%20in%20Central%20Park%20(86755).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/20240327%20female%20northern%20cardinal%20casa%20PD206238.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Cardinal.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Male%20northern%20cardinal%20in%20Central%20Park%20(52612).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Northern Cardinal.jpg"
   },
   {
@@ -1011,12 +941,11 @@
     "nameEn": "Dove",
     "nameHi": "कबूतर शांति",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Streptopelia%20turtur.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mourning%20Dove.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20Collared%20Dove.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20dove.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mourning%20dove%20perched%20(61179).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20mourning%20dove%20(Streptopelia%20decipiens%20perspicillata).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/20240327%20mourning%20dove%20casa%20PD206232.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Streptopelia%20turtur.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mourning%20dove%20perched%20(61179).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Streptopelia turtur.jpg"
   },
   {
@@ -1025,12 +954,11 @@
     "nameEn": "Seagull",
     "nameHi": "समुद्री पक्षी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Larus%20argentatus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Herring%20Gull.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ring-billed%20Gull.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Black-headed%20Gull.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Herring%20Gull%2C%20Brooklyn%20Army%20Terminal%20(01813).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Immature%20American%20Herring%20Gull%20manipulating%20a%20clam%2C%20Marine%20Park%2C%20Brooklyn%20(16259).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Head%20of%20European%20herring%20gull%20(Larus%20argentatus).%20Saint-Malo%2C%20France.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Larus%20argentatus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Herring%20Gull%2C%20Brooklyn%20Army%20Terminal%20(01813).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Larus argentatus.jpg"
   },
   {
@@ -1039,12 +967,11 @@
     "nameEn": "Albatross",
     "nameHi": "ऐल्बट्रॉस",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Wandering%20albatross.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Black-browed%20albatross.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Laysan%20albatross.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Royal%20albatross.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Diomedea%20exulans%20-%20SE%20Tasmania.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wandering%20Albatross-%20east%20of%20the%20Tasman%20Peninsula.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Diomedea%20exulans%20in%20flight%20-%20SE%20Tasmania.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wandering%20albatross.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diomedea%20exulans%20-%20SE%20Tasmania.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Wandering albatross.jpg"
   },
   {
@@ -1053,12 +980,11 @@
     "nameEn": "Ostrich",
     "nameHi": "शुतुरमुर्ग",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Struthio%20camelus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Ostrich.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ostrich%20male.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Struthio%20camelus%20massaicus.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/104%20Juvenile%20South%20African%20ostrich%20in%20the%20Kalahari%20Desert%20of%20Namibia%20Photo%20by%20Giles%20Laurent.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Avestruz%20alta.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/J%20Ostrich%20Gravestone.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Struthio%20camelus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/104%20Juvenile%20South%20African%20ostrich%20in%20the%20Kalahari%20Desert%20of%20Namibia%20Photo%20by%20Giles%20Laurent.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Struthio camelus.jpg"
   },
   {
@@ -1067,12 +993,11 @@
     "nameEn": "Emu",
     "nameHi": "ईमू",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromaius%20novaehollandiae.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Emu%20South%20Australia.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromaius%20novaehollandiae%20Zoo.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Emu%20closeup.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Emu%201%20-%20Tidbinbilla.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromaius%20novaehollandiae%20(head)%20Battersea%20Park%20Children's%20Zoo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromaius%20novaehollandiae%20-%20Maroparque%2002.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dromaius%20novaehollandiae.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emu%201%20-%20Tidbinbilla.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Dromaius novaehollandiae.jpg"
   },
   {
@@ -1081,12 +1006,11 @@
     "nameEn": "Kiwi bird",
     "nameHi": "कीवी पक्षी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/North%20Island%20Brown%20Kiwi.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx%20rowi.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20bird.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx%20owenii%200.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx%20australis%20TZSL.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/TeTuatahianui.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx%20owenii%200.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Apteryx.jpg"
   },
   {
@@ -1095,11 +1019,11 @@
     "nameEn": "Falcon",
     "nameHi": "बाज",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Peregrine%20falcon.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Kestrel.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Falcon%20in%20flight.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peregrine%20falcon%20(Falco%20peregrinus)%20in%20flight%2C%20Cape%20Baily%2C%20Kamay%20Botany%20Bay%20NSW%20Jun%202022.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peregrine%20Falcon%20(male)%20cropped.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peregrine%20falcon%20approaching-20200411-RM-164346.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peregrine%20falcon.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peregrine%20falcon%20(Falco%20peregrinus)%20in%20flight%2C%20Cape%20Baily%2C%20Kamay%20Botany%20Bay%20NSW%20Jun%202022.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Peregrine falcon.jpg"
   },
   {
@@ -1108,11 +1032,11 @@
     "nameEn": "Hawk",
     "nameHi": "शिकरा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Red-tailed%20hawk.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cooper%20Hawk.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Harris%20Hawk.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red-tailed%20hawk%20(44371).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red-tailed%20hawk%20(23114).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hawk%20eating%20prey.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red-tailed%20hawk.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red-tailed%20hawk%20(44371).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Red-tailed hawk.jpg"
   },
   {
@@ -1121,12 +1045,11 @@
     "nameEn": "Vulture",
     "nameHi": "गिद्ध",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Gyps%20fulvus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Turkey%20Vulture.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Griffon%20Vulture.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20Vulture.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Griffon%20vulture%20(Gyps%20fulvus).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vulture%20beak%20sideview%20A.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Griffon%20vulture%20takeoff.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gyps%20fulvus.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Griffon%20vulture%20(Gyps%20fulvus).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Gyps fulvus.jpg"
   },
   {
@@ -1135,12 +1058,11 @@
     "nameEn": "Magpie",
     "nameHi": "मैगपाई",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pica%20pica.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20Magpie.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Black-billed%20Magpie.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Australian%20Magpie.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20magpie%202024%2003%2003%2002.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20Magpie%20Portrait.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20magpie%20Gennevilliers%2002.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pica%20pica.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20magpie%202024%2003%2003%2002.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Pica pica.jpg"
   },
   {
@@ -1149,12 +1071,11 @@
     "nameEn": "Raven",
     "nameHi": "काला कौआ",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corax.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Raven.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Raven%20portrait.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corax%20in%20flight.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jubilee%20and%20Munin%2C%20Ravens%2C%20Tower%20of%20London%202016-04-30.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corax%20clarionensis%2C%20Point%20Reyes%20National%20Seashore.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Raven%20-%20Yuwaraj%20Gurjar.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corax.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jubilee%20and%20Munin%2C%20Ravens%2C%20Tower%20of%20London%202016-04-30.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Corvus corax.jpg"
   },
   {
@@ -1163,12 +1084,11 @@
     "nameEn": "Starling",
     "nameHi": "मैना",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sturnus%20vulgaris.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20Starling.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Starling%20flock.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Spotless%20Starling.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Toulouse%20-%20Sturnus%20vulgaris%20-%202012-02-26%20-%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sturnus%20vulgaris%20(Common%20Starling)%20-%2020150801%2017h07%20(10634).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sturnus%20vulgaris%20(Common%20Starling)%20-%2020150801%2017h08%20(10637).jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sturnus%20vulgaris.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toulouse%20-%20Sturnus%20vulgaris%20-%202012-02-26%20-%202.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Sturnus vulgaris.jpg"
   },
   {
@@ -1177,12 +1097,11 @@
     "nameEn": "Myna",
     "nameHi": "मैना पक्षी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Acridotheres%20tristis.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Myna.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hill%20Myna.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20myna.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Myna%20in%20Rabindra%20Sarobar%20February%202025%20by%20Tisha%20Mukherjee%2001.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20myna%20(Acridotheres%20tristis)%20with%20frog%20Jojawar.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20myna%20(Acridotheres%20tristis)%20Upolu.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Acridotheres%20tristis.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Myna%20in%20Rabindra%20Sarobar%20February%202025%20by%20Tisha%20Mukherjee%2001.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Acridotheres tristis.jpg"
   },
   {
@@ -1192,8 +1111,8 @@
     "nameHi": "सेब",
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Apple.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Granny%20smith.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Apples.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tree%20with%20red%20apples%20in%20Barkedal%204.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bright%20red%20tomato%20and%20cross%20section02.jpg?width=900"
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Apple.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Red Apple.jpg"
@@ -1204,12 +1123,11 @@
     "nameEn": "Banana",
     "nameHi": "केला",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Banana%20and%20cross%20section.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bananas%20white%20background.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cavendish%20banana.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cavendish%20banana%20from%20Maracaibo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bananas%20on%20black%20background%2002.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20raw%20bananas.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cavendish%20banana%20from%20Maracaibo.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Banana-Single.jpg"
   },
   {
@@ -1218,11 +1136,11 @@
     "nameEn": "Mango",
     "nameHi": "आम",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mangoes%20with%20cut%20mango.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Mangifera%20indica%20fruit.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonso%20mango.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mangos%20-%20single%20and%20halved.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mango%20fruit%20Nam%20Dok%20Mai.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mango%20fruit%20Nam%20Dok%20Mai%20-%20cross%20section.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mangoes%20with%20cut%20mango.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mangos%20-%20single%20and%20halved.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Mangoes with cut mango.jpg"
   },
   {
@@ -1231,11 +1149,11 @@
     "nameEn": "Orange",
     "nameHi": "संतरा",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Orange%20fruit.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Oranges.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Navel%20orange.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oranges%20-%20whole-halved-segment.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ambersweet%20oranges.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Orange-Fruit-Pieces.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orange%20fruit.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oranges%20-%20whole-halved-segment.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Orange fruit.jpg"
   },
   {
@@ -1244,12 +1162,11 @@
     "nameEn": "Grape",
     "nameHi": "अंगूर",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Grapes%2005.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Grapes%20on%20vine.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Purple%20grapes.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20grapes.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grapes%2C%20Dry%20Creek%20Valley-7705.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wine%20grapes03.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Close%20up%20grapes.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grapes%2005.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grapes%2C%20Dry%20Creek%20Valley-7705.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Grapes 05.jpg"
   },
   {
@@ -1258,12 +1175,11 @@
     "nameEn": "Watermelon",
     "nameHi": "तरबूज",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon%20cross%20section.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon%20slices.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Citrullus%20lanatus.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon%20yellow%202024%20G1.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Taiwan%202009%20Tainan%20City%20Organic%20Farm%20Watermelon%20FRD%207962.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon%20fruit%20seller.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon%20yellow%202024%20G1.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Watermelon.jpg"
   },
   {
@@ -1272,11 +1188,11 @@
     "nameEn": "Strawberry",
     "nameHi": "स्ट्रॉबेरी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberry%20fruit.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Garden%20strawberry.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberries.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/FraiseFruitPhoto.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Still%20life%20with%20strawberries%20in%20a%20crystal%20bowl.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Fragaria%20vesca%20fruit%20-%20Keila.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberry%20fruit.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FraiseFruitPhoto.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Strawberry fruit.jpg"
   },
   {
@@ -1285,11 +1201,11 @@
     "nameEn": "Pineapple",
     "nameHi": "अनानास",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20and%20cross%20section.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Ananas%20comosus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20field.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20fruit%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20Juice%20fruits-465832.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20and%20cross%20section.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Pineapple and cross section.jpg"
   },
   {
@@ -1298,12 +1214,11 @@
     "nameEn": "Papaya",
     "nameHi": "पपीता",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20cross%20section%20DW.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20cut.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Carica%20papaya.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20fruit.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20-%20longitudinal%20section%20close-up%20view.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20-%20longitudinal%20section.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Carica%20papaya%2014%207%202012.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20cross%20section%20DW.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20-%20longitudinal%20section%20close-up%20view.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Papaya cross section DW.jpg"
   },
   {
@@ -1312,12 +1227,11 @@
     "nameEn": "Guava",
     "nameHi": "अमरूद",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20guava.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Guava%20fruits.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Psidium%20guajava%20fruit.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pink%20guava.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Goiaba%20vermelha.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Guava%20Fruit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/GUAVA%20FRUIT.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20guava.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goiaba%20vermelha.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Common guava.jpg"
   },
   {
@@ -1326,11 +1240,11 @@
     "nameEn": "Pomegranate",
     "nameHi": "अनार",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20fruit.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Punica%20granatum.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20arils.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate02%20edit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20fruit%20-%20whole%20and%20piece%20with%20arils.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20(opened).jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20fruit.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate02%20edit.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Pomegranate fruit.jpg"
   },
   {
@@ -1339,11 +1253,11 @@
     "nameEn": "Cherry",
     "nameHi": "चेरी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Cherries.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sweet%20cherries.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rainier%20cherries.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cherry%20Stella444.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rhagoletis%20cerasi01.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sweet%20cherries%20in%20basket%202018%20G1.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cherries.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cherry%20Stella444.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Cherries.jpg"
   },
   {
@@ -1353,9 +1267,8 @@
     "nameHi": "आड़ू",
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Autumn%20Red%20peaches.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Peach%20and%20cross%20section.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Prunus%20persica.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20peach.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pesca%20con%20muffa.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nectarine%20Fruit%20Development.jpg?width=900"
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autumn%20Red%20peaches.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Autumn Red peaches.jpg"
@@ -1366,11 +1279,11 @@
     "nameEn": "Pear",
     "nameHi": "नाशपाती",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Pears.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Conference%20pear.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Bartlett%20pear.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20pears.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/D'anjou%20pear.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pear%20DS.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pears.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20pears.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Pears.jpg"
   },
   {
@@ -1379,12 +1292,11 @@
     "nameEn": "Kiwi",
     "nameHi": "कीवी",
     "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20(Actinidia%20chinensis)%201%20Luc%20Viatour.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20aka.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20fruit.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Actinidia%20deliciosa.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Sliced%20kiwi.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Actinidia%20arguta%20fruit%20-%20hardy%20kiwi%20-%20Kiwibeere%2005.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20aka.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20(Actinidia%20chinensis)%201%20Luc%20Viatour.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Kiwi aka.jpg"
   },
   {
@@ -1394,8 +1306,8 @@
     "nameHi": "नींबू",
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Lemons.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon%20cross%20section.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon%20-%20whole%20and%20split.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon%20and%20lime.jpg?width=900"
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Lemon.jpg"
@@ -1406,12 +1318,11 @@
     "nameEn": "Coconut",
     "nameHi": "नारियल",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20cross-section.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20cut.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20palm%20fruit.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconuts%20-%20single%20and%20cracked%20open.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sliced%20coconut%20in%20Vivah%20Mandap%2C%20Janakpur-September%2022%2C%202016-IMG%207411.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20coconut%20fruit.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20cross-section.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coconuts%20-%20single%20and%20cracked%20open.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Coconut cross-section.jpg"
   },
   {
@@ -1420,12 +1331,11 @@
     "nameEn": "Avocado",
     "nameHi": "एवोकाडो",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20with%20seed.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hass%20avocado.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20cut.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20with%20cross%20section%20edit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20Hass%20-%20single%20and%20halved.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Persea%20americana%20fruit%202.JPG?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20with%20seed.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20with%20cross%20section%20edit.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Avocado with seed.jpg"
   },
   {
@@ -1434,11 +1344,11 @@
     "nameEn": "Blueberry",
     "nameHi": "ब्लूबेरी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Blueberries.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Vaccinium%20corymbosum.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Wild%20blueberries.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dish%20of%20blueberries.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Blueberries-In-Pack.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/SZ%20%E6%B7%B1%E5%9C%B3%20Shenzhen%20%E7%A6%8F%E7%94%B0%20Futian%20%E4%B8%83%E9%AE%AE%20SevenFresh%20%E8%B6%85%E5%B8%82%20Supermarket%20%E7%94%9F%E6%9E%9C%20fruit%20Blueberry%20May%202024%20R12S%2002.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blueberries.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dish%20of%20blueberries.jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Blueberries.jpg"
   },
   {
@@ -1447,12 +1357,11 @@
     "nameEn": "Raspberry",
     "nameHi": "रास्पबेरी",
     "images": [
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20on%20bush.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberries.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Rubus%20idaeus.jpg?width=900",
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20raspberries.jpg?width=900"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20-%20halved%20(Rubus%20idaeus).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20-%20whole%20(Rubus%20idaeus).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Framboise%20Margy%203.jpg?width=900"
     ],
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20on%20bush.jpg?width=900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20-%20halved%20(Rubus%20idaeus).jpg?width=900",
     "imageAttribution": "Wikimedia Commons — Raspberry on bush.jpg"
   }
 ]
