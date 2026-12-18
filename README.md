@@ -64,3 +64,23 @@ npm run catalog:count
 # optional: re-expand images from Commons
 node scripts/expand-catalog-images.mjs
 ```
+
+## Sounds
+
+On Watch, each subject page plays the EN → HI voiceover, then the animal's real recording looping at 60% level until the page changes (`src/lib/useSubjectAudio.ts`). Fruits and subjects without a clip repeat the name once at ~6s. The sound on/off toggle is stored in `localStorage` (`trailtots.sound`).
+
+- Clips: `public/sounds/<id>.mp3` (2–5s, −16 LUFS, peaks limited to −3 dBFS, 50ms fades, mono 96 kbps)
+- Attribution: `src/data/sounds.json`, shown at `/credits` (linked from Home)
+- Coverage + licenses: `docs/qa/sound-coverage.md`; verification: `docs/qa/sound-verification.md`
+
+Pipeline (Wikimedia Commons only; no Macaulay / YouTube):
+
+```bash
+node scripts/fetch-sounds.mjs                 # candidates from species articles + Wikidata
+node scripts/fetch-sounds.mjs --search koala  # add Commons search hits (SEARCH_TERMS)
+node scripts/build-sounds.mjs --trial         # encode every candidate for review
+python scripts/tag-sounds.py                  # AudioSet tags (see file header for venv)
+node scripts/propose-sounds.mjs               # ranked candidates; then edit scripts/sound-picks.json by hand
+node scripts/build-sounds.mjs                 # write public/sounds, sounds.json, coverage report
+python scripts/tag-sounds.py --final          # verification report
+```
