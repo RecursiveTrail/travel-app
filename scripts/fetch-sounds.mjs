@@ -132,7 +132,7 @@ const SEARCH_TERMS = {
   rhino: ['rhinoceros', 'Ceratotherium simum', 'Diceros bicornis'],
   camel: ['Camelus dromedarius', 'camel', 'Camelus bactrianus'],
   goat: ['Capra hircus', 'goat bleat', 'goat'],
-  mouse: ['Mus musculus', 'mouse squeak'],
+  mouse: ['Mus musculus', 'mouse squeak', 'Apodemus', 'mouse squeaking'],
   hamster: ['hamster', 'Mesocricetus auratus'],
   otter: ['Lutra lutra', 'otter', 'Enhydra lutris', 'Pteronura brasiliensis', 'otter call', 'Aonyx'],
   dolphin: ['Tursiops truncatus', 'dolphin whistle', 'dolphin'],
@@ -151,7 +151,6 @@ const SEARCH_TERMS = {
   whale: ['Megaptera novaeangliae song', 'humpback whale song', 'Orcinus orca calls'],
   crocodile: ['Crocodylus', 'crocodile', 'Gavialis'],
   penguin: ['Spheniscus demersus', 'Spheniscus', 'penguin call'],
-  mouse: ['Apodemus', 'mouse squeaking'],
   vulture: ['Gyps fulvus', 'vulture'],
   pelican: ['Pelecanus', 'pelican call'],
 }

@@ -1,0 +1,127 @@
+[
+  {
+    "name": "no gesture yet: page asks \"Tap to hear\"",
+    "ok": true,
+    "detail": "Tap to hear"
+  },
+  {
+    "name": "sound toggle present, default on",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "only current + next clips requested",
+    "ok": true,
+    "detail": "lion.mp3,tiger.mp3"
+  },
+  {
+    "name": "tap: voiceover EN then HI",
+    "ok": true,
+    "detail": "Lion → शेर"
+  },
+  {
+    "name": "real lion sound loops after voiceover",
+    "ok": true,
+    "detail": "3.87s buffer, loop=true"
+  },
+  {
+    "name": "gap ≈ 300ms after HI ends",
+    "ok": true,
+    "detail": "303ms"
+  },
+  {
+    "name": "sound at 60% level, 50ms fade-in",
+    "ok": true,
+    "detail": "ramp→0.6 over 0.050s"
+  },
+  {
+    "name": "ctx running after tap",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "\"Tap to hear\" cleared after tap",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "loop keeps playing (no restart churn)",
+    "ok": true,
+    "detail": "1 loop starts in 8s"
+  },
+  {
+    "name": "swipe moves to tiger",
+    "ok": true,
+    "detail": "tiger"
+  },
+  {
+    "name": "swipe: old sound fades out ≤ 300ms",
+    "ok": true,
+    "detail": "ramp 0 over 0.30s, stop in 0.32s"
+  },
+  {
+    "name": "swipe: no overlap (old stopped before new loop)",
+    "ok": true,
+    "detail": "stop@10179+320 new@11872"
+  },
+  {
+    "name": "tiger voiceover replays on new page",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "clips load lazily (current + next only)",
+    "ok": true,
+    "detail": "lion.mp3,tiger.mp3,elephant.mp3"
+  },
+  {
+    "name": "fruit: no animal sound",
+    "ok": true,
+    "detail": "0 loops"
+  },
+  {
+    "name": "fruit: name repeated once at ~6s",
+    "ok": true,
+    "detail": "5737ms"
+  },
+  {
+    "name": "mute: speech cancelled",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mute: sound cut ≤ 50ms",
+    "ok": true,
+    "detail": "ramp 0 over 0.030s"
+  },
+  {
+    "name": "mute: persisted",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "mute survives reload",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "muted: nothing speaks or plays",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "home shows Sound credits link",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "credits page lists every clip",
+    "ok": true,
+    "detail": "68 rows"
+  },
+  {
+    "name": "credits show license + author",
+    "ok": true,
+    "detail": ""
+  }
+]

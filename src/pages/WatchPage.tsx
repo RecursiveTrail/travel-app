@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import catalogData from '../data/catalog.json'
 import type { CatalogCategory, CatalogItem } from '../data/types'
 import { backdropSrc, itemImages } from '../data/types'
-import { speakEnThenHi } from '../lib/speech'
+import { useSoundSetting, useSubjectAudio } from '../lib/useSubjectAudio'
 
 type Filter = 'all' | CatalogCategory
 
@@ -15,10 +15,8 @@ export function WatchPage() {
   const [active, setActive] = useState(0)
   const [userPaused, setUserPaused] = useState(false)
   const [holding, setHolding] = useState(false)
-  const [needsGesture, setNeedsGesture] = useState(false)
+  const [soundOn, toggleSound] = useSoundSetting()
   const scrollerRef = useRef<HTMLDivElement | null>(null)
-  const cancelSpeech = useRef<(() => void) | null>(null)
-  const spokenForItem = useRef<string | null>(null)
   const scrollLock = useRef(false)
   const holdTimer = useRef<number | undefined>(undefined)
 
@@ -29,36 +27,16 @@ export function WatchPage() {
 
   useEffect(() => {
     setActive(0)
-    spokenForItem.current = null
     const el = scrollerRef.current
     if (el) el.scrollTop = 0
   }, [filter])
 
   const current = items[active]
-
-  const speakCurrent = useCallback(() => {
-    if (!current) return
-    cancelSpeech.current?.()
-    try {
-      cancelSpeech.current = speakEnThenHi(current.nameEn, current.nameHi)
-      setNeedsGesture(false)
-    } catch {
-      setNeedsGesture(true)
-    }
-  }, [current])
-
-  useEffect(() => {
-    if (!current) {
-      cancelSpeech.current?.()
-      return
-    }
-    if (spokenForItem.current === current.id) return
-    spokenForItem.current = current.id
-    const t = window.setTimeout(() => speakCurrent(), 120)
-    return () => window.clearTimeout(t)
-  }, [current, speakCurrent])
-
-  useEffect(() => () => cancelSpeech.current?.(), [])
+  const { needsGesture, replay: speakCurrent } = useSubjectAudio(
+    current,
+    items.length > 1 ? items[(active + 1) % items.length] : undefined,
+    soundOn,
+  )
 
   const goTo = useCallback(
     (index: number, behavior: ScrollBehavior = 'smooth') => {
@@ -119,14 +97,30 @@ export function WatchPage() {
             </button>
           ))}
         </div>
-        <button
-          type="button"
-          className="btn btn-ghost"
-          style={{ minHeight: 44, padding: '0.35rem 0.8rem', fontSize: '0.85rem' }}
-          onClick={() => setUserPaused((p) => !p)}
-        >
-          {userPaused ? 'Play' : 'Pause'}
-        </button>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: '0.4rem', flexShrink: 0 }}>
+          <button
+            type="button"
+            className="btn btn-ghost"
+            style={{ minHeight: 44, padding: '0.35rem 0.8rem', fontSize: '0.85rem' }}
+            onClick={() => setUserPaused((p) => !p)}
+          >
+            {userPaused ? 'Play' : 'Pause'}
+          </button>
+          <button
+            type="button"
+            className="btn btn-ghost"
+            style={{ minHeight: 44, minWidth: 44, padding: '0.35rem 0.6rem' }}
+            aria-pressed={soundOn}
+            aria-label={soundOn ? 'Sound on' : 'Sound off'}
+            title={soundOn ? 'Sound on' : 'Sound off'}
+            onClick={toggleSound}
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <path d="M11 5 6 9H3v6h3l5 4V5z" fill="currentColor" />
+              {soundOn ? <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" /> : <path d="m16 9 6 6M22 9l-6 6" />}
+            </svg>
+          </button>
+        </div>
       </div>
 
       <div
