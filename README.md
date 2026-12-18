@@ -15,7 +15,7 @@ Mobile-first static app for road-trip **place logging** and toddler **animal ree
 | `/` | Home hub — Log / Places / Watch |
 | `/log` | Native places form → Google Forms `formResponse` (when linked) |
 | `/places` | Newest-first list from published CSV (or sample fixture) |
-| `/watch` | Baby reels (≥100 catalog items, multi-image fade slideshow) |
+| `/watch` | Baby reels (105 subjects, one 10s page each cycling 3–5 photos) |
 
 ## Local development
 
@@ -57,13 +57,19 @@ Repo Settings → Pages → Source: **GitHub Actions**.
 
 ## Catalog
 
-`src/data/catalog.json` — animals / birds / fruits with Wikimedia `images[]` (YouTube retired from Watch).
+`src/data/catalog.json` — 105 animals / birds / fruits. Each has `images[]` of 3–5 photos (`{ src, w, h, focus? }`, Wikimedia `upload.wikimedia.org` 1280px thumbs).
+
+Watch shows **one page per subject** for 10s and crossfades through its photos (10s ÷ count each). Photos are `object-fit: contain` (never cropped) over a blurred, darkened copy of the same photo.
 
 ```bash
 npm run catalog:count
-# optional: re-expand images from Commons
-node scripts/expand-catalog-images.mjs
+node scripts/source-catalog-images.mjs   # rebuild images[] from species articles (en + 10 languages)
+node scripts/audit-images.mjs            # status/type/size/duplicates -> docs/qa/image-audit.md
 ```
+
+- Picks rank by how many Wikipedia language editions use a file, then portrait orientation. Title filters drop maps, specimens, eggs, art, etc.
+- Bad picks found on contact sheets go in `scripts/catalog-image-overrides.json` (`exclude`, `pin`, `count`, `focus`), then rerun the sourcing script.
+- Sourcing uses `*.wikipedia.org` APIs because `commons.wikimedia.org` is blocked on some networks. API responses are cached in the OS temp dir.
 
 ## Sounds
 

@@ -1,55 +1,31 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import catalogData from '../data/catalog.json'
 import type { CatalogCategory, CatalogItem } from '../data/types'
-import { itemImages } from '../data/types'
+import { backdropSrc, itemImages } from '../data/types'
 import { speakEnThenHi } from '../lib/speech'
 
 type Filter = 'all' | CatalogCategory
 
-type FlatSlide = {
-  key: string
-  item: CatalogItem
-  imageUrl: string
-  imageIndex: number
-  isFirstOfItem: boolean
-}
-
 const catalog = catalogData as CatalogItem[]
 const AUTO_MS = 10_000
-const FADE_MS = 750
+const FADE_MS = 600
 
 export function WatchPage() {
   const [filter, setFilter] = useState<Filter>('all')
   const [active, setActive] = useState(0)
   const [userPaused, setUserPaused] = useState(false)
+  const [holding, setHolding] = useState(false)
   const [needsGesture, setNeedsGesture] = useState(false)
   const scrollerRef = useRef<HTMLDivElement | null>(null)
-  const touchRef = useRef(false)
   const cancelSpeech = useRef<(() => void) | null>(null)
   const spokenForItem = useRef<string | null>(null)
   const scrollLock = useRef(false)
+  const holdTimer = useRef<number | undefined>(undefined)
 
   const items = useMemo(() => {
     if (filter === 'all') return catalog
     return catalog.filter((c) => c.category === filter)
   }, [filter])
-
-  const slides: FlatSlide[] = useMemo(() => {
-    const out: FlatSlide[] = []
-    for (const item of items) {
-      const imgs = itemImages(item)
-      imgs.forEach((imageUrl, imageIndex) => {
-        out.push({
-          key: `${item.id}-${imageIndex}`,
-          item,
-          imageUrl,
-          imageIndex,
-          isFirstOfItem: imageIndex === 0,
-        })
-      })
-    }
-    return out
-  }, [items])
 
   useEffect(() => {
     setActive(0)
@@ -58,13 +34,13 @@ export function WatchPage() {
     if (el) el.scrollTop = 0
   }, [filter])
 
-  const current = slides[active]
+  const current = items[active]
 
   const speakCurrent = useCallback(() => {
     if (!current) return
     cancelSpeech.current?.()
     try {
-      cancelSpeech.current = speakEnThenHi(current.item.nameEn, current.item.nameHi)
+      cancelSpeech.current = speakEnThenHi(current.nameEn, current.nameHi)
       setNeedsGesture(false)
     } catch {
       setNeedsGesture(true)
@@ -76,19 +52,19 @@ export function WatchPage() {
       cancelSpeech.current?.()
       return
     }
-    // Speak once per item when entering that item's first image page
-    if (!current.isFirstOfItem) return
-    if (spokenForItem.current === current.item.id) return
-    spokenForItem.current = current.item.id
+    if (spokenForItem.current === current.id) return
+    spokenForItem.current = current.id
     const t = window.setTimeout(() => speakCurrent(), 120)
     return () => window.clearTimeout(t)
   }, [current, speakCurrent])
 
+  useEffect(() => () => cancelSpeech.current?.(), [])
+
   const goTo = useCallback(
     (index: number, behavior: ScrollBehavior = 'smooth') => {
       const el = scrollerRef.current
-      if (!el || !slides.length) return
-      const next = ((index % slides.length) + slides.length) % slides.length
+      if (!el || !items.length) return
+      const next = ((index % items.length) + items.length) % items.length
       const h = el.clientHeight || window.innerHeight
       scrollLock.current = true
       el.scrollTo({ top: next * h, behavior })
@@ -97,36 +73,25 @@ export function WatchPage() {
         scrollLock.current = false
       }, behavior === 'smooth' ? 450 : 50)
     },
-    [slides.length],
+    [items.length],
   )
 
   useEffect(() => {
-    if (!slides.length || userPaused || touchRef.current) return
+    if (!items.length || userPaused || holding) return
     const timer = window.setTimeout(() => goTo(active + 1), AUTO_MS)
     return () => window.clearTimeout(timer)
-  }, [active, slides, userPaused, goTo])
+  }, [active, items, userPaused, holding, goTo])
 
   function onScroll() {
     const el = scrollerRef.current
-    if (!el || !slides.length || scrollLock.current) return
+    if (!el || !items.length || scrollLock.current) return
     const h = el.clientHeight || 1
     const idx = Math.round(el.scrollTop / h)
-    const clamped = Math.max(0, Math.min(slides.length - 1, idx))
+    const clamped = Math.max(0, Math.min(items.length - 1, idx))
     if (clamped !== active) setActive(clamped)
   }
 
-  // Prefetch next 1–2 images
-  useEffect(() => {
-    if (!slides.length) return
-    for (let offset = 1; offset <= 2; offset++) {
-      const next = slides[(active + offset) % slides.length]
-      if (!next?.imageUrl) continue
-      const img = new Image()
-      img.src = next.imageUrl
-    }
-  }, [active, slides])
-
-  if (!slides.length) {
+  if (!items.length) {
     return (
       <main className="page" style={{ color: 'var(--reel-fg)' }}>
         <p>No items for this filter.</p>
@@ -169,32 +134,38 @@ export function WatchPage() {
         ref={scrollerRef}
         onScroll={onScroll}
         onTouchStart={() => {
-          touchRef.current = true
-          setUserPaused(true)
+          window.clearTimeout(holdTimer.current)
+          setHolding(true)
         }}
         onTouchEnd={() => {
-          touchRef.current = false
-          window.setTimeout(() => setUserPaused(false), 1800)
+          holdTimer.current = window.setTimeout(() => setHolding(false), 1800)
         }}
       >
-        {slides.map((slide, i) => (
-          <section className="reel-slide" key={slide.key}>
-            <ImageSlide
-              key={slide.key}
-              item={slide.item}
-              imageUrl={slide.imageUrl}
-              active={i === active}
-              onReplay={speakCurrent}
-              needsGesture={needsGesture && i === active}
-            />
-          </section>
-        ))}
+        {items.map((item, i) => {
+          const distance = Math.min(Math.abs(i - active), items.length - Math.abs(i - active))
+          return (
+            <section className="reel-slide" key={`${filter}-${item.id}`} data-subject={item.id}>
+              {distance <= 2 ? (
+                <SubjectSlide
+                  item={item}
+                  active={i === active}
+                  near={distance === 1}
+                  paused={userPaused}
+                  onReplay={speakCurrent}
+                  needsGesture={needsGesture && i === active}
+                />
+              ) : null}
+            </section>
+          )
+        })}
       </div>
 
       <style>{`
         .watch-root {
-          position: relative;
-          height: 100dvh;
+          position: fixed;
+          inset: 0;
+          width: 100%;
+          height: 100%;
           background: var(--reel-bg);
           color: var(--reel-fg);
           overflow: hidden;
@@ -218,60 +189,119 @@ export function WatchPage() {
           pointer-events: auto;
         }
         .reel-scroller {
-          height: 100%;
+          position: absolute;
+          inset: 0;
           overflow-y: auto;
           scroll-snap-type: y mandatory;
           scroll-behavior: smooth;
           -webkit-overflow-scrolling: touch;
+          overscroll-behavior: contain;
         }
         .reel-slide {
+          position: relative;
           height: 100%;
-          min-height: 100%;
           scroll-snap-align: start;
           scroll-snap-stop: always;
-          position: relative;
+          overflow: hidden;
         }
       `}</style>
     </main>
   )
 }
 
-function ImageSlide({
+function SubjectSlide({
   item,
-  imageUrl,
   active,
+  near,
+  paused,
   onReplay,
   needsGesture,
 }: {
   item: CatalogItem
-  imageUrl: string
   active: boolean
+  near: boolean
+  paused: boolean
   onReplay: () => void
   needsGesture: boolean
 }) {
-  const [failed, setFailed] = useState(false)
+  const photos = useMemo(() => itemImages(item), [item])
+  const [failed, setFailed] = useState<ReadonlySet<number>>(() => new Set())
+  const [step, setStep] = useState(0)
+  const [prevIdx, setPrevIdx] = useState<number | null>(null)
+  const [wasActive, setWasActive] = useState(active)
+
+  if (active !== wasActive) {
+    setWasActive(active)
+    setStep(0)
+    setPrevIdx(null)
+  }
+
+  const usable = photos.map((_, i) => i).filter((i) => !failed.has(i))
+  const shownIdx = usable.length ? usable[step % usable.length] : null
+
+  useEffect(() => {
+    if (!active || paused || usable.length < 2 || step >= usable.length - 1) return
+    const t = window.setTimeout(() => {
+      setPrevIdx(shownIdx)
+      setStep((s) => s + 1)
+    }, AUTO_MS / usable.length)
+    return () => window.clearTimeout(t)
+  }, [active, paused, step, usable.length, shownIdx])
+
+  const markFailed = (i: number) =>
+    setFailed((prev) => {
+      if (prev.has(i)) return prev
+      const next = new Set(prev)
+      next.add(i)
+      return next
+    })
+
+  // Inactive slides only mount the first photo; the active one mounts all so the next fades in loaded.
+  const mounted = active ? usable : usable.slice(0, 1)
 
   return (
     <div
-      className={`img-slide${active ? ' is-active' : ''}`}
+      className={`subject${active ? ' is-active' : ''}`}
       onClick={onReplay}
       role="button"
       tabIndex={0}
+      aria-label={`${item.nameEn}, ${item.nameHi}. Tap to hear.`}
       onKeyDown={(e) => e.key === 'Enter' && onReplay()}
     >
-      {!failed ? (
-        <img
-          src={imageUrl}
-          alt={item.nameEn}
-          loading={active ? 'eager' : 'lazy'}
-          referrerPolicy="no-referrer"
-          onError={() => setFailed(true)}
-        />
-      ) : (
+      {mounted.map((i) => {
+        const photo = photos[i]
+        const on = i === shownIdx
+        const was = i === prevIdx && !on
+        return (
+          <div key={photo.src} className={`photo${on ? ' is-on' : ''}${was ? ' was-on' : ''}`} data-photo={i}>
+            <img className="photo-bg" src={backdropSrc(photo.src)} alt="" aria-hidden loading={active || near ? 'eager' : 'lazy'} referrerPolicy="no-referrer" />
+            <img
+              className="photo-fg"
+              src={photo.src}
+              alt={item.nameEn}
+              width={photo.w}
+              height={photo.h}
+              style={photo.focus ? { objectPosition: photo.focus } : undefined}
+              loading={active || near ? 'eager' : 'lazy'}
+              decoding="async"
+              referrerPolicy="no-referrer"
+              onError={() => markFailed(i)}
+            />
+          </div>
+        )
+      })}
+      {shownIdx === null ? (
         <div className="img-fallback" aria-hidden>
           {item.nameEn.slice(0, 1)}
         </div>
-      )}
+      ) : null}
+      {active && usable.length > 1 ? (
+        <div className="photo-dots" aria-hidden>
+          {usable.map((i, n) => (
+            <span key={i} className={n === step % usable.length ? 'on' : undefined} />
+          ))}
+        </div>
+      ) : null}
       <div className="img-labels">
         <h2 className="name-en">{item.nameEn}</h2>
         <p className="name-hi">{item.nameHi}</p>
@@ -287,27 +317,64 @@ function ImageSlide({
         </button>
       </div>
       <style>{`
-        .img-slide {
-          height: 100%;
-          display: grid;
-          place-items: center;
-          background: #0a1611;
-          cursor: pointer;
+        .subject {
+          position: absolute;
+          inset: 0;
           overflow: hidden;
+          background: var(--reel-bg);
+          cursor: pointer;
         }
-        .img-slide img,
-        .img-fallback {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
+        .photo {
+          position: absolute;
+          inset: 0;
           opacity: 0;
           transition: opacity ${FADE_MS}ms ease;
         }
-        .img-slide.is-active img,
-        .img-slide.is-active .img-fallback {
+        .photo.is-on {
           opacity: 1;
         }
+        .photo-bg,
+        .photo-fg {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+          max-width: none;
+        }
+        .photo-bg {
+          object-fit: cover;
+          filter: blur(24px) brightness(0.5);
+          transform: scale(1.15);
+        }
+        .photo-fg {
+          object-fit: contain;
+          object-position: center;
+        }
+        .subject.is-active .photo.is-on .photo-fg,
+        .subject.is-active .photo.was-on .photo-fg {
+          animation: fg-in 900ms ease-out both;
+        }
+        .subject.is-active .photo.is-on .photo-bg,
+        .subject.is-active .photo.was-on .photo-bg {
+          animation: bg-drift ${AUTO_MS}ms linear both;
+        }
+        @keyframes fg-in {
+          from { transform: scale(0.94); }
+          to { transform: scale(1); }
+        }
+        @keyframes bg-drift {
+          from { transform: scale(1.15) translate(0, 0); }
+          to { transform: scale(1.35) translate(-3%, -2%); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .subject.is-active .photo .photo-fg,
+          .subject.is-active .photo .photo-bg {
+            animation: none;
+          }
+        }
         .img-fallback {
+          position: absolute;
+          inset: 0;
           display: grid;
           place-items: center;
           font-family: var(--font-display);
@@ -315,32 +382,57 @@ function ImageSlide({
           color: var(--accent-2);
           background: radial-gradient(circle at 30% 20%, #1d3b2c, #0a1611 70%);
         }
+        .photo-dots {
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: calc(4.4rem + env(safe-area-inset-top, 0px));
+          z-index: 2;
+          display: flex;
+          justify-content: center;
+          gap: 6px;
+          pointer-events: none;
+        }
+        .photo-dots span {
+          width: 7px;
+          height: 7px;
+          border-radius: 50%;
+          background: rgba(247, 255, 249, 0.4);
+          transition: background ${FADE_MS}ms ease, transform ${FADE_MS}ms ease;
+        }
+        .photo-dots span.on {
+          background: var(--accent-2);
+          transform: scale(1.3);
+        }
         .img-labels {
           position: absolute;
           left: 0;
           right: 0;
-          bottom: calc(var(--nav-h) + 1rem);
-          padding: 1rem 1.25rem;
-          background: linear-gradient(transparent, rgba(15,31,24,0.92));
+          bottom: 0;
+          z-index: 2;
+          padding: 2.5rem 1.25rem calc(var(--nav-h) + var(--safe-bottom) + 0.9rem);
+          background: linear-gradient(transparent, rgba(15,31,24,0.88) 55%);
           text-align: center;
           opacity: 0;
           transform: translateY(8px);
           transition: opacity ${FADE_MS}ms ease, transform ${FADE_MS}ms ease;
         }
-        .img-slide.is-active .img-labels {
+        .subject.is-active .img-labels {
           opacity: 1;
           transform: none;
         }
         .name-en {
           margin: 0;
           font-family: var(--font-display);
-          font-size: clamp(2.5rem, 10vw, 4rem);
+          font-size: clamp(2.2rem, 9vw, 3.6rem);
           line-height: 1;
+          text-shadow: 0 2px 12px rgba(0,0,0,0.45);
         }
         .name-hi {
-          margin: 0.35rem 0 0.85rem;
-          font-size: clamp(1.4rem, 6vw, 2.2rem);
-          opacity: 0.92;
+          margin: 0.3rem 0 0.7rem;
+          font-size: clamp(1.3rem, 5.5vw, 2rem);
+          opacity: 0.95;
+          text-shadow: 0 2px 10px rgba(0,0,0,0.45);
         }
       `}</style>
     </div>

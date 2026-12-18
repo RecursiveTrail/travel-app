@@ -1,0 +1,903 @@
+{
+  "articles": {
+    "elephant": [
+      "Elephant",
+      "African bush elephant",
+      "Asian elephant"
+    ],
+    "monkey": [
+      "Monkey",
+      "Rhesus macaque",
+      "Bonnet macaque"
+    ],
+    "panda": [
+      "Giant panda"
+    ],
+    "bear": [
+      "Brown bear",
+      "Bear"
+    ],
+    "wolf": [
+      "Wolf"
+    ],
+    "fox": [
+      "Red fox"
+    ],
+    "deer": [
+      "Deer",
+      "Chital",
+      "Red deer"
+    ],
+    "rabbit": [
+      "Rabbit",
+      "European rabbit",
+      "Domestic rabbit"
+    ],
+    "squirrel": [
+      "Squirrel",
+      "Red squirrel",
+      "Eastern gray squirrel"
+    ],
+    "hedgehog": [
+      "Hedgehog",
+      "European hedgehog"
+    ],
+    "hippo": [
+      "Hippopotamus"
+    ],
+    "rhino": [
+      "Rhinoceros",
+      "White rhinoceros",
+      "Indian rhinoceros"
+    ],
+    "camel": [
+      "Camel",
+      "Dromedary",
+      "Bactrian camel"
+    ],
+    "donkey": [
+      "Donkey"
+    ],
+    "cow": [
+      "Cattle",
+      "Cow"
+    ],
+    "buffalo": [
+      "Water buffalo"
+    ],
+    "goat": [
+      "Goat"
+    ],
+    "pig": [
+      "Pig",
+      "Domestic pig"
+    ],
+    "cat": [
+      "Cat"
+    ],
+    "dog": [
+      "Dog"
+    ],
+    "mouse": [
+      "House mouse"
+    ],
+    "hamster": [
+      "Hamster",
+      "Golden hamster"
+    ],
+    "otter": [
+      "Otter",
+      "Eurasian otter",
+      "Sea otter"
+    ],
+    "seal": [
+      "Harbor seal",
+      "Grey seal",
+      "Earless seal"
+    ],
+    "dolphin": [
+      "Common bottlenose dolphin",
+      "Dolphin"
+    ],
+    "whale": [
+      "Humpback whale",
+      "Whale"
+    ],
+    "shark": [
+      "Shark",
+      "Great white shark",
+      "Whale shark"
+    ],
+    "turtle": [
+      "Sea turtle",
+      "Green sea turtle",
+      "Turtle"
+    ],
+    "frog": [
+      "Frog",
+      "Common frog"
+    ],
+    "crocodile": [
+      "Crocodile",
+      "Saltwater crocodile",
+      "Mugger crocodile"
+    ],
+    "snake": [
+      "Snake",
+      "Indian cobra",
+      "Ball python"
+    ],
+    "lizard": [
+      "Lizard",
+      "Green iguana"
+    ],
+    "chameleon": [
+      "Chameleon",
+      "Veiled chameleon",
+      "Panther chameleon"
+    ],
+    "penguin": [
+      "Penguin",
+      "Emperor penguin",
+      "King penguin"
+    ],
+    "leopard": [
+      "Leopard"
+    ],
+    "jaguar": [
+      "Jaguar"
+    ],
+    "eagle": [
+      "Eagle",
+      "Golden eagle",
+      "Bald eagle"
+    ],
+    "owl": [
+      "Owl",
+      "Barn owl",
+      "Snowy owl"
+    ],
+    "parrot": [
+      "Parrot",
+      "Rose-ringed parakeet",
+      "Grey parrot"
+    ],
+    "peacock": [
+      "Indian peafowl",
+      "Peafowl"
+    ],
+    "sparrow": [
+      "House sparrow"
+    ],
+    "crow": [
+      "House crow",
+      "Carrion crow",
+      "Crow"
+    ],
+    "pigeon": [
+      "Rock dove"
+    ],
+    "duck": [
+      "Mallard",
+      "Duck"
+    ],
+    "swan": [
+      "Mute swan",
+      "Swan"
+    ],
+    "goose": [
+      "Greylag goose",
+      "Goose",
+      "Canada goose"
+    ],
+    "hen": [
+      "Chicken",
+      "Hen"
+    ],
+    "rooster": [
+      "Rooster",
+      "Chicken",
+      "Red junglefowl"
+    ],
+    "flamingo": [
+      "Flamingo",
+      "Greater flamingo",
+      "American flamingo"
+    ],
+    "pelican": [
+      "Pelican",
+      "Great white pelican",
+      "Brown pelican"
+    ],
+    "crane": [
+      "Crane (bird)",
+      "Sarus crane",
+      "Common crane"
+    ],
+    "stork": [
+      "White stork",
+      "Stork"
+    ],
+    "heron": [
+      "Grey heron",
+      "Heron"
+    ],
+    "kingfisher": [
+      "Common kingfisher",
+      "Kingfisher",
+      "White-throated kingfisher"
+    ],
+    "woodpecker": [
+      "Woodpecker",
+      "Great spotted woodpecker"
+    ],
+    "hummingbird": [
+      "Hummingbird"
+    ],
+    "toucan": [
+      "Toucan",
+      "Toco toucan"
+    ],
+    "macaw": [
+      "Macaw",
+      "Blue-and-yellow macaw",
+      "Scarlet macaw"
+    ],
+    "cockatoo": [
+      "Cockatoo",
+      "Sulphur-crested cockatoo"
+    ],
+    "canary": [
+      "Domestic canary",
+      "Atlantic canary"
+    ],
+    "robin": [
+      "European robin"
+    ],
+    "bluejay": [
+      "Blue jay"
+    ],
+    "cardinal": [
+      "Northern cardinal"
+    ],
+    "dove": [
+      "Dove",
+      "Eurasian collared dove",
+      "Spotted dove"
+    ],
+    "seagull": [
+      "Gull",
+      "European herring gull"
+    ],
+    "albatross": [
+      "Albatross",
+      "Wandering albatross",
+      "Laysan albatross"
+    ],
+    "ostrich": [
+      "Common ostrich",
+      "Ostrich"
+    ],
+    "emu": [
+      "Emu"
+    ],
+    "kiwi": [
+      "Kiwi (bird)",
+      "North Island brown kiwi"
+    ],
+    "falcon": [
+      "Peregrine falcon",
+      "Falcon"
+    ],
+    "hawk": [
+      "Hawk",
+      "Red-tailed hawk"
+    ],
+    "vulture": [
+      "Vulture",
+      "Griffon vulture"
+    ],
+    "magpie": [
+      "Eurasian magpie",
+      "Magpie"
+    ],
+    "raven": [
+      "Common raven"
+    ],
+    "starling": [
+      "Common starling"
+    ],
+    "myna": [
+      "Common myna"
+    ],
+    "orange": [
+      "Orange (fruit)"
+    ],
+    "grape": [
+      "Grape"
+    ],
+    "cherry": [
+      "Cherry"
+    ],
+    "peach": [
+      "Peach"
+    ],
+    "pear": [
+      "Pear"
+    ],
+    "kiwi-fruit": [
+      "Kiwifruit"
+    ],
+    "lemon": [
+      "Lemon"
+    ],
+    "coconut": [
+      "Coconut"
+    ],
+    "blueberry": [
+      "Blueberry"
+    ],
+    "raspberry": [
+      "Raspberry"
+    ]
+  },
+  "avocado": {
+    "exclude": [
+      "Avocado 13.JPG",
+      "Avocado Seedling.jpg",
+      "Persea americana (Avocado) Sprout 08May2010.JPG",
+      "Persea americana1.JPG",
+      "Starr 060928-0513 Persea americana-2.jpg",
+      "Avocado 7.JPG",
+      "Starr 060928-0513 Persea americana.jpg",
+      "Persea americana20090705 42.jpg"
+    ]
+  },
+  "banana": {
+    "exclude": [
+      "Baker Banana.jpg",
+      "BananasBlueBagStLucia.jpg"
+    ]
+  },
+  "camel": {
+    "exclude": [
+      "Dromedary heart.jpg",
+      "Camel kidney (longitudinal cut).- FMVZ USP-30.jpg"
+    ]
+  },
+  "canary": {
+    "exclude": [
+      "Serinus canaria MHNT 223 Tenerife 2000m pin RdN.jpg"
+    ]
+  },
+  "cat": {
+    "exclude": [
+      "Katzenohr seitlich.JPG",
+      "Radiography of a pregnant cat.jpg",
+      "Cat claw closeup.jpg",
+      "Exemple de races de chats présentes sur Terre.jpg",
+      "KATZENKRALLE Anatomische Skizze.jpg",
+      "Cat eating a rabbit.jpeg",
+      "Feral Cat (5573630708).jpg"
+    ]
+  },
+  "chameleon": {
+    "exclude": [
+      "Chamaeleonidae-01.jpg"
+    ]
+  },
+  "cheetah": {
+    "exclude": [
+      "King cheetah.jpg",
+      "Acinonyx jubatus King Cheetah.jpg"
+    ]
+  },
+  "cherry": {
+    "exclude": [
+      "Salvatore Postiglione Kirschenzeit.jpg"
+    ]
+  },
+  "coconut": {
+    "exclude": [
+      "Cocos nucifera - Köhler–s Medizinal-Pflanzen-187.jpg",
+      "Coconut germinating on Black Sand Beach, Island of Hawaii.JPG",
+      "Cocos nucifera (11124377083).jpg",
+      "Efate East - Very old coconut plantations - panoramio.jpg",
+      "Coconut-butter.JPG"
+    ],
+    "count": 4
+  },
+  "cow": {
+    "exclude": [
+      "Artificial insemination of a dairy cow.jpg"
+    ]
+  },
+  "crocodile": {
+    "exclude": [
+      "Crocodylus-krokodilskopf.jpg",
+      "0 Tête de crocodile naturalisée.jpg"
+    ]
+  },
+  "crow": {
+    "exclude": [
+      "Corvus macrorhynchos MHNT.ZOO.2010.11.170.6.jpg"
+    ]
+  },
+  "dog": {
+    "exclude": [
+      "Assemblage chien.jpg",
+      "U.S. Air Force military working dog Jackson sits on a U.S. Army M2A3 Bradley Fighting Vehicle before heading out on a mission in Kahn Bani Sahd, Iraq, Feb. 13, 2007.jpg",
+      "Rabid dog.jpg",
+      "Hundefutter.jpg",
+      "Walking the dog (1945527533).jpg",
+      "DogMeat-Hanoi1.jpg"
+    ]
+  },
+  "dolphin": {
+    "exclude": [
+      "NMMP dolphin with locator.jpeg"
+    ]
+  },
+  "donkey": {
+    "exclude": [
+      "Burros en un relieve egipcio en piedra caliza, Imperio Antiguo, Museo Egipcio de Berlín.jpg"
+    ]
+  },
+  "dove": {
+    "exclude": [
+      "Tourterelle turque MHNT.jpg"
+    ]
+  },
+  "elephant": {
+    "exclude": [
+      "Elephant trainer Dan Koehl elephant Bonniface Victoria Falls 2005.jpg",
+      "Elephant576.JPG"
+    ]
+  },
+  "emu": {
+    "exclude": [
+      "Dromaius novaehollandiae MHNT.ZOO.2010.11.1.7.jpg",
+      "Emu Gelege.jpg",
+      "Emu caller.jpg"
+    ]
+  },
+  "exclude": [],
+  "falcon": {
+    "exclude": [
+      "FalcoPeregrinusBabylonicusGould.jpg"
+    ]
+  },
+  "focus": {},
+  "fox": {
+    "exclude": [
+      "Fox0290.jpg",
+      "Bruno Liljefors - Beagle and Fox.jpg",
+      "Vulpes vulpes Mutation.jpg",
+      "Vulpes vulpes (cross fox) Norway & Canada.jpg"
+    ]
+  },
+  "goat": {
+    "exclude": [
+      "Oinochoe Wild Goat Louvre A311.jpg"
+    ]
+  },
+  "goose": {
+    "exclude": [
+      "Branta canadensis MHNT.ZOO.2010.11.13.6.jpg"
+    ]
+  },
+  "guava": {
+    "exclude": [
+      "Psidium guajava Blanco1.48.jpg",
+      "Folhas de goiabeira (em tupi arasagûasu, 'araçá grande), Psidium guajava.jpg",
+      "Psidium guajava2952420494.jpg",
+      "Psidium guajava Blanco1.48-cropped.jpg",
+      "Psidium guajava2951571791.jpg",
+      "Guava oil.JPG",
+      "Psidium guajava.jpg"
+    ]
+  },
+  "hamster": {
+    "exclude": [
+      "Hamster fight.jpg"
+    ]
+  },
+  "hawk": {
+    "exclude": [
+      "Buteo calurus.jpg",
+      "Roadside hawk (Rupornis magnirostris) immature 2.jpg",
+      "Accipiter badius MHNT.ZOO.2010.11.94.1.jpg"
+    ]
+  },
+  "hedgehog": {
+    "exclude": [
+      "Rhyton hedgehog Mycenaean, Staatliche Antikensammlungen Munich 120521.jpg"
+    ]
+  },
+  "hen": {
+    "exclude": [
+      "Industrial-Chicken-Coop.JPG"
+    ]
+  },
+  "hippo": {
+    "exclude": [
+      "Hippopotamus amphibius in Tanzania 2838 Nevit.jpg"
+    ]
+  },
+  "horse": {
+    "exclude": [
+      "Pferdeauge.jpg"
+    ]
+  },
+  "hummingbird": {
+    "exclude": [
+      "Haeckel Trochilidae.jpg"
+    ]
+  },
+  "jaguar": {
+    "exclude": [
+      "Panthera onca hernandesii.jpg",
+      "Jaguar warrior.jpg",
+      "3 Jaguars killing a Caiman, Parque Estadual Encontro das Águas Thomas-Fuhrmann.jpg"
+    ]
+  },
+  "kiwi": {
+    "exclude": [
+      "Detail of bottom border of Māori kahu kiwi.jpg",
+      "Apteryx australis TZSL.jpg",
+      "ApteryxHaastiiMKeulemans.jpg",
+      "Dissected Kiwi.jpg"
+    ]
+  },
+  "kiwi-fruit": {
+    "exclude": [
+      "Actinidia fruits.jpg"
+    ]
+  },
+  "koala": {
+    "exclude": [
+      "Koala Foetus Almost At Birth.jpg"
+    ]
+  },
+  "lemon": {
+    "exclude": [
+      "Lemon-citrus limon seedling.jpg",
+      "Citrus limon - Lemon tree - Limonero - Limoeiro.JPG",
+      "Citrus limon a.JPG"
+    ]
+  },
+  "leopard": {
+    "exclude": [
+      "Leopard crossing.jpg",
+      "LeopardusJaponensisWolf.jpg"
+    ]
+  },
+  "magpie": {
+    "exclude": [
+      "Nederlandsche vogelen (KB) - Pica pica (002a).jpg",
+      "Pica pica pica MHNT.ZOO.2010.11.169.1.jpg"
+    ]
+  },
+  "mango": {
+    "exclude": [
+      "Flavor chemicals of \"Alphonso\" mango.jpg",
+      "Mango blossoms.jpg",
+      "Owoce Mango.jpg",
+      "MANGOTREE247.JPG"
+    ]
+  },
+  "monkey": {
+    "exclude": [
+      "Affe vor Skelett.jpg"
+    ]
+  },
+  "mouse": {
+    "exclude": [
+      "Mus musculus MHNT.ZOO.2010.11.236.29.jpg",
+      "Mausfras.JPG",
+      "Mus musculus 04 10th day.jpg"
+    ]
+  },
+  "myna": {
+    "exclude": [
+      "Acridotheres tristis MHNT 227 La Reunion.jpg",
+      "Common Myna bathing.JPG"
+    ]
+  },
+  "orange": {
+    "exclude": [
+      "OUDRY Orange Tree.jpg",
+      "Yellow Oranges and Green Tangerines (橙黃橘綠) by Zhao Lingrang (趙令穰).jpg",
+      "Orange tree fruiting.jpg"
+    ]
+  },
+  "ostrich": {
+    "exclude": [
+      "Avestruz alta.jpg",
+      "Arabian Ostrich hunt.jpg",
+      "Struthio camelus MWNH 0028.JPG",
+      "Straußenei Lampe.jpg"
+    ]
+  },
+  "panda": {
+    "exclude": [
+      "Chengdu-pandas-d18.jpg"
+    ]
+  },
+  "papaya": {
+    "exclude": [
+      "Carica papaya - Köhler–s Medizinal-Pflanzen-029.jpg",
+      "Carica papaya1.jpg",
+      "Carica papaya 004.JPG",
+      "Papayer-mâle-Réunion.JPG",
+      "Papaya tree DRC.jpg",
+      "Carica papaya fl fem.jpg"
+    ]
+  },
+  "peach": {
+    "exclude": [
+      "Prunus-persica Color-variation.jpg",
+      "Claude Monet - Das Pfirsichglas.jpg",
+      "Pfirsichbluete 01.jpg",
+      "Peachblossoms3800ppx.JPG",
+      "Prunus persica pit.jpg"
+    ]
+  },
+  "peacock": {
+    "exclude": [
+      "Pavo cristatus MHNT.ZOO.2010.11.10.4.jpg"
+    ]
+  },
+  "pear": {
+    "exclude": [
+      "Pyrus communis (Perenboomgaard).jpg",
+      "Pyrus communis.jpg",
+      "Bradford pear fall 0760.JPG",
+      "Grusza wierzbolistna Pyrus salicifolia var Pendula RB1.JPG",
+      "PearBlossomsCalifornia.jpg"
+    ]
+  },
+  "pig": {
+    "exclude": [
+      "Domestic pig heart.jpg"
+    ]
+  },
+  "pigeon": {
+    "exclude": [
+      "Columba livia MHNT.ZOO.2010.11.73.7.jpg"
+    ]
+  },
+  "pin": {},
+  "pineapple": {
+    "exclude": [
+      "Male pollen cones of Pinus Canariensis looking like a pineapple.jpg",
+      "Ananas fructu ovato, carne albida - Carduus Brasilianus, foliis Aloes. (Pineapple) (NYPL b14444147-1125000).jpg",
+      "Ananas comosus 002.JPG",
+      "Owoce Ananas.jpg",
+      "Pineapple field.jpg"
+    ]
+  },
+  "pomegranate": {
+    "exclude": [
+      "Porteur offrandes grenades.jpg",
+      "Punica granatum Tunisia 2011.jpg"
+    ]
+  },
+  "rabbit": {
+    "exclude": [
+      "Droppings feral rabbit.jpg",
+      "RabbitMyxomatoseHead.JPG"
+    ]
+  },
+  "raven": {
+    "exclude": [
+      "Corvus corax tingitanus MHNT 232 HdB Djebel Messaad Algerie.jpg",
+      "Korp - Common raven - (Corvus corax) - Ystad - 2025.jpg"
+    ]
+  },
+  "rhino": {
+    "exclude": [
+      "RhinoHuntBabur.jpg",
+      "Rhinoceros unicornis (posterior).jpg"
+    ]
+  },
+  "rooster": {
+    "exclude": [
+      "Gallus gallus female - Kaeng Krachan.jpg",
+      "Gallus gallus MHNT.ZOO.2010.11.5.11.jpg",
+      "Red Junglefowl (Gallus gallus) लुईचे.jpg",
+      "Gallus gallus, Khao Yai Lam Ta Khong, Thailand 477443293.jpg"
+    ]
+  },
+  "seagull": {
+    "exclude": [
+      "Chroicocephalus ridibundus MHNT.ZOO.2010.11.128.1.jpg"
+    ]
+  },
+  "seal": {
+    "exclude": [
+      "Seal kidney-- FMVZ USP-08.jpg"
+    ]
+  },
+  "shark": {
+    "exclude": [
+      "Tiger shark, Hawaii Aii.jpg",
+      "Chinese cuisine-Shark fin soup-01.jpg",
+      "Sharks-coll-001.jpg"
+    ]
+  },
+  "snake": {
+    "exclude": [
+      "Snakes Diversity.jpg",
+      "Snake in basket.jpg"
+    ]
+  },
+  "sparrow": {
+    "exclude": [
+      "Tree of sparrows.jpg",
+      "Nederlandsche vogelen (KB) - Passer montanus (078b).jpg",
+      "Passer (Naumann).jpg"
+    ]
+  },
+  "squirrel": {
+    "exclude": [
+      "Baby of squirrel.jpg",
+      "Indian Palm Squirrel Bangalore 2009.jpg"
+    ]
+  },
+  "starling": {
+    "exclude": [
+      "SturnusPorphyronotusSmit.jpg",
+      "Sturnus vulgaris-Feeding Nestling-1.jpg",
+      "Sturnus vulgaris stop on migration.jpg"
+    ]
+  },
+  "stork": {
+    "exclude": [
+      "Stork moral education.jpg"
+    ]
+  },
+  "strawberry": {
+    "exclude": [
+      "Chocolate strawberries.jpg",
+      "Fragaria ×ananassa TK 2021-05-16 1.jpg"
+    ]
+  },
+  "tokens": {
+    "monkey": [
+      "monkey",
+      "macaque",
+      "macaca",
+      "langur",
+      "baboon",
+      "capuchin"
+    ],
+    "hen": [
+      "hen",
+      "chicken",
+      "gallus",
+      "huhn",
+      "gallina",
+      "poule"
+    ],
+    "rooster": [
+      "rooster",
+      "cock",
+      "hahn",
+      "gallo",
+      "coq",
+      "junglefowl",
+      "gallus"
+    ],
+    "mouse": [
+      "mouse",
+      "mus musculus",
+      "maus",
+      "souris"
+    ],
+    "seal": [
+      "seal",
+      "phoca",
+      "halichoerus",
+      "robbe",
+      "phoque",
+      "seehund"
+    ],
+    "crane": [
+      "crane",
+      "grus",
+      "antigone",
+      "kranich"
+    ],
+    "kiwi": [
+      "kiwi",
+      "apteryx"
+    ],
+    "kiwi-fruit": [
+      "kiwi",
+      "actinidia"
+    ],
+    "cow": [
+      "cow",
+      "cattle",
+      "bos taurus",
+      "bos indicus",
+      "zebu",
+      "rind",
+      "kuh",
+      "vache"
+    ],
+    "buffalo": [
+      "buffalo",
+      "bubalus",
+      "büffel",
+      "buffle",
+      "bufalo"
+    ],
+    "dove": [
+      "dove",
+      "streptopelia",
+      "columba",
+      "taube",
+      "tourterelle"
+    ],
+    "pigeon": [
+      "pigeon",
+      "columba livia",
+      "rock dove",
+      "taube"
+    ],
+    "seagull": [
+      "gull",
+      "larus",
+      "möwe",
+      "goéland",
+      "gaviota",
+      "mouette"
+    ],
+    "peacock": [
+      "peacock",
+      "peafowl",
+      "pavo",
+      "pfau",
+      "paon",
+      "peahen"
+    ],
+    "crow": [
+      "crow",
+      "corvus",
+      "krähe",
+      "corneille"
+    ],
+    "raven": [
+      "raven",
+      "corvus corax",
+      "kolkrabe"
+    ]
+  },
+  "turtle": {
+    "exclude": [
+      "Turtles-Tortoises-Terrapins.jpg",
+      "Haeckel Chelonia.jpg",
+      "Origin of Turtle Body Plan.jpg",
+      "Turtle diversity.jpg"
+    ]
+  },
+  "watermelon": {
+    "exclude": [
+      "Densuke watermelon.jpg"
+    ]
+  },
+  "wolf": {
+    "exclude": [
+      "Canis lupus resting in front of den.jpg"
+    ]
+  },
+  "woodpecker": {
+    "exclude": [
+      "Woodpecker feeding holes.JPG",
+      "WoodpeckerHoles.jpg",
+      "Dendrocopos leucotos.jpg"
+    ]
+  }
+}
