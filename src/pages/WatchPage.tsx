@@ -4,6 +4,7 @@ import catalogData from '../data/catalog.json'
 import type { CatalogCategory, CatalogItem } from '../data/types'
 import { backdropSrc, itemImages } from '../data/types'
 import { useSoundSetting, useSubjectAudio } from '../lib/useSubjectAudio'
+import { useNoZoom } from '../lib/useNoZoom'
 import { useWakeLock } from '../lib/useWakeLock'
 
 type Filter = 'all' | CatalogCategory
@@ -42,6 +43,7 @@ export function WatchPage() {
   const [soundOn, toggleSound] = useSoundSetting()
   const landscape = useMediaQuery(LANDSCAPE_PHONE)
   useWakeLock(!userPaused)
+  useNoZoom()
   const [chromeHidden, setChromeHidden] = useState(false)
   const [chromeWake, setChromeWake] = useState(0)
   const [wasLandscape, setWasLandscape] = useState(landscape)
@@ -165,7 +167,18 @@ export function WatchPage() {
 
   function onPointerDown(e: ReactPointerEvent) {
     wakeChrome()
-    if (e.pointerType === 'mouse' || !e.isPrimary || items.length < 2) return
+    if (e.pointerType !== 'mouse' && !e.isPrimary) {
+      // A second finger means a pinch, not a swipe.
+      const d = drag.current
+      drag.current = null
+      if (d?.on) {
+        suppressClickUntil.current = e.timeStamp + 500
+        setTrack('0px', true)
+        setMoving(false)
+      }
+      return
+    }
+    if (e.pointerType === 'mouse' || items.length < 2) return
     drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, dy: 0, on: false }
   }
 
@@ -335,6 +348,9 @@ export function WatchPage() {
           -webkit-user-select: none;
           user-select: none;
           -webkit-touch-callout: none;
+        }
+        .watch-root button {
+          touch-action: manipulation;
         }
         .bottom-nav.reels-nav {
           touch-action: none;

@@ -67,6 +67,8 @@ Watch shows **one page per subject** for 10s and crossfades through its photos (
 
 Paging on Watch is an explicit gesture pager, not native scroll-snap: pointer events on `.watch-root` (`touch-action: none`) drag a `transform` track; ≥40px or a flick pages, a shorter drag springs back, taps under 10px pass through. It wraps both ways, and any page change restarts the 10s timer. Desktop: wheel/trackpad (one page per gesture) and ↑/↓. QA: `docs/qa/swipe/qa-swipe.mjs` (real CDP touch swipes in iPhone 13 / Pixel 7 emulation).
 
+Zoom is locked on Watch only (`src/lib/useNoZoom.ts`): the viewport meta gets `maximum-scale=1, user-scalable=no` while mounted and is restored exactly on unmount; iOS `gesture*` events, multi-touch `touchmove`, a second `touchend` within 300ms on non-buttons, and `ctrl+wheel` are `preventDefault`ed. A second finger cancels a pager drag, so a pinch never pages. Other routes keep normal zoom. QA: `docs/qa/no-zoom/qa-no-zoom.mjs`.
+
 ```bash
 npm run catalog:count
 node scripts/source-catalog-images.mjs   # rebuild images[] from species articles (en + 10 languages)
