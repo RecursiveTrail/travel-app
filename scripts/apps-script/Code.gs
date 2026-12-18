@@ -1,4 +1,7 @@
-// TrailTots Places API: standalone Apps Script web app for "TrailTots Places Log".
+// UNUSED: setup/reference only. The app makes no runtime calls to Apps Script; it saves through the
+// Google Form (`formResponse`) and reads the public Sheet CSV. See docs/ops-sheet.md and setup-form.gs.
+//
+// TrailTots Places API (v1, retired): standalone Apps Script web app for "TrailTots Places Log".
 // Deploy: Deploy > New deployment > Web app, Execute as: Me, Who has access: Anyone.
 // The app POSTs JSON as text/plain (no CORS preflight) and GETs the list as JSON.
 

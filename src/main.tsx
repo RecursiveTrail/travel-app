@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import './styles/places.css'
 import App from './App.tsx'
-import { startPendingSync } from './lib/placesApi'
+import { startPendingSync } from './lib/places'
 
 startPendingSync()
 

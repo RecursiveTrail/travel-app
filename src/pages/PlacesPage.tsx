@@ -1,14 +1,13 @@
 import { useCallback, useEffect, useState } from 'react'
 import {
   PENDING_EVENT,
-  PLACES_API_URL,
+  PLACES_CSV_READY,
   fetchPlaces,
   flushPending,
   readPending,
-  removePending,
   type PendingPlace,
   type PlaceRow,
-} from '../lib/placesApi'
+} from '../lib/places'
 
 function updatedLabel(at: number, now: number): string {
   const mins = Math.floor((now - at) / 60000)
@@ -41,7 +40,7 @@ export function PlacesPage() {
   const [now, setNow] = useState(() => Date.now())
 
   const load = useCallback(async () => {
-    if (!PLACES_API_URL) {
+    if (!PLACES_CSV_READY) {
       setLoading(false)
       setError("The trip sheet link isn't set up in this build yet.")
       return
@@ -52,19 +51,29 @@ export function PlacesPage() {
       setRows(await fetchPlaces())
       setUpdatedAt(Date.now())
       setNow(Date.now())
-      if ((await flushPending()) > 0) {
-        setRows(await fetchPlaces())
-        setUpdatedAt(Date.now())
-      }
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to load places')
+      return
     } finally {
       setLoading(false)
+    }
+    if (readPending().length === 0) return
+    if ((await flushPending()) > 0) {
+      try {
+        setRows(await fetchPlaces())
+        setUpdatedAt(Date.now())
+        setNow(Date.now())
+      } catch {
+        // The list from a moment ago is still shown.
+      }
     }
   }, [])
 
   useEffect(() => {
     void load()
+    const onOnline = () => void load()
+    window.addEventListener('online', onOnline)
+    return () => window.removeEventListener('online', onOnline)
   }, [load])
 
   useEffect(() => {
@@ -95,7 +104,7 @@ export function PlacesPage() {
           className="btn btn-secondary places-refresh"
           type="button"
           onClick={() => void load()}
-          disabled={loading || !PLACES_API_URL}
+          disabled={loading || !PLACES_CSV_READY}
           aria-busy={loading}
         >
           {loading && <span className="places-spinner" aria-hidden="true" />}
@@ -108,10 +117,17 @@ export function PlacesPage() {
       </p>
 
       {error && !loading && (
-        <p role="alert" className="places-notice places-notice-error">
-          {error}
-          {rows.length > 0 ? ' Showing the last list loaded.' : ''}
-        </p>
+        <div role="alert" className="places-notice places-notice-error">
+          <span>
+            {error}
+            {rows.length > 0 ? ' Showing the last list loaded.' : ''}
+          </span>
+          {PLACES_CSV_READY && (
+            <button className="btn btn-secondary" type="button" onClick={() => void load()} style={{ justifySelf: 'start' }}>
+              Retry
+            </button>
+          )}
+        </div>
       )}
       {empty && <p className="muted">No places yet. Log one from the Log tab.</p>}
 
@@ -122,16 +138,7 @@ export function PlacesPage() {
               {item.payload.placeName} <span className="places-tag">Not sent yet</span>
             </strong>
             <PlaceDetails row={item.payload} />
-            {item.rejected ? (
-              <span className="places-pending-note">
-                The sheet refused this entry: {item.lastError}{' '}
-                <button className="btn btn-ghost" type="button" onClick={() => removePending(item.id)}>
-                  Discard
-                </button>
-              </span>
-            ) : (
-              <span className="places-pending-note">Saved on phone, will send when online.</span>
-            )}
+            <span className="places-pending-note">{item.lastError ?? 'Saved on phone, will send when online.'}</span>
           </article>
         ))}
         {rows.map((row, i) => (

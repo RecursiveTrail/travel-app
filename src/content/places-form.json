@@ -1,4 +1,8 @@
 {
+  "status": "live",
+  "action": "https://docs.google.com/forms/d/e/1FAIpQLSc9j8zfgAVxlmb2fsRG2IRIOTKx2NJw7LihdwitT65DV9PN1A/formResponse",
+  "method": "POST",
+  "sheetCsvUrl": "https://docs.google.com/spreadsheets/d/1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI/gviz/tq?tqx=out:csv&sheet=places",
   "minSubmitMs": 2500,
   "honeypotName": "website_url",
   "spreadsheetId": "1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI",
@@ -6,18 +10,21 @@
   "sheetTab": "places",
   "fields": {
     "placeName": {
+      "entry": "entry.1127577460",
       "label": "Place name",
       "type": "text",
       "required": true,
       "placeholder": "Cafe by the lake"
     },
     "mapsLink": {
+      "entry": "entry.577634893",
       "label": "Google Maps link",
       "type": "url",
       "required": true,
       "placeholder": "https://maps.google.com/…"
     },
     "category": {
+      "entry": "entry.1106364923",
       "label": "Category",
       "type": "select",
       "required": true,
@@ -34,6 +41,7 @@
       ]
     },
     "visitStatus": {
+      "entry": "entry.1508398348",
       "label": "Visit status",
       "type": "select",
       "required": true,
@@ -45,6 +53,7 @@
       ]
     },
     "kidFriendly": {
+      "entry": "entry.2092518711",
       "label": "Kid-friendly",
       "type": "select",
       "required": false,
@@ -56,6 +65,7 @@
       ]
     },
     "rating": {
+      "entry": "entry.866597588",
       "label": "Rating",
       "type": "select",
       "required": false,
@@ -69,6 +79,7 @@
       ]
     },
     "notes": {
+      "entry": "entry.2135354746",
       "label": "Notes",
       "type": "textarea",
       "required": false,
@@ -76,12 +87,14 @@
       "rows": 3
     },
     "tripDay": {
+      "entry": "entry.653109474",
       "label": "Trip day",
       "type": "text",
       "required": false,
       "placeholder": "Day 1"
     },
     "submittedBy": {
+      "entry": "entry.19944759",
       "label": "Submitted by",
       "type": "text",
       "required": false,

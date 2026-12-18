@@ -1,16 +1,7 @@
 import { useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import formConfig from '../content/places-form.json'
-import {
-  PLACES_API_URL,
-  RejectedError,
-  queuePlace,
-  readPending,
-  removePending,
-  submitPlace,
-  waitForFlush,
-  type PlacePayload,
-} from '../lib/placesApi'
+import { PLACES_FORM_READY, savePlace, type PlacePayload, type SendPhase } from '../lib/places'
 
 type FieldKey = keyof typeof formConfig.fields
 type Values = Record<FieldKey, string>
@@ -20,9 +11,8 @@ const emptyValues = Object.fromEntries(fieldKeys.map((k) => [k, ''])) as Values
 
 type Status =
   | { kind: 'idle' }
-  | { kind: 'sending' }
-  | { kind: 'queued'; reason: string }
-  | { kind: 'error'; message: string }
+  | { kind: 'sending'; phase: SendPhase | 'checking' }
+  | { kind: 'queued'; message: string }
 
 export function LogPage() {
   const startedAt = useRef(Date.now())
@@ -34,7 +24,7 @@ export function LogPage() {
   const [success, setSuccess] = useState(false)
 
   const fields = formConfig.fields
-  const configured = Boolean(PLACES_API_URL)
+  const configured = PLACES_FORM_READY
   const busy = status.kind === 'sending'
 
   function setValue(key: FieldKey, value: string) {
@@ -54,45 +44,24 @@ export function LogPage() {
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault()
-    if (!configured || busy || !validate()) return
+    if (!configured || busy || honeypot || !validate()) return
     if (Date.now() - startedAt.current < formConfig.minSubmitMs) {
       setErrors({ form: 'Please take a moment before submitting.' })
       return
     }
 
-    const payload = {
-      ...(Object.fromEntries(fieldKeys.map((k) => [k, values[k].trim()])) as Values),
-      website_url: honeypot,
-    } satisfies PlacePayload
+    const payload = Object.fromEntries(fieldKeys.map((k) => [k, values[k].trim()])) as PlacePayload
 
-    setStatus({ kind: 'sending' })
-
-    if (queuedId) {
-      await waitForFlush()
-      if (!readPending().some((p) => p.id === queuedId)) {
-        setQueuedId(null)
-        setStatus({ kind: 'idle' })
-        setSuccess(true)
-        return
-      }
-      removePending(queuedId)
-    }
-
-    try {
-      await submitPlace(payload)
+    setStatus({ kind: 'sending', phase: 'checking' })
+    const result = await savePlace(payload, queuedId, (phase) => setStatus({ kind: 'sending', phase }))
+    if (result.kind === 'saved') {
       setQueuedId(null)
       setStatus({ kind: 'idle' })
       setSuccess(true)
-    } catch (err) {
-      const message = err instanceof Error ? err.message : 'Something went wrong'
-      if (err instanceof RejectedError) {
-        setQueuedId(null)
-        setStatus({ kind: 'error', message: `Not saved: ${message}` })
-        return
-      }
-      setQueuedId(queuePlace(payload, message, queuedId ?? undefined))
-      setStatus({ kind: 'queued', reason: message })
+      return
     }
+    setQueuedId(result.id)
+    setStatus({ kind: 'queued', message: result.message })
   }
 
   function logAnother() {
@@ -200,19 +169,25 @@ export function LogPage() {
         )}
         {status.kind === 'queued' && (
           <div role="alert" className="places-notice places-notice-warn">
-            <strong>Saved on phone, will send when online.</strong>
-            <span>Couldn't reach the trip sheet ({status.reason}). Your entry is kept below; tap Try again to resend now.</span>
+            <strong>Not saved to the trip sheet yet.</strong>
+            <span>
+              {status.message.includes('kept on this phone')
+                ? status.message
+                : `${status.message} It's kept on this phone and will retry.`}{' '}
+              Tap Try again to resend now.
+            </span>
           </div>
-        )}
-        {status.kind === 'error' && (
-          <p role="alert" className="places-notice places-notice-error">
-            {status.message}
-          </p>
         )}
 
         <div style={{ position: 'sticky', bottom: 'calc(var(--nav-h) + 0.5rem)', background: 'linear-gradient(transparent, var(--bg) 30%)', paddingTop: '1rem' }}>
           <button className="btn" type="submit" disabled={busy || !configured} style={{ width: '100%' }}>
-            {busy ? 'Sending…' : status.kind === 'queued' ? 'Try again' : 'Submit'}
+            {status.kind === 'sending'
+              ? status.phase === 'verifying'
+                ? 'Checking the trip sheet…'
+                : 'Sending…'
+              : status.kind === 'queued'
+                ? 'Try again'
+                : 'Submit'}
           </button>
           {status.kind === 'queued' && (
             <button className="btn btn-ghost" type="button" onClick={logAnother} style={{ width: '100%', marginTop: '0.5rem' }}>

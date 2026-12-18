@@ -13,8 +13,8 @@ Mobile-first static app for road-trip **place logging** and toddler **animal ree
 | Path | Purpose |
 | --- | --- |
 | `/` | Home hub — Log / Places / Watch |
-| `/log` | Native places form → Places API (Apps Script) appends a Sheet row |
-| `/places` | Newest-first list from the same API, plus entries still queued on the phone |
+| `/log` | Places form → Google Form `formResponse` appends a Sheet row (confirmed by reading it back) |
+| `/places` | Newest-first list from the public Sheet CSV, plus entries still queued on the phone |
 | `/watch` | Baby reels (105 subjects, one 10s page each cycling 3–5 photos) |
 
 ## Local development
@@ -32,22 +32,21 @@ npm run preview
 # open http://localhost:4173/travel-app/
 ```
 
-## Places API
+## Places (Google Form + public Sheet)
 
-Spreadsheet (live): [TrailTots Places Log](https://docs.google.com/spreadsheets/d/1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI/edit), tab `places`.
+Spreadsheet (live): [TrailTots Places Log](https://docs.google.com/spreadsheets/d/1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI/edit), tab `places` (the Form's responses tab). Requirements: `docs/specs/2026-12-18-places-form-public-sheet-requirements.md`. No runtime calls go to Apps Script.
 
-- Backend: Apps Script web app bound to the Sheet, source `scripts/apps-script/Code.gs` (`doPost` appends a row, `doGet` returns `{ ok, rows }` newest first).
-- URL: `src/content/places-api.json` → `{ "url": "https://script.google.com/macros/s/<id>/exec" }`. `VITE_PLACES_API_URL` overrides it (local mock). Without a URL, Submit is disabled and says why.
-- Client: `src/lib/placesApi.ts`. POST is `text/plain;charset=utf-8` JSON (no CORS preflight); success is shown only on `{ ok: true }`.
-- Offline: a failed save (network / non-200) is kept in `localStorage` (`trailtots.pendingPlaces`) and retried on app open, the `online` event and each successful Places refresh. `{ ok: false }` (server rejected) is shown as an error and not queued.
-- Form fields / honeypot / min submit time: `src/content/places-form.json`.
+- Config: `src/content/places-form.json` — `action` (`…/formResponse`), `fields.<key>.entry` (`entry.<id>`), `sheetCsvUrl`, labels/options, honeypot, min submit time. While `action` contains `PLACEHOLDER`, Submit is disabled and says why.
+- Save: `src/lib/places.ts` builds a fresh hidden `<form method="POST" target=…>` + hidden iframe per send (same pattern as RecursiveTrail's contact form). The iframe can't prove a save (cross-origin), so after it loads the app polls the CSV every 2s for up to 20s for a new row with the same Place name + Maps link. Success shows only then; otherwise "Couldn't confirm the save…" and the entry stays queued.
+- Read: `sheetCsvUrl` (gviz `tqx=out:csv&sheet=places`, plus a cache-buster) parsed by `src/lib/csv.ts`, newest first by Timestamp (falls back to reversed sheet order). The Sheet must be shared "Anyone with the link: Viewer".
+- Offline queue: `localStorage` `trailtots.pendingPlaces`, resent on app open, the `online` event and Refresh. Before a resend the CSV is checked, so an entry that already landed is dropped instead of duplicated.
 
-Local mock of the API (mimics the Apps Script 302 redirect and supports fault injection):
+Local mock of the Form + CSV (fault injection included):
 
 ```bash
-node scripts/mock-places-api.mjs 8787
-VITE_PLACES_API_URL=http://localhost:8787/exec npm run dev
-curl "http://localhost:8787/fail?mode=down"   # ok | slow | 500 | reject | down
+node scripts/mock-places-form.mjs 8788
+VITE_PLACES_FORM_ACTION=http://localhost:8788/formResponse VITE_PLACES_CSV_URL=http://localhost:8788/csv npm run dev
+curl "http://localhost:8788/fail?form=drop"   # form: ok | lag | drop | 404 | down; csv: ok | 401 | down
 ```
 
 ## PWA
