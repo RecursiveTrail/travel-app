@@ -63,6 +63,15 @@
     "title": "Giant panda twittering.ogg"
   },
   {
+    "id": "koala",
+    "file": "sounds/koala.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Charlton B, Ellis W, McKinnon A, Brumm J, Nilsson K, Fitch W (PLOS ONE)",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Perception-of-Male-Caller-Identity-in-Koalas-(Phascolarctos-cinereus)-Acoustic-Analysis-and-pone.0020329.s001.ogv",
+    "title": "Perception-of-Male-Caller-Identity-in-Koalas-(Phascolarctos-cinereus)-Acoustic-Analysis-and-pone.0020329.s001.ogv"
+  },
+  {
     "id": "bear",
     "file": "sounds/bear.mp3",
     "source": "Wikimedia Commons",
@@ -99,6 +108,15 @@
     "title": "Hirsch roehrt.ogg"
   },
   {
+    "id": "rabbit",
+    "file": "sounds/rabbit.mp3",
+    "source": "Freesound",
+    "author": "TheKingOfGeeks360",
+    "license": "CC0",
+    "url": "https://freesound.org/people/TheKingOfGeeks360/sounds/875087/",
+    "title": "Small Mammals - Rabbit; Low Rumbles, some Grassy Movements, Close Perspective"
+  },
+  {
     "id": "squirrel",
     "file": "sounds/squirrel.mp3",
     "source": "Wikimedia Commons",
@@ -106,6 +124,33 @@
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:A_three-striped_palm_squirrel_(Funambulus_palmarum)_chirping_16January2015.oga",
     "title": "A three-striped palm squirrel (Funambulus palmarum) chirping 16January2015.oga"
+  },
+  {
+    "id": "hedgehog",
+    "file": "sounds/hedgehog.mp3",
+    "source": "Freesound",
+    "author": "urupin",
+    "license": "CC BY-NC 4.0",
+    "url": "https://freesound.org/people/urupin/sounds/403470/",
+    "title": "Shout of the hedgehog."
+  },
+  {
+    "id": "hippo",
+    "file": "sounds/hippo.mp3",
+    "source": "Freesound",
+    "author": "YleArkisto",
+    "license": "CC BY 4.0",
+    "url": "https://freesound.org/people/YleArkisto/sounds/253082/",
+    "title": "Virtahevot ääntelevät / Hippopotamus, hippos making sounds nearby in the river"
+  },
+  {
+    "id": "rhino",
+    "file": "sounds/rhino.mp3",
+    "source": "Freesound",
+    "author": "geoffvt",
+    "license": "CC0",
+    "url": "https://freesound.org/people/geoffvt/sounds/792852/",
+    "title": "white Rhino   fighting"
   },
   {
     "id": "camel",
@@ -142,6 +187,15 @@
     "license": "CC BY-SA 3.0",
     "url": "https://commons.wikimedia.org/wiki/File:Mudchute_cow_1.ogg",
     "title": "Mudchute cow 1.ogg"
+  },
+  {
+    "id": "buffalo",
+    "file": "sounds/buffalo.mp3",
+    "source": "Freesound",
+    "author": "jtol",
+    "license": "CC0",
+    "url": "https://freesound.org/people/jtol/sounds/488952/",
+    "title": "romanian_buffalo_milking.wav"
   },
   {
     "id": "goat",
@@ -187,6 +241,24 @@
     "license": "CC BY-SA 2.5",
     "url": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus.ogg",
     "title": "Felis silvestris catus.ogg"
+  },
+  {
+    "id": "mouse",
+    "file": "sounds/mouse.mp3",
+    "source": "Freesound",
+    "author": "TheKingOfGeeks360",
+    "license": "CC0",
+    "url": "https://freesound.org/people/TheKingOfGeeks360/sounds/796878/",
+    "title": "Rodents - Mouse; House Mouse, Chatter, Close Perspective"
+  },
+  {
+    "id": "otter",
+    "file": "sounds/otter.mp3",
+    "source": "Freesound",
+    "author": "Motion_S",
+    "license": "CC BY 4.0",
+    "url": "https://freesound.org/people/Motion_S/sounds/221761/",
+    "title": "Otters Squeaking.wav"
   },
   {
     "id": "seal",
@@ -243,6 +315,15 @@
     "title": "Rattlesnake.ogg"
   },
   {
+    "id": "lizard",
+    "file": "sounds/lizard.mp3",
+    "source": "Freesound",
+    "author": "kevp888",
+    "license": "CC BY 4.0",
+    "url": "https://freesound.org/people/kevp888/sounds/587213/",
+    "title": "210915-1876_PH_Tokay_gecko.wav"
+  },
+  {
     "id": "penguin",
     "file": "sounds/penguin.mp3",
     "source": "Wikimedia Commons",
@@ -259,6 +340,15 @@
     "license": "CC BY 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Acoustic-Structure-and-Contextual-Use-of-Calls-by-Captive-Male-and-Female-Cheetahs-(Acinonyx-pone.0158546.s001.oga",
     "title": "Acoustic-Structure-and-Contextual-Use-of-Calls-by-Captive-Male-and-Female-Cheetahs-(Acinonyx-pone.0158546.s001.oga"
+  },
+  {
+    "id": "leopard",
+    "file": "sounds/leopard.mp3",
+    "source": "Freesound",
+    "author": "drobiumdesign",
+    "license": "CC BY 4.0",
+    "url": "https://freesound.org/people/drobiumdesign/sounds/346402/",
+    "title": "Leopard's Cough Isolated.wav"
   },
   {
     "id": "jaguar",
@@ -529,6 +619,24 @@
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Black-headed_Gulls_(Larus_ridibundus)_(W1CDR0001402_BD19).ogg",
     "title": "Black-headed Gulls (Larus ridibundus) (W1CDR0001402 BD19).ogg"
+  },
+  {
+    "id": "albatross",
+    "file": "sounds/albatross.mp3",
+    "source": "Wikimedia Commons",
+    "author": "USFWS Pacific",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Albatross_courtship_dance_at_Midway_Atoll_NWR_(55078275671).webm",
+    "title": "Albatross courtship dance at Midway Atoll NWR (55078275671).webm"
+  },
+  {
+    "id": "ostrich",
+    "file": "sounds/ostrich.mp3",
+    "source": "Freesound",
+    "author": "TheKingOfGeeks360",
+    "license": "CC0",
+    "url": "https://freesound.org/people/TheKingOfGeeks360/sounds/867550/",
+    "title": "Ratites - Ostrich; Snort, Close Perspective"
   },
   {
     "id": "emu",

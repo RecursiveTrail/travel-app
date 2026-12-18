@@ -6,9 +6,9 @@
     "nameHi": "शेर",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Le%C3%B3n_%28Panthera_leo%29%2C_parque_nacional_del_lago_Nakuru%2C_Kenia%2C_2024-05-18%2C_DD_71.jpg/1280px-Le%C3%B3n_%28Panthera_leo%29%2C_parque_nacional_del_lago_Nakuru%2C_Kenia%2C_2024-05-18%2C_DD_71.jpg",
         "w": 1280,
-        "h": 854
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg",
@@ -21,9 +21,9 @@
         "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Lions.Gir5_%28cropped%29.jpg/1280px-Lions.Gir5_%28cropped%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Le%C3%B3n_%28Panthera_leo%29%2C_parque_nacional_del_lago_Nakuru%2C_Kenia%2C_2024-05-18%2C_DD_61.jpg/1280px-Le%C3%B3n_%28Panthera_leo%29%2C_parque_nacional_del_lago_Nakuru%2C_Kenia%2C_2024-05-18%2C_DD_61.jpg",
         "w": 1280,
-        "h": 932
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Okonjima_Lioness.jpg/1280px-Okonjima_Lioness.jpg",
@@ -31,8 +31,8 @@
         "h": 1116
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
-    "imageAttribution": "Wikimedia Commons — 020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg; Lion waiting in Namibia.jpg; 011 The lion king Tryggve in the Serengeti National Park Photo by Giles Laurent.jpg; Lions.Gir5 (cropped).jpg; Okonjima Lioness.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Le%C3%B3n_%28Panthera_leo%29%2C_parque_nacional_del_lago_Nakuru%2C_Kenia%2C_2024-05-18%2C_DD_71.jpg/1280px-Le%C3%B3n_%28Panthera_leo%29%2C_parque_nacional_del_lago_Nakuru%2C_Kenia%2C_2024-05-18%2C_DD_71.jpg",
+    "imageAttribution": "Wikimedia Commons — León (Panthera leo), parque nacional del lago Nakuru, Kenia, 2024-05-18, DD 71.jpg; Lion waiting in Namibia.jpg; 011 The lion king Tryggve in the Serengeti National Park Photo by Giles Laurent.jpg; León (Panthera leo), parque nacional del lago Nakuru, Kenia, 2024-05-18, DD 61.jpg; Okonjima Lioness.jpg"
   },
   {
     "id": "tiger",
@@ -151,9 +151,9 @@
         "h": 1910
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Equus_quagga_burchellii_-_Etosha%2C_2014.jpg/1280px-Equus_quagga_burchellii_-_Etosha%2C_2014.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Zebra_in_Hluhluwe%E2%80%93Imfolozi_Park_03.jpg/1280px-Zebra_in_Hluhluwe%E2%80%93Imfolozi_Park_03.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1792
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Beautiful_Zebra_in_South_Africa.JPG/1280px-Beautiful_Zebra_in_South_Africa.JPG",
@@ -161,18 +161,18 @@
         "h": 1073
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Burchell%27s_Zebra_%28Etosha%29.jpg/1280px-Burchell%27s_Zebra_%28Etosha%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Steppenzebra_%28Equus_quagga%29%2C_Fohlen.jpg/1280px-Steppenzebra_%28Equus_quagga%29%2C_Fohlen.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Equus_zebra_hartmannae_-_Etosha_2015.jpg/1280px-Equus_zebra_hartmannae_-_Etosha_2015.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Head_Zebra_Quagga_Luangwa_Zambia_Jul23_A7R_06803.jpg/1280px-Head_Zebra_Quagga_Luangwa_Zambia_Jul23_A7R_06803.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Plains_Zebra_Equus_quagga.jpg",
-    "imageAttribution": "Wikimedia Commons — Plains Zebra Equus quagga.jpg; Equus quagga burchellii - Etosha, 2014.jpg; Beautiful Zebra in South Africa.JPG; Burchell's Zebra (Etosha).jpg; Equus zebra hartmannae - Etosha 2015.jpg"
+    "imageAttribution": "Wikimedia Commons — Plains Zebra Equus quagga.jpg; Zebra in Hluhluwe–Imfolozi Park 03.jpg; Beautiful Zebra in South Africa.JPG; Steppenzebra (Equus quagga), Fohlen.jpg; Head Zebra Quagga Luangwa Zambia Jul23 A7R 06803.jpg"
   },
   {
     "id": "monkey",
@@ -226,23 +226,23 @@
         "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/1280px-Grosser_Panda.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Ailuropoda_melanoleuca_-_Beijing_Zoo.JPG/1280px-Ailuropoda_melanoleuca_-_Beijing_Zoo.JPG",
         "w": 1280,
-        "h": 853
+        "h": 1927
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Ailuropoda_melanoleuca_Schoenbrunn_07-2008.jpg/1280px-Ailuropoda_melanoleuca_Schoenbrunn_07-2008.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/A._melanoleuca.jpg/1280px-A._melanoleuca.jpg",
         "w": 1280,
-        "h": 930
+        "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Panda_closeup.jpg",
-        "w": 1180,
-        "h": 1016
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Panda_ChiangMaiZoo_humarkus.jpg",
+        "w": 1024,
+        "h": 1536
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Panda_at_the_Chengdu_Research_Base_of_Giant_Panda_Breeding%2C_Chengdu%2C_China_-_panoramio.jpg",
-    "imageAttribution": "Wikimedia Commons — Panda at the Chengdu Research Base of Giant Panda Breeding, Chengdu, China - panoramio.jpg; Bai yun giant panda.jpg; Grosser Panda.JPG; Ailuropoda melanoleuca Schoenbrunn 07-2008.jpg; Panda closeup.jpg"
+    "imageAttribution": "Wikimedia Commons — Panda at the Chengdu Research Base of Giant Panda Breeding, Chengdu, China - panoramio.jpg; Bai yun giant panda.jpg; Ailuropoda melanoleuca - Beijing Zoo.JPG; A. melanoleuca.jpg; Panda ChiangMaiZoo humarkus.jpg"
   },
   {
     "id": "koala",
@@ -296,9 +296,9 @@
         "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Red_kangaroo_-_melbourne_zoo.jpg/1280px-Red_kangaroo_-_melbourne_zoo.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Western_Grey_Kangaroo%2C_Dhilba_Guuranda%E2%80%93Innes_NP_20230208-2.jpg/1280px-Western_Grey_Kangaroo%2C_Dhilba_Guuranda%E2%80%93Innes_NP_20230208-2.jpg",
         "w": 1280,
-        "h": 854
+        "h": 1601
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Macropus_giganteus_-_Brunkerville.jpg/1280px-Macropus_giganteus_-_Brunkerville.jpg",
@@ -306,13 +306,13 @@
         "h": 1279
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Macropus_giganteus_02.jpg/1280px-Macropus_giganteus_02.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Forester_kangaroo_%28Macropus_giganteus_tasmaniensis%29_portrait_Esk_Valley.jpg/1280px-Forester_kangaroo_%28Macropus_giganteus_tasmaniensis%29_portrait_Esk_Valley.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1657
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Kangaroo_and_joey03.jpg",
-    "imageAttribution": "Wikimedia Commons — Kangaroo and joey03.jpg; Eastern grey kangaroo dec07 02.jpg; Red kangaroo - melbourne zoo.jpg; Macropus giganteus - Brunkerville.jpg; Macropus giganteus 02.jpg"
+    "imageAttribution": "Wikimedia Commons — Kangaroo and joey03.jpg; Eastern grey kangaroo dec07 02.jpg; Western Grey Kangaroo, Dhilba Guuranda–Innes NP 20230208-2.jpg; Macropus giganteus - Brunkerville.jpg; Forester kangaroo (Macropus giganteus tasmaniensis) portrait Esk Valley.jpg"
   },
   {
     "id": "bear",
@@ -361,9 +361,9 @@
         "h": 1735
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Eurasian_wolf_2.jpg/1280px-Eurasian_wolf_2.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Canis_lupus_PO.jpg/1280px-Canis_lupus_PO.jpg",
         "w": 1280,
-        "h": 991
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Front_view_of_a_resting_Canis_lupus_ssp.jpg/1280px-Front_view_of_a_resting_Canis_lupus_ssp.jpg",
@@ -371,18 +371,18 @@
         "h": 1598
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Canis_lupus_265b.jpg",
-        "w": 1024,
-        "h": 768
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Loup_du_Canada_DSCF5778.jpg/1280px-Loup_du_Canada_DSCF5778.jpg",
+        "w": 1280,
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Loup_gris_%28Canis_lupus_%29.jpg/1280px-Loup_gris_%28Canis_lupus_%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Wolf_Alpenzoo_Innsbruck.jpg/1280px-Wolf_Alpenzoo_Innsbruck.jpg",
         "w": 1280,
-        "h": 1481
+        "h": 1916
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Grey_Wolf_7.jpg/1280px-Grey_Wolf_7.jpg",
-    "imageAttribution": "Wikimedia Commons — Grey Wolf 7.jpg; Eurasian wolf 2.jpg; Front view of a resting Canis lupus ssp.jpg; Canis lupus 265b.jpg; Loup gris (Canis lupus ).jpg"
+    "imageAttribution": "Wikimedia Commons — Grey Wolf 7.jpg; Canis lupus PO.jpg; Front view of a resting Canis lupus ssp.jpg; Loup du Canada DSCF5778.jpg; Wolf Alpenzoo Innsbruck.jpg"
   },
   {
     "id": "fox",
@@ -401,9 +401,9 @@
         "h": 1674
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Fox_-_British_Wildlife_Centre_%2817429406401%29.jpg/1280px-Fox_-_British_Wildlife_Centre_%2817429406401%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Vulpes_vulpes_ssp_fulvus_6568084.jpg/1280px-Vulpes_vulpes_ssp_fulvus_6568084.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1798
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Vulpes_vulpes_ssp_fulvus.jpg/1280px-Vulpes_vulpes_ssp_fulvus.jpg",
@@ -411,13 +411,13 @@
         "h": 960
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Vulpes_vulpes_2.jpg/1280px-Vulpes_vulpes_2.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Vulpes_vulpes_751908352.jpg/1280px-Vulpes_vulpes_751908352.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1836
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Red_Fox_in_Egypt.jpg/1280px-Red_Fox_in_Egypt.jpg",
-    "imageAttribution": "Wikimedia Commons — Red Fox in Egypt.jpg; Vulpes vulpes in Ladakh (cropped).jpg; Fox - British Wildlife Centre (17429406401).jpg; Vulpes vulpes ssp fulvus.jpg; Vulpes vulpes 2.jpg"
+    "imageAttribution": "Wikimedia Commons — Red Fox in Egypt.jpg; Vulpes vulpes in Ladakh (cropped).jpg; Vulpes vulpes ssp fulvus 6568084.jpg; Vulpes vulpes ssp fulvus.jpg; Vulpes vulpes 751908352.jpg"
   },
   {
     "id": "deer",
@@ -481,13 +481,13 @@
         "h": 1145
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Rabbit_in_montana.jpg",
-        "w": 1193,
-        "h": 1060
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Geneuille_%28Doubs%29_chat_hdsr_Lapin_de_garenne_2018_07_28_9999_7.jpg/1280px-Geneuille_%28Doubs%29_chat_hdsr_Lapin_de_garenne_2018_07_28_9999_7.jpg",
+        "w": 1280,
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Oryctolagus_cuniculus_Tasmania_2.jpg/1280px-Oryctolagus_cuniculus_Tasmania_2.jpg",
-    "imageAttribution": "Wikimedia Commons — Oryctolagus cuniculus Tasmania 2.jpg; Oryctolagus cuniculus Rcdo.jpg; Kaninchen.jpg; Oryctolagus cuniculus - euqirneto - 419737670 (cropped).jpeg; Rabbit in montana.jpg"
+    "imageAttribution": "Wikimedia Commons — Oryctolagus cuniculus Tasmania 2.jpg; Oryctolagus cuniculus Rcdo.jpg; Kaninchen.jpg; Oryctolagus cuniculus - euqirneto - 419737670 (cropped).jpeg; Geneuille (Doubs) chat hdsr Lapin de garenne 2018 07 28 9999 7.jpg"
   },
   {
     "id": "squirrel",
@@ -501,9 +501,9 @@
         "h": 2618
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg/1280px-Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C_%D0%A0%D0%BE%D1%89%D0%B0_%D0%91%D0%B0%D1%83%D0%BC%D0%B0%2C_%D0%B1%D0%B5%D0%BB%D0%BA%D0%B0_%286%29.jpg/1280px-%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C_%D0%A0%D0%BE%D1%89%D0%B0_%D0%91%D0%B0%D1%83%D0%BC%D0%B0%2C_%D0%B1%D0%B5%D0%BB%D0%BA%D0%B0_%286%29.jpg",
         "w": 1280,
-        "h": 869
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Squirrel_posing.jpg/1280px-Squirrel_posing.jpg",
@@ -511,18 +511,18 @@
         "h": 1070
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/JJM_SquirrelBaby_01.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Wiewi%C3%B3rka_w_Parku_Bednarskiego_w_Krakowie%2C_20251026_0912_4750.jpg/1280px-Wiewi%C3%B3rka_w_Parku_Bednarskiego_w_Krakowie%2C_20251026_0912_4750.jpg",
         "w": 1280,
-        "h": 806
+        "h": 1703
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Sciurus_vulgaris_in_snow_-_Helsinki%2C_Finland.jpg/1280px-Sciurus_vulgaris_in_snow_-_Helsinki%2C_Finland.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C_%D0%B1%D0%BE%D1%82%D1%81%D0%B0%D0%B4%2C_%D0%B1%D0%B5%D0%BB%D0%BA%D0%B0_%288%29.jpg/1280px-%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C_%D0%B1%D0%BE%D1%82%D1%81%D0%B0%D0%B4%2C_%D0%B1%D0%B5%D0%BB%D0%BA%D0%B0_%288%29.jpg",
         "w": 1280,
-        "h": 1067
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Indian_Palm_Squirrel_%28Funambulus_palmarum%29.jpg/1280px-Indian_Palm_Squirrel_%28Funambulus_palmarum%29.jpg",
-    "imageAttribution": "Wikimedia Commons — Indian Palm Squirrel (Funambulus palmarum).jpg; Eichhörnchen Düsseldorf Hofgarten edit.jpg; Squirrel posing.jpg; JJM SquirrelBaby 01.jpg; Sciurus vulgaris in snow - Helsinki, Finland.jpg"
+    "imageAttribution": "Wikimedia Commons — Indian Palm Squirrel (Funambulus palmarum).jpg; Алматы, Роща Баума, белка (6).jpg; Squirrel posing.jpg; Wiewiórka w Parku Bednarskiego w Krakowie, 20251026 0912 4750.jpg; Алматы, ботсад, белка (8).jpg"
   },
   {
     "id": "hedgehog",
@@ -546,9 +546,9 @@
         "h": 846
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/West_European_Hedgehog_%28Erinaceus_europaeus%291.jpg/1280px-West_European_Hedgehog_%28Erinaceus_europaeus%291.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Close-up_snout_Erinaceus_europaeus_B_2011-05-12_HBP.jpg/1280px-Close-up_snout_Erinaceus_europaeus_B_2011-05-12_HBP.jpg",
         "w": 1280,
-        "h": 851
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Baby_Erinaceus_europaeus_%281%29.jpg/1280px-Baby_Erinaceus_europaeus_%281%29.jpg",
@@ -557,7 +557,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Erinaceus-europaeus_3.jpg/1280px-Erinaceus-europaeus_3.jpg",
-    "imageAttribution": "Wikimedia Commons — Erinaceus-europaeus 3.jpg; Erinaceus europaeus LC0119.jpg; Igel.JPG; West European Hedgehog (Erinaceus europaeus)1.jpg; Baby Erinaceus europaeus (1).jpg"
+    "imageAttribution": "Wikimedia Commons — Erinaceus-europaeus 3.jpg; Erinaceus europaeus LC0119.jpg; Igel.JPG; Close-up snout Erinaceus europaeus B 2011-05-12 HBP.jpg; Baby Erinaceus europaeus (1).jpg"
   },
   {
     "id": "hippo",
@@ -566,14 +566,14 @@
     "nameHi": "दरियाई घोड़ा",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/1280px-Portrait_Hippopotamus_in_the_water.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Hipop%C3%B3tamo_%28Hippopotamus_amphibius%29%2C_reserva_natural_Mas%C3%A1i_Mara%2C_Kenia%2C_2024-05-20%2C_DD_75.jpg/1280px-Hipop%C3%B3tamo_%28Hippopotamus_amphibius%29%2C_reserva_natural_Mas%C3%A1i_Mara%2C_Kenia%2C_2024-05-20%2C_DD_75.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Hippo_pod_edit.jpg/1280px-Hippo_pod_edit.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/African_hippopotamus_greeting_guests%2C_Gembira_Loka_Zoo%2C_Yogyakarta%2C_2015-03-15_01.jpg/1280px-African_hippopotamus_greeting_guests%2C_Gembira_Loka_Zoo%2C_Yogyakarta%2C_2015-03-15_01.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1691
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Hippopotamus_in_San_Diego_Zoo.jpg/1280px-Hippopotamus_in_San_Diego_Zoo.jpg",
@@ -591,8 +591,8 @@
         "h": 853
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/1280px-Portrait_Hippopotamus_in_the_water.jpg",
-    "imageAttribution": "Wikimedia Commons — Portrait Hippopotamus in the water.jpg; Hippo pod edit.jpg; Hippopotamus in San Diego Zoo.jpg; Hippo at dawn.jpg; Hipopótamos (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 81.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Hipop%C3%B3tamo_%28Hippopotamus_amphibius%29%2C_reserva_natural_Mas%C3%A1i_Mara%2C_Kenia%2C_2024-05-20%2C_DD_75.jpg/1280px-Hipop%C3%B3tamo_%28Hippopotamus_amphibius%29%2C_reserva_natural_Mas%C3%A1i_Mara%2C_Kenia%2C_2024-05-20%2C_DD_75.jpg",
+    "imageAttribution": "Wikimedia Commons — Hipopótamo (Hippopotamus amphibius), reserva natural Masái Mara, Kenia, 2024-05-20, DD 75.jpg; African hippopotamus greeting guests, Gembira Loka Zoo, Yogyakarta, 2015-03-15 01.jpg; Hippopotamus in San Diego Zoo.jpg; Hippo at dawn.jpg; Hipopótamos (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 81.jpg"
   },
   {
     "id": "rhino",
@@ -606,19 +606,19 @@
         "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/One_horn_Rhino_in_Kaziranga_national_park.jpg/1280px-One_horn_Rhino_in_Kaziranga_national_park.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_06.jpg/1280px-Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_06.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Indian_rhinoceros_%28Rhinoceros_unicornis%29_4.jpg/1280px-Indian_rhinoceros_%28Rhinoceros_unicornis%29_4.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Indian_rhinoceros_%28Rhinoceros_unicornis%29_1.jpg/1280px-Indian_rhinoceros_%28Rhinoceros_unicornis%29_1.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1657
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Ceratotherium_simum_%2821922261908%29.jpg/1280px-Ceratotherium_simum_%2821922261908%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/White_Rhinoceros_Alert_2019-07-27.jpg/1280px-White_Rhinoceros_Alert_2019-07-27.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg/1280px-109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
@@ -627,7 +627,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/One-horned_Rhinoceros_at_Chitwan_National_Park.jpg/1280px-One-horned_Rhinoceros_at_Chitwan_National_Park.jpg",
-    "imageAttribution": "Wikimedia Commons — One-horned Rhinoceros at Chitwan National Park.jpg; One horn Rhino in Kaziranga national park.jpg; Indian rhinoceros (Rhinoceros unicornis) 4.jpg; Ceratotherium simum (21922261908).jpg; 109 Male White rhinoceros walking in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg"
+    "imageAttribution": "Wikimedia Commons — One-horned Rhinoceros at Chitwan National Park.jpg; Indian rhinoceros in Kaziranga National Park March 2025 by Tisha Mukherjee 06.jpg; Indian rhinoceros (Rhinoceros unicornis) 1.jpg; White Rhinoceros Alert 2019-07-27.jpg; 109 Male White rhinoceros walking in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg"
   },
   {
     "id": "camel",
@@ -646,23 +646,23 @@
         "h": 1575
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Camelus_dromedarius_in_Nuweiba.jpg/1280px-Camelus_dromedarius_in_Nuweiba.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Camelmomandbaby.jpg/1280px-Camelmomandbaby.jpg",
         "w": 1280,
-        "h": 857
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Camelcalf-feeding.jpg/1280px-Camelcalf-feeding.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Unta_Camelus_dromedarius_in_Bandung_Zoo.jpg/1280px-Unta_Camelus_dromedarius_in_Bandung_Zoo.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Camel_seitlich_trabend.jpg/1280px-Camel_seitlich_trabend.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Camelidae_Camelus_bactrianus_4.jpg/1280px-Camelidae_Camelus_bactrianus_4.jpg",
         "w": 1280,
-        "h": 990
+        "h": 1919
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Camel_portrait.jpg",
-    "imageAttribution": "Wikimedia Commons — Camel portrait.jpg; 07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg; Camelus dromedarius in Nuweiba.jpg; Camelcalf-feeding.jpg; Camel seitlich trabend.jpg"
+    "imageAttribution": "Wikimedia Commons — Camel portrait.jpg; 07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg; Camelmomandbaby.jpg; Unta Camelus dromedarius in Bandung Zoo.jpg; Camelidae Camelus bactrianus 4.jpg"
   },
   {
     "id": "horse",
@@ -671,19 +671,19 @@
     "nameHi": "घोड़ा",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Horse-and-pony.jpg/1280px-Horse-and-pony.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Horse_in_Manno_%28Switzerland%29.jpg/1280px-Horse_in_Manno_%28Switzerland%29.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1967
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Horse_December_2014-1.jpg/1280px-Horse_December_2014-1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Haflinger_Fohlen_01.jpg/1280px-Haflinger_Fohlen_01.jpg",
         "w": 1280,
-        "h": 902
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Nokota_Horse_Stud_Band.jpg/1280px-Nokota_Horse_Stud_Band.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Face_of_Horse_in_Manno_%28Switzerland%292.jpg/1280px-Face_of_Horse_in_Manno_%28Switzerland%292.jpg",
         "w": 1280,
-        "h": 830
+        "h": 1816
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Mare_foal_poland.jpg/1280px-Mare_foal_poland.jpg",
@@ -696,8 +696,8 @@
         "h": 960
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Horse-and-pony.jpg/1280px-Horse-and-pony.jpg",
-    "imageAttribution": "Wikimedia Commons — Horse-and-pony.jpg; Horse December 2014-1.jpg; Nokota Horse Stud Band.jpg; Mare foal poland.jpg; Pferde knabbern.JPG"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Horse_in_Manno_%28Switzerland%29.jpg/1280px-Horse_in_Manno_%28Switzerland%29.jpg",
+    "imageAttribution": "Wikimedia Commons — Horse in Manno (Switzerland).jpg; Haflinger Fohlen 01.jpg; Face of Horse in Manno (Switzerland)2.jpg; Mare foal poland.jpg; Pferde knabbern.JPG"
   },
   {
     "id": "donkey",
@@ -706,28 +706,33 @@
     "nameHi": "गधा",
     "images": [
       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%C3%82nes_%C3%A0_Br%C3%A9ziers%2C_Hautes-Alpes_01.jpg/1280px-%C3%82nes_%C3%A0_Br%C3%A9ziers%2C_Hautes-Alpes_01.jpg",
+        "w": 1280,
+        "h": 1707
+      },
+      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Burro_-_Red_Rock_Canyon_National_Conservation_Area_%2818030880416%29.2.jpg",
         "w": 1097,
         "h": 873
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Poitou_Donkey_2851.jpg/1280px-Poitou_Donkey_2851.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Cyprus_donkey%2C_Karpaz%2C_Northern_Cyprus.jpg/1280px-Cyprus_donkey%2C_Karpaz%2C_Northern_Cyprus.jpg",
         "w": 1280,
-        "h": 850
+        "h": 1630
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Equus_asinus_Kadzid%C5%82owo_001.jpg/1280px-Equus_asinus_Kadzid%C5%82owo_001.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Vida_no_Parque_Nacional_de_Jericoacoara.jpg/1280px-Vida_no_Parque_Nacional_de_Jericoacoara.jpg",
         "w": 1280,
-        "h": 857
+        "h": 1637
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Wild_Burros.jpg/1280px-Wild_Burros.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Donkey_0002.jpg/1280px-Donkey_0002.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1920
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Burro_-_Red_Rock_Canyon_National_Conservation_Area_%2818030880416%29.2.jpg",
-    "imageAttribution": "Wikimedia Commons — Burro - Red Rock Canyon National Conservation Area (18030880416).2.jpg; Poitou Donkey 2851.jpg; Equus asinus Kadzidłowo 001.jpg; Wild Burros.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%C3%82nes_%C3%A0_Br%C3%A9ziers%2C_Hautes-Alpes_01.jpg/1280px-%C3%82nes_%C3%A0_Br%C3%A9ziers%2C_Hautes-Alpes_01.jpg",
+    "imageAttribution": "Wikimedia Commons — Ânes à Bréziers, Hautes-Alpes 01.jpg; Burro - Red Rock Canyon National Conservation Area (18030880416).2.jpg; Cyprus donkey, Karpaz, Northern Cyprus.jpg; Vida no Parque Nacional de Jericoacoara.jpg; Donkey 0002.jpg"
   },
   {
     "id": "cow",
@@ -741,14 +746,14 @@
         "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Bos_taurus_indicus.jpg/1280px-Bos_taurus_indicus.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Portrait_Brown_Cow_Zanzibar_Oct26_A7CR_15210.jpg/1280px-Portrait_Brown_Cow_Zanzibar_Oct26_A7CR_15210.jpg",
         "w": 1280,
-        "h": 850
+        "h": 1657
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Cow_female_black_white.jpg/1280px-Cow_female_black_white.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Cow_Slavne_2022_G2.jpg/1280px-Cow_Slavne_2022_G2.jpg",
         "w": 1280,
-        "h": 855
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Zebu_%28cropped%29.JPG/1280px-Zebu_%28cropped%29.JPG",
@@ -756,13 +761,13 @@
         "h": 932
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg/1280px-Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Flumserberg_%28Schweiz%29%2C_Liegende_Kuh_--_2011_--_1526.jpg/1280px-Flumserberg_%28Schweiz%29%2C_Liegende_Kuh_--_2011_--_1526.jpg",
         "w": 1280,
-        "h": 857
+        "h": 1677
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/CH_cow_2.jpg/1280px-CH_cow_2.jpg",
-    "imageAttribution": "Wikimedia Commons — CH cow 2.jpg; Bos taurus indicus.jpg; Cow female black white.jpg; Zebu (cropped).JPG; Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07.jpg"
+    "imageAttribution": "Wikimedia Commons — CH cow 2.jpg; Portrait Brown Cow Zanzibar Oct26 A7CR 15210.jpg; Cow Slavne 2022 G2.jpg; Zebu (cropped).JPG; Flumserberg (Schweiz), Liegende Kuh -- 2011 -- 1526.jpg"
   },
   {
     "id": "buffalo",
@@ -771,19 +776,19 @@
     "nameHi": "भैंस",
     "images": [
       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Water_buffalo_the_feet_in_a_pond_looking_at_the_viewer_at_golden_hour_in_Laos.jpg/1280px-Water_buffalo_the_feet_in_a_pond_looking_at_the_viewer_at_golden_hour_in_Laos.jpg",
+        "w": 1280,
+        "h": 1920
+      },
+      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Indian_Water_Buffalo_Bubalus_arnee_by_Dr_Raju_Kasambe_IMG_0347_%2811%29_%28cropped%29.jpg/1280px-Indian_Water_Buffalo_Bubalus_arnee_by_Dr_Raju_Kasambe_IMG_0347_%2811%29_%28cropped%29.jpg",
         "w": 1280,
         "h": 916
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Water_buffalo_at_Rinca.jpg/1280px-Water_buffalo_at_Rinca.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Wild_water_buffalo_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_02.jpg/1280px-Wild_water_buffalo_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_02.jpg",
         "w": 1280,
-        "h": 853
-      },
-      {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BUFFALO159.JPG/1280px-BUFFALO159.JPG",
-        "w": 1280,
-        "h": 853
+        "h": 1600
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Two_water_buffaloes_bathing_at_sunset.jpg/1280px-Two_water_buffaloes_bathing_at_sunset.jpg",
@@ -791,13 +796,13 @@
         "h": 1280
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Asian_water_buffalo_%28Bubalus_bubalis%29_with_cattle_egret.jpg/1280px-Asian_water_buffalo_%28Bubalus_bubalis%29_with_cattle_egret.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Asian_water_buffalo_%28Bubalus_bubalis%29_in_shallow_water_01.jpg/1280px-Asian_water_buffalo_%28Bubalus_bubalis%29_in_shallow_water_01.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Indian_Water_Buffalo_Bubalus_arnee_by_Dr_Raju_Kasambe_IMG_0347_%2811%29_%28cropped%29.jpg/1280px-Indian_Water_Buffalo_Bubalus_arnee_by_Dr_Raju_Kasambe_IMG_0347_%2811%29_%28cropped%29.jpg",
-    "imageAttribution": "Wikimedia Commons — Indian Water Buffalo Bubalus arnee by Dr Raju Kasambe IMG 0347 (11) (cropped).jpg; Water buffalo at Rinca.jpg; BUFFALO159.JPG; Two water buffaloes bathing at sunset.jpg; Asian water buffalo (Bubalus bubalis) with cattle egret.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Water_buffalo_the_feet_in_a_pond_looking_at_the_viewer_at_golden_hour_in_Laos.jpg/1280px-Water_buffalo_the_feet_in_a_pond_looking_at_the_viewer_at_golden_hour_in_Laos.jpg",
+    "imageAttribution": "Wikimedia Commons — Water buffalo the feet in a pond looking at the viewer at golden hour in Laos.jpg; Indian Water Buffalo Bubalus arnee by Dr Raju Kasambe IMG 0347 (11) (cropped).jpg; Wild water buffalo in Kaziranga National Park March 2025 by Tisha Mukherjee 02.jpg; Two water buffaloes bathing at sunset.jpg; Asian water buffalo (Bubalus bubalis) in shallow water 01.jpg"
   },
   {
     "id": "goat",
@@ -811,14 +816,14 @@
         "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Domestic_goat_feeding_on_capeweed.jpg/1280px-Domestic_goat_feeding_on_capeweed.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Capra_aegagrus_hircus%2C_Neuss_%28DE%29_--_2023_--_0021.jpg/1280px-Capra_aegagrus_hircus%2C_Neuss_%28DE%29_--_2023_--_0021.jpg",
         "w": 1280,
-        "h": 854
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/She-goat_J1.jpg/1280px-She-goat_J1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Cabra_%28Capra_aegagrus_hircus%29%2C_Tierpark_Hellabrunn%2C_M%C3%BAnich%2C_Alemania%2C_2012-06-17%2C_DD_03.JPG/1280px-Cabra_%28Capra_aegagrus_hircus%29%2C_Tierpark_Hellabrunn%2C_M%C3%BAnich%2C_Alemania%2C_2012-06-17%2C_DD_03.JPG",
         "w": 1280,
-        "h": 828
+        "h": 2172
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Goats_Go_Inspecting..jpg/1280px-Goats_Go_Inspecting..jpg",
@@ -826,13 +831,13 @@
         "h": 947
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Goat_in_Oeschinensee.jpg/1280px-Goat_in_Oeschinensee.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Capra_aegagrus_hircus%2C_Moers.jpg/1280px-Capra_aegagrus_hircus%2C_Moers.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1836
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Irish_Goat.jpg",
-    "imageAttribution": "Wikimedia Commons — Irish Goat.jpg; Domestic goat feeding on capeweed.jpg; She-goat J1.jpg; Goats Go Inspecting..jpg; Goat in Oeschinensee.jpg"
+    "imageAttribution": "Wikimedia Commons — Irish Goat.jpg; Capra aegagrus hircus, Neuss (DE) -- 2023 -- 0021.jpg; Cabra (Capra aegagrus hircus), Tierpark Hellabrunn, Múnich, Alemania, 2012-06-17, DD 03.JPG; Goats Go Inspecting..jpg; Capra aegagrus hircus, Moers.jpg"
   },
   {
     "id": "sheep",
@@ -851,23 +856,23 @@
         "h": 1095
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Sheep_on_old_sea_dike.jpg/1280px-Sheep_on_old_sea_dike.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Villsau_Bragd%C3%B8ya-5.jpg/1280px-Villsau_Bragd%C3%B8ya-5.jpg",
         "w": 1280,
-        "h": 961
+        "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Schafe_Bergweide.jpg/1280px-Schafe_Bergweide.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bovidae_Ovis_aries_%28Valais_Blacknose_Sheep%29_2.jpg/1280px-Bovidae_Ovis_aries_%28Valais_Blacknose_Sheep%29_2.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1930
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Black_sheep-1.jpg/1280px-Black_sheep-1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/01_Ovis_orientalis_aries_portrait.jpg/1280px-01_Ovis_orientalis_aries_portrait.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/1280px-Flock_of_sheep.jpg",
-    "imageAttribution": "Wikimedia Commons — Flock of sheep.jpg; Ovis orientalis aries 'Skudde' (aka).jpg; Sheep on old sea dike.jpg; Schafe Bergweide.jpg; Black sheep-1.jpg"
+    "imageAttribution": "Wikimedia Commons — Flock of sheep.jpg; Ovis orientalis aries 'Skudde' (aka).jpg; Villsau Bragdøya-5.jpg; Bovidae Ovis aries (Valais Blacknose Sheep) 2.jpg; 01 Ovis orientalis aries portrait.jpg"
   },
   {
     "id": "pig",
@@ -956,23 +961,23 @@
         "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Charline_the_cat_and_her_kittens.jpg",
-        "w": 999,
-        "h": 749
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Felis_silvestris_catus_%28Brunei%29_02.jpg/1280px-Felis_silvestris_catus_%28Brunei%29_02.jpg",
+        "w": 1280,
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Chat-affut.JPG/1280px-Chat-affut.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Wraxall_2012_MMB_24_Smudge.jpg/1280px-Wraxall_2012_MMB_24_Smudge.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1854
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Gato_Barra%C3%B1a_Galicia_2.jpg/1280px-Gato_Barra%C3%B1a_Galicia_2.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/White_cat_on_concrete_stairs_-_01.jpg/1280px-White_cat_on_concrete_stairs_-_01.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/1280px-Cat_November_2010-1a.jpg",
-    "imageAttribution": "Wikimedia Commons — Cat November 2010-1a.jpg; Tabby cat with visible nictitating membrane.jpg; Charline the cat and her kittens.jpg; Chat-affut.JPG; Gato Barraña Galicia 2.jpg"
+    "imageAttribution": "Wikimedia Commons — Cat November 2010-1a.jpg; Tabby cat with visible nictitating membrane.jpg; Felis silvestris catus (Brunei) 02.jpg; Wraxall 2012 MMB 24 Smudge.jpg; White cat on concrete stairs - 01.jpg"
   },
   {
     "id": "mouse",
@@ -981,9 +986,9 @@
     "nameHi": "चूहा",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg/1280px-%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Close-up_of_a_white_mouse_in_an_enclosure.jpg/1280px-Close-up_of_a_white_mouse_in_an_enclosure.jpg",
         "w": 1280,
-        "h": 769
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Maus_im_Haus.JPG/1280px-Maus_im_Haus.JPG",
@@ -996,18 +1001,18 @@
         "h": 903
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mausprofil.jpg",
-        "w": 1121,
-        "h": 748
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mus_musculus.jpg",
+        "w": 1065,
+        "h": 1370
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mus_musculus_06_17th_day.jpg/1280px-Mus_musculus_06_17th_day.jpg",
-        "w": 1280,
-        "h": 857
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Wood_Mouse_%28Apodemus_sylvaticus%29_-_geograph.org.uk_-_8254787.jpg",
+        "w": 1000,
+        "h": 1283
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg/1280px-%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
-    "imageAttribution": "Wikimedia Commons — Домовая мышь (Mus musculus), Москва.jpg; Maus im Haus.JPG; Apodemus sylvaticus bosmuis.jpg; Mausprofil.jpg; Mus musculus 06 17th day.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Close-up_of_a_white_mouse_in_an_enclosure.jpg/1280px-Close-up_of_a_white_mouse_in_an_enclosure.jpg",
+    "imageAttribution": "Wikimedia Commons — Close-up of a white mouse in an enclosure.jpg; Maus im Haus.JPG; Apodemus sylvaticus bosmuis.jpg; Mus musculus.jpg; Wood Mouse (Apodemus sylvaticus) - geograph.org.uk - 8254787.jpg"
   },
   {
     "id": "hamster",
@@ -1016,14 +1021,14 @@
     "nameHi": "हैम्स्टर",
     "images": [
       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Juvenile_Female_Mesocricetus_auratus_in_Pet_Store_enclosure%2C_Illinois%2C_USA.jpg/1280px-Juvenile_Female_Mesocricetus_auratus_in_Pet_Store_enclosure%2C_Illinois%2C_USA.jpg",
+        "w": 1280,
+        "h": 1707
+      },
+      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/European_hamster_in_Vienna.jpg/1280px-European_hamster_in_Vienna.jpg",
         "w": 1280,
         "h": 1007
-      },
-      {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Golden_hamster_side_1.jpg/1280px-Golden_hamster_side_1.jpg",
-        "w": 1280,
-        "h": 853
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Golden_hamster_front_1.jpg/1280px-Golden_hamster_front_1.jpg",
@@ -1031,9 +1036,9 @@
         "h": 981
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Hamster_im_Gras.jpg/1280px-Hamster_im_Gras.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/GoldenHamster.jpg/1280px-GoldenHamster.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/C.cricetus_Lublin1.jpg/1280px-C.cricetus_Lublin1.jpg",
@@ -1041,8 +1046,8 @@
         "h": 1111
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/European_hamster_in_Vienna.jpg/1280px-European_hamster_in_Vienna.jpg",
-    "imageAttribution": "Wikimedia Commons — European hamster in Vienna.jpg; Golden hamster side 1.jpg; Golden hamster front 1.jpg; Hamster im Gras.jpg; C.cricetus Lublin1.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Juvenile_Female_Mesocricetus_auratus_in_Pet_Store_enclosure%2C_Illinois%2C_USA.jpg/1280px-Juvenile_Female_Mesocricetus_auratus_in_Pet_Store_enclosure%2C_Illinois%2C_USA.jpg",
+    "imageAttribution": "Wikimedia Commons — Juvenile Female Mesocricetus auratus in Pet Store enclosure, Illinois, USA.jpg; European hamster in Vienna.jpg; Golden hamster front 1.jpg; GoldenHamster.jpg; C.cricetus Lublin1.jpg"
   },
   {
     "id": "otter",
@@ -1086,6 +1091,11 @@
     "nameHi": "सील",
     "images": [
       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/020_Wild_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_%28Iceland%29_Photo_by_Giles_Laurent.jpg/1280px-020_Wild_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_%28Iceland%29_Photo_by_Giles_Laurent.jpg",
+        "w": 1280,
+        "h": 1600
+      },
+      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Common_Seal_Phoca_vitulina.jpg/1280px-Common_Seal_Phoca_vitulina.jpg",
         "w": 1280,
         "h": 853
@@ -1101,18 +1111,13 @@
         "h": 850
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Harbour_seal.jpg",
-        "w": 1150,
-        "h": 761
-      },
-      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Halichoerus_grypus_male.jpg/1280px-Halichoerus_grypus_male.jpg",
         "w": 1280,
         "h": 960
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Common_Seal_Phoca_vitulina.jpg/1280px-Common_Seal_Phoca_vitulina.jpg",
-    "imageAttribution": "Wikimedia Commons — Common Seal Phoca vitulina.jpg; Halichoerus grypus He3.jpg; Seehund.jpg; Harbour seal.jpg; Halichoerus grypus male.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/020_Wild_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_%28Iceland%29_Photo_by_Giles_Laurent.jpg/1280px-020_Wild_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_%28Iceland%29_Photo_by_Giles_Laurent.jpg",
+    "imageAttribution": "Wikimedia Commons — 020 Wild harbor seal at Jökulsárlón (Iceland) Photo by Giles Laurent.jpg; Common Seal Phoca vitulina.jpg; Halichoerus grypus He3.jpg; Seehund.jpg; Halichoerus grypus male.jpg"
   },
   {
     "id": "dolphin",
@@ -1126,19 +1131,19 @@
         "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/1280px-Tursiops_truncatus_01-cropped.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Baby_Roaz.jpg/1280px-Baby_Roaz.jpg",
         "w": 1280,
-        "h": 946
+        "h": 2277
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bottlenose_dolphin_with_young.JPG/1280px-Bottlenose_dolphin_with_young.JPG",
-        "w": 1280,
-        "h": 879
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bottlenose_dolphin_mother_and_juvenile.jpg",
+        "w": 1220,
+        "h": 1792
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Eilat_-_Dolphin_reef.jpg/1280px-Eilat_-_Dolphin_reef.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Tursiops_truncatus_truncatus_01_%28cropped%29.jpg/1280px-Tursiops_truncatus_truncatus_01_%28cropped%29.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1620
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Dolphins_gesture_language.jpg/1280px-Dolphins_gesture_language.jpg",
@@ -1147,7 +1152,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Dolphins_at_Loro_Parque_14.JPG/1280px-Dolphins_at_Loro_Parque_14.JPG",
-    "imageAttribution": "Wikimedia Commons — Dolphins at Loro Parque 14.JPG; Tursiops truncatus 01-cropped.jpg; Bottlenose dolphin with young.JPG; Eilat - Dolphin reef.jpg; Dolphins gesture language.jpg"
+    "imageAttribution": "Wikimedia Commons — Dolphins at Loro Parque 14.JPG; Baby Roaz.jpg; Bottlenose dolphin mother and juvenile.jpg; Tursiops truncatus truncatus 01 (cropped).jpg; Dolphins gesture language.jpg"
   },
   {
     "id": "whale",
@@ -1191,14 +1196,14 @@
     "nameHi": "शार्क",
     "images": [
       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_24.jpg/1280px-Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_24.jpg",
+        "w": 1280,
+        "h": 1875
+      },
+      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/White_shark.jpg",
         "w": 1200,
         "h": 835
-      },
-      {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Male_whale_shark_at_Georgia_Aquarium.jpg/1280px-Male_whale_shark_at_Georgia_Aquarium.jpg",
-        "w": 1280,
-        "h": 853
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Great_White_Shark_%2814730744390%29.jpg/1280px-Great_White_Shark_%2814730744390%29.jpg",
@@ -1211,13 +1216,13 @@
         "h": 960
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Oeil_et_spiracle_requin-baleine.JPG/1280px-Oeil_et_spiracle_requin-baleine.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_21.jpg/1280px-Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_21.jpg",
         "w": 1280,
-        "h": 850
+        "h": 1937
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/White_shark.jpg",
-    "imageAttribution": "Wikimedia Commons — White shark.jpg; Male whale shark at Georgia Aquarium.jpg; Great White Shark (14730744390).jpg; Carcharodon carcharias.jpg; Oeil et spiracle requin-baleine.JPG"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_24.jpg/1280px-Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_24.jpg",
+    "imageAttribution": "Wikimedia Commons — Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 24.jpg; White shark.jpg; Great White Shark (14730744390).jpg; Carcharodon carcharias.jpg; Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 21.jpg"
   },
   {
     "id": "turtle",
@@ -1231,9 +1236,9 @@
         "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Hawaii_turtle_2.JPG/1280px-Hawaii_turtle_2.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Green_sea_turtle_-_giant_3.jpg/1280px-Green_sea_turtle_-_giant_3.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chelonia_mydas_is_going_for_the_air_edit.jpg/1280px-Chelonia_mydas_is_going_for_the_air_edit.jpg",
@@ -1246,13 +1251,13 @@
         "h": 960
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/1280px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Tortuga_carey_%28Eretmochelys_imbricata%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-28%2C_DD_62.jpg/1280px-Tortuga_carey_%28Eretmochelys_imbricata%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-28%2C_DD_62.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Sea_turtle_entangled_in_a_ghost_net.jpg/1280px-Sea_turtle_entangled_in_a_ghost_net.jpg",
-    "imageAttribution": "Wikimedia Commons — Sea turtle entangled in a ghost net.jpg; Hawaii turtle 2.JPG; Chelonia mydas is going for the air edit.jpg; Green Sea Turtle grazing seagrass.jpg; Green sea turtle (Chelonia mydas) Moorea.jpg"
+    "imageAttribution": "Wikimedia Commons — Sea turtle entangled in a ghost net.jpg; Green sea turtle - giant 3.jpg; Chelonia mydas is going for the air edit.jpg; Green Sea Turtle grazing seagrass.jpg; Tortuga carey (Eretmochelys imbricata), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 62.jpg"
   },
   {
     "id": "frog",
@@ -1260,6 +1265,11 @@
     "nameEn": "Frog",
     "nameHi": "मेंढक",
     "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Tree_frog_congo.jpg/1280px-Tree_frog_congo.jpg",
+        "w": 1280,
+        "h": 1707
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/European_Common_Frog_Rana_temporaria_%28cropped%29.jpg/1280px-European_Common_Frog_Rana_temporaria_%28cropped%29.jpg",
         "w": 1280,
@@ -1271,23 +1281,18 @@
         "h": 960
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Grasfrosch-Rana-temporaria-side.jpg/1280px-Grasfrosch-Rana-temporaria-side.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Agalychnis_callidryas_%28eye_detail%29.jpg/1280px-Agalychnis_callidryas_%28eye_detail%29.jpg",
         "w": 1280,
-        "h": 900
+        "h": 1706
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Rana_temporaria.jpg/1280px-Rana_temporaria.jpg",
-        "w": 1280,
-        "h": 768
-      },
-      {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Australia_green_tree_frog_%28Litoria_caerulea%29_crop.jpg/1280px-Australia_green_tree_frog_%28Litoria_caerulea%29_crop.jpg",
-        "w": 1280,
-        "h": 843
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Laubfrosch.jpg",
+        "w": 1229,
+        "h": 1843
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/European_Common_Frog_Rana_temporaria_%28cropped%29.jpg/1280px-European_Common_Frog_Rana_temporaria_%28cropped%29.jpg",
-    "imageAttribution": "Wikimedia Commons — European Common Frog Rana temporaria (cropped).jpg; Common frog.jpg; Grasfrosch-Rana-temporaria-side.jpg; Rana temporaria.jpg; Australia green tree frog (Litoria caerulea) crop.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Tree_frog_congo.jpg/1280px-Tree_frog_congo.jpg",
+    "imageAttribution": "Wikimedia Commons — Tree frog congo.jpg; European Common Frog Rana temporaria (cropped).jpg; Common frog.jpg; Agalychnis callidryas (eye detail).jpg; Laubfrosch.jpg"
   },
   {
     "id": "crocodile",
@@ -1316,13 +1321,13 @@
         "h": 960
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Nile_crocodile_head.jpg/1280px-Nile_crocodile_head.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Two_Crocodylus_moreletii_at_Balancan%2C_2025-08.jpg/1280px-Two_Crocodylus_moreletii_at_Balancan%2C_2025-08.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1919
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Bazoule_sacred_crocodiles_MS_6706.JPG/1280px-Bazoule_sacred_crocodiles_MS_6706.JPG",
-    "imageAttribution": "Wikimedia Commons — Bazoule sacred crocodiles MS 6706.JPG; Crocodylus acutus mexico 01.jpg; Crocodile marin Thoiry 19803.jpg; Marsh crocodile - Basking in the sun.jpg; Nile crocodile head.jpg"
+    "imageAttribution": "Wikimedia Commons — Bazoule sacred crocodiles MS 6706.JPG; Crocodylus acutus mexico 01.jpg; Crocodile marin Thoiry 19803.jpg; Marsh crocodile - Basking in the sun.jpg; Two Crocodylus moreletii at Balancan, 2025-08.jpg"
   },
   {
     "id": "snake",
@@ -1381,18 +1386,18 @@
         "h": 1706
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Iguana_iguana_Portoviejo_04.jpg/1280px-Iguana_iguana_Portoviejo_04.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Gr%C3%BCne_Leguan_Iguana_iguana.jpg/1280px-Gr%C3%BCne_Leguan_Iguana_iguana.jpg",
         "w": 1280,
-        "h": 910
+        "h": 1913
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Calotes_versicolor_%28Female%29_Garden_Lizard_spotted_at_Peddapuram_02.JPG/1280px-Calotes_versicolor_%28Female%29_Garden_Lizard_spotted_at_Peddapuram_02.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Common_green_forest_lizard_%28Calotes_calotes%29.jpg/1280px-Common_green_forest_lizard_%28Calotes_calotes%29.jpg",
         "w": 1280,
-        "h": 943
+        "h": 1729
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Iguana_iguana_%28male_resting%29.jpg/1280px-Iguana_iguana_%28male_resting%29.jpg",
-    "imageAttribution": "Wikimedia Commons — Iguana iguana (male resting).jpg; Garden Lizard kolkata 2009 05 07.JPG; AA Iguana Fot Ars Summum.JPG; Iguana iguana Portoviejo 04.jpg; Calotes versicolor (Female) Garden Lizard spotted at Peddapuram 02.JPG"
+    "imageAttribution": "Wikimedia Commons — Iguana iguana (male resting).jpg; Garden Lizard kolkata 2009 05 07.JPG; AA Iguana Fot Ars Summum.JPG; Grüne Leguan Iguana iguana.jpg; Common green forest lizard (Calotes calotes).jpg"
   },
   {
     "id": "chameleon",
@@ -1401,19 +1406,19 @@
     "nameHi": "गिरगिट",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg/1280px-Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flap-necked_chameleon_%28Chamaeleo_dilepis%29_female_2.jpg/1280px-Flap-necked_chameleon_%28Chamaeleo_dilepis%29_female_2.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1921
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Yemen_Chameleon.jpg/1280px-Yemen_Chameleon.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Chamaeleo_chamaeleon_-_Common_Chameleon_-_Bukalemun.jpg/1280px-Chamaeleo_chamaeleon_-_Common_Chameleon_-_Bukalemun.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1970
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Chamaeleo_calyptratus_01.jpg/1280px-Chamaeleo_calyptratus_01.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Chamaeleo_zeylanicus_%28Indian_chamaeleon%29.jpg/1280px-Chamaeleo_zeylanicus_%28Indian_chamaeleon%29.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1896
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Chamaeleo_calyptratus_Orchi_97.jpg",
@@ -1426,8 +1431,8 @@
         "h": 1500
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg/1280px-Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg",
-    "imageAttribution": "Wikimedia Commons — Panther chameleon (Furcifer pardalis) male Nosy Be.jpg; Yemen Chameleon.jpg; Chamaeleo calyptratus 01.jpg; Chamaeleo calyptratus Orchi 97.jpg; FurciferPardalisFemale.JPG"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flap-necked_chameleon_%28Chamaeleo_dilepis%29_female_2.jpg/1280px-Flap-necked_chameleon_%28Chamaeleo_dilepis%29_female_2.jpg",
+    "imageAttribution": "Wikimedia Commons — Flap-necked chameleon (Chamaeleo dilepis) female 2.jpg; Chamaeleo chamaeleon - Common Chameleon - Bukalemun.jpg; Chamaeleo zeylanicus (Indian chamaeleon).jpg; Chamaeleo calyptratus Orchi 97.jpg; FurciferPardalisFemale.JPG"
   },
   {
     "id": "penguin",
@@ -1471,14 +1476,14 @@
     "nameHi": "चीता",
     "images": [
       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Felidae_Acinonyx_jubatus_jubatus_2.jpg/1280px-Felidae_Acinonyx_jubatus_jubatus_2.jpg",
+        "w": 1280,
+        "h": 1707
+      },
+      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Male_cheetah_facing_left_in_South_Africa.jpg/1280px-Male_cheetah_facing_left_in_South_Africa.jpg",
         "w": 1280,
         "h": 853
-      },
-      {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Acinonyx_jubatus_-Southern_Namibia-8.jpg/1280px-Acinonyx_jubatus_-Southern_Namibia-8.jpg",
-        "w": 1280,
-        "h": 851
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Africat_Cheetah.jpg/1280px-Africat_Cheetah.jpg",
@@ -1486,9 +1491,9 @@
         "h": 994
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cheetah_Kruger.jpg/1280px-Cheetah_Kruger.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Guepardos_%28Acinonyx_jubatus%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_60.jpg/1280px-Guepardos_%28Acinonyx_jubatus%29%2C_parque_nacional_de_Tarangire%2C_Tanzania%2C_2024-05-24%2C_DD_60.jpg",
         "w": 1280,
-        "h": 839
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Cheetah%2C_Masai_Mara_%2852448477516%29.jpg/1280px-Cheetah%2C_Masai_Mara_%2852448477516%29.jpg",
@@ -1496,8 +1501,8 @@
         "h": 1320
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Male_cheetah_facing_left_in_South_Africa.jpg/1280px-Male_cheetah_facing_left_in_South_Africa.jpg",
-    "imageAttribution": "Wikimedia Commons — Male cheetah facing left in South Africa.jpg; Acinonyx jubatus -Southern Namibia-8.jpg; Africat Cheetah.jpg; Cheetah Kruger.jpg; Cheetah, Masai Mara (52448477516).jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Felidae_Acinonyx_jubatus_jubatus_2.jpg/1280px-Felidae_Acinonyx_jubatus_jubatus_2.jpg",
+    "imageAttribution": "Wikimedia Commons — Felidae Acinonyx jubatus jubatus 2.jpg; Male cheetah facing left in South Africa.jpg; Africat Cheetah.jpg; Guepardos (Acinonyx jubatus), parque nacional de Tarangire, Tanzania, 2024-05-24, DD 60.jpg; Cheetah, Masai Mara (52448477516).jpg"
   },
   {
     "id": "leopard",
@@ -1541,9 +1546,9 @@
     "nameHi": "जैगुआर",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jaguar_%28Panthera_onca_palustris%29_female_Piquiri_River_2.JPG/1280px-Jaguar_%28Panthera_onca_palustris%29_female_Piquiri_River_2.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/163_Jaguar_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-163_Jaguar_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Jaguar_at_Edinburgh_Zoo.jpg/1280px-Jaguar_at_Edinburgh_Zoo.jpg",
@@ -1556,18 +1561,18 @@
         "h": 857
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Jaguar_%28Panthera_onca_palustris%29_male_Three_Brothers_River_2.jpg/1280px-Jaguar_%28Panthera_onca_palustris%29_male_Three_Brothers_River_2.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/114_Jaguar_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-114_Jaguar_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Black_Jaguar_%28Panthera_onca%29.JPG/1280px-Black_Jaguar_%28Panthera_onca%29.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Tigre_mariposa_%28Panthera_onca%29_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg/1280px-Tigre_mariposa_%28Panthera_onca%29_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jaguar_%28Panthera_onca_palustris%29_female_Piquiri_River_2.JPG/1280px-Jaguar_%28Panthera_onca_palustris%29_female_Piquiri_River_2.JPG",
-    "imageAttribution": "Wikimedia Commons — Jaguar (Panthera onca palustris) female Piquiri River 2.JPG; Jaguar at Edinburgh Zoo.jpg; Panthera onca at the Toronto Zoo 2.jpg; Jaguar (Panthera onca palustris) male Three Brothers River 2.jpg; Black Jaguar (Panthera onca).JPG"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/163_Jaguar_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-163_Jaguar_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+    "imageAttribution": "Wikimedia Commons — 163 Jaguar in Encontro das Águas State Park Photo by Giles Laurent.jpg; Jaguar at Edinburgh Zoo.jpg; Panthera onca at the Toronto Zoo 2.jpg; 114 Jaguar in Encontro das Águas State Park Photo by Giles Laurent.jpg; Tigre mariposa (Panthera onca) en Zoológico de Paraguaná.jpg"
   },
   {
     "id": "eagle",
@@ -1696,18 +1701,18 @@
         "h": 1978
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Paonroue.JPG/1280px-Paonroue.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Pavo_cristatus_Campo_Grande.jpg/1280px-Pavo_cristatus_Campo_Grande.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1843
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Pfau_imponierend.jpg/1280px-Pfau_imponierend.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Blue_Peafowl_%28Pavo_cristatus%29.jpg/1280px-Blue_Peafowl_%28Pavo_cristatus%29.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1707
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Peacock_on_tree_%2852077240794%29.jpg/1280px-Peacock_on_tree_%2852077240794%29.jpg",
-    "imageAttribution": "Wikimedia Commons — Peacock on tree (52077240794).jpg; Pavo cristatus male.jpg; Blauer Pfau 1.jpg; Paonroue.JPG; Pfau imponierend.jpg"
+    "imageAttribution": "Wikimedia Commons — Peacock on tree (52077240794).jpg; Pavo cristatus male.jpg; Blauer Pfau 1.jpg; Pavo cristatus Campo Grande.jpg; Blue Peafowl (Pavo cristatus).jpg"
   },
   {
     "id": "sparrow",
@@ -1721,14 +1726,14 @@
         "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Tree_Sparrow_August_2007_Osaka_Japan.jpg/1280px-Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/House_sparrow_%28Passer_domesticus%29_female_Reunion.jpg/1280px-House_sparrow_%28Passer_domesticus%29_female_Reunion.jpg",
         "w": 1280,
-        "h": 857
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/House_sparrow_male_in_Prospect_Park_%2853532%29.jpg/1280px-House_sparrow_male_in_Prospect_Park_%2853532%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Male_House_Sparrow_Passer_Domesticus_Brackley_2025_01.jpg/1280px-Male_House_Sparrow_Passer_Domesticus_Brackley_2025_01.jpg",
         "w": 1280,
-        "h": 995
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Passer_montanus_saturatus_s2.JPG/1280px-Passer_montanus_saturatus_s2.JPG",
@@ -1736,13 +1741,13 @@
         "h": 1152
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Arboretum_-_Passer_domesticus_2010-09-20_15-19-06.JPG/1280px-Arboretum_-_Passer_domesticus_2010-09-20_15-19-06.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Passer_domesticus_Oulu_Finland_2020-09-10.jpg/1280px-Passer_domesticus_Oulu_Finland_2020-09-10.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1602
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Tree_Sparrow_20080423.JPG",
-    "imageAttribution": "Wikimedia Commons — Tree Sparrow 20080423.JPG; Tree Sparrow August 2007 Osaka Japan.jpg; House sparrow male in Prospect Park (53532).jpg; Passer montanus saturatus s2.JPG; Arboretum - Passer domesticus 2010-09-20 15-19-06.JPG"
+    "imageAttribution": "Wikimedia Commons — Tree Sparrow 20080423.JPG; House sparrow (Passer domesticus) female Reunion.jpg; Male House Sparrow Passer Domesticus Brackley 2025 01.jpg; Passer montanus saturatus s2.JPG; Passer domesticus Oulu Finland 2020-09-10.jpg"
   },
   {
     "id": "crow",
@@ -1761,9 +1766,9 @@
         "h": 1673
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/House_crow_Bangalore_India.jpg/1280px-House_crow_Bangalore_India.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/House_Crow_Perched_Rubble_Muttukadu_TN_Jan22_D72_22466.jpg/1280px-House_Crow_Perched_Rubble_Muttukadu_TN_Jan22_D72_22466.jpg",
         "w": 1280,
-        "h": 854
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/House-Crow444.jpg/1280px-House-Crow444.jpg",
@@ -1771,13 +1776,13 @@
         "h": 854
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Carrion_crow_2022_04_05_05_01.jpg/1280px-Carrion_crow_2022_04_05_05_01.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/House_Crow_Perched_Fumba_Zanzibar_Nov26_A7CR_17784.jpg/1280px-House_Crow_Perched_Fumba_Zanzibar_Nov26_A7CR_17784.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1600
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/House_Crow_%28Corvus_splendens%29_from_Villupuram_dt_JEG6470.JPG/1280px-House_Crow_%28Corvus_splendens%29_from_Villupuram_dt_JEG6470.JPG",
-    "imageAttribution": "Wikimedia Commons — House Crow (Corvus splendens) from Villupuram dt JEG6470.JPG; Corvus corone looking left.jpg; House crow Bangalore India.jpg; House-Crow444.jpg; Carrion crow 2022 04 05 05 01.jpg"
+    "imageAttribution": "Wikimedia Commons — House Crow (Corvus splendens) from Villupuram dt JEG6470.JPG; Corvus corone looking left.jpg; House Crow Perched Rubble Muttukadu TN Jan22 D72 22466.jpg; House-Crow444.jpg; House Crow Perched Fumba Zanzibar Nov26 A7CR 17784.jpg"
   },
   {
     "id": "pigeon",
@@ -1791,19 +1796,19 @@
         "h": 1678
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg/1280px-Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Portrait_columba_livia.jpg/1280px-Portrait_columba_livia.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1928
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Feral_pigeons_on_cliffs_at_Hunstanton%2C_Norfolk.jpg",
-        "w": 1024,
-        "h": 768
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Dove_columba_livia.jpg/1280px-Dove_columba_livia.jpg",
+        "w": 1280,
+        "h": 1928
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Rock_dove_-_natures_pics.jpg/1280px-Rock_dove_-_natures_pics.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Compans_Cafarelli_-_Columba_livia_-_2012-02-11_-_2.jpg/1280px-Compans_Cafarelli_-_Columba_livia_-_2012-02-11_-_2.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1921
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Pigeon_portrait_4861.jpg/1280px-Pigeon_portrait_4861.jpg",
@@ -1812,7 +1817,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Paloma_brav%C3%ADa_%28Columba_livia%29%2C_Palacio_de_Nymphenburg%2C_M%C3%BAnich%2C_Alemania01.JPG/1280px-Paloma_brav%C3%ADa_%28Columba_livia%29%2C_Palacio_de_Nymphenburg%2C_M%C3%BAnich%2C_Alemania01.JPG",
-    "imageAttribution": "Wikimedia Commons — Paloma bravía (Columba livia), Palacio de Nymphenburg, Múnich, Alemania01.JPG; Columba livia (Rock Dove, wild), Duncansby Head, Caithness, Scotland 1.jpg; Feral pigeons on cliffs at Hunstanton, Norfolk.jpg; Rock dove - natures pics.jpg; Pigeon portrait 4861.jpg"
+    "imageAttribution": "Wikimedia Commons — Paloma bravía (Columba livia), Palacio de Nymphenburg, Múnich, Alemania01.JPG; Portrait columba livia.jpg; Dove columba livia.jpg; Compans Cafarelli - Columba livia - 2012-02-11 - 2.jpg; Pigeon portrait 4861.jpg"
   },
   {
     "id": "duck",
@@ -1831,23 +1836,23 @@
         "h": 1280
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/%D0%9F%D0%B0%D1%80%D0%B0_%D1%83%D1%82%D0%BE%D0%BA_%D0%BA%D1%80%D1%8F%D0%BA%D0%B2_%28Anas_platyrhynchos%29%2C_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5.jpg/1280px-%D0%9F%D0%B0%D1%80%D0%B0_%D1%83%D1%82%D0%BE%D0%BA_%D0%BA%D1%80%D1%8F%D0%BA%D0%B2_%28Anas_platyrhynchos%29%2C_%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Portrait_of_a_Pukin_duck_%28Anas_platyrhynchos_domesticus%29%2C_Jardim_da_Funda%C3%A7%C3%A3o_Calouste_Gulbenkian%2C_Lisbon%2C_Portugal_julesvernex2-2.jpg/1280px-Portrait_of_a_Pukin_duck_%28Anas_platyrhynchos_domesticus%29%2C_Jardim_da_Funda%C3%A7%C3%A3o_Calouste_Gulbenkian%2C_Lisbon%2C_Portugal_julesvernex2-2.jpg",
         "w": 1280,
-        "h": 1104
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ducks_in_plymouth%2C_massachusetts.jpg/1280px-Ducks_in_plymouth%2C_massachusetts.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Male_mallard_%28Anas_platyrhynchos%29_on_a_shallow_pond%2C_Jardim_da_Funda%C3%A7%C3%A3o_Calouste_Gulbenkian%2C_Lisbon%2C_Portugal_julesvernex2.jpg/1280px-Male_mallard_%28Anas_platyrhynchos%29_on_a_shallow_pond%2C_Jardim_da_Funda%C3%A7%C3%A3o_Calouste_Gulbenkian%2C_Lisbon%2C_Portugal_julesvernex2.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1687
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Whistling_duck_flight02_-_natures_pics-edit1.jpg/1280px-Whistling_duck_flight02_-_natures_pics-edit1.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Meiningen%2C_Anas_platyrhynchos_%E2%99%80_Portrait_HBP_2020-04-06.jpg/1280px-Meiningen%2C_Anas_platyrhynchos_%E2%99%80_Portrait_HBP_2020-04-06.jpg",
         "w": 1280,
-        "h": 935
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Mallard_male_female.jpg/1280px-Mallard_male_female.jpg",
-    "imageAttribution": "Wikimedia Commons — Mallard male female.jpg; Anas platyrhynchos male female quadrat.jpg; Пара уток крякв (Anas platyrhynchos), Коломенское.jpg; Ducks in plymouth, massachusetts.jpg; Whistling duck flight02 - natures pics-edit1.jpg"
+    "imageAttribution": "Wikimedia Commons — Mallard male female.jpg; Anas platyrhynchos male female quadrat.jpg; Portrait of a Pukin duck (Anas platyrhynchos domesticus), Jardim da Fundação Calouste Gulbenkian, Lisbon, Portugal julesvernex2-2.jpg; Male mallard (Anas platyrhynchos) on a shallow pond, Jardim da Fundação Calouste Gulbenkian, Lisbon, Portugal julesvernex2.jpg; Meiningen, Anas platyrhynchos ♀ Portrait HBP 2020-04-06.jpg"
   },
   {
     "id": "swan",
@@ -1861,9 +1866,9 @@
         "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/CygneVaires.jpg/1280px-CygneVaires.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Cygne_tubercul%C3%A9_%28Cygnus_olor%29_qui_plonge.jpg/1280px-Cygne_tubercul%C3%A9_%28Cygnus_olor%29_qui_plonge.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Black_swan_%28Cygnus_atratus%29_Scottsdale.jpg/1280px-Black_swan_%28Cygnus_atratus%29_Scottsdale.jpg",
@@ -1871,18 +1876,18 @@
         "h": 1280
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Black_swan_jan09.jpg/1280px-Black_swan_jan09.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Cygne_tubercul%C3%A9_%28Cygnus_olor%29_-_t%C3%AAte_%282%29.jpg/1280px-Cygne_tubercul%C3%A9_%28Cygnus_olor%29_-_t%C3%AAte_%282%29.jpg",
         "w": 1280,
-        "h": 854
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Mute_Swan_Emsworth2.JPG/1280px-Mute_Swan_Emsworth2.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Cygnus_olor_flirt_2.jpg/1280px-Cygnus_olor_flirt_2.jpg",
         "w": 1280,
-        "h": 969
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Cygnus_atratus_Running.jpg",
-    "imageAttribution": "Wikimedia Commons — Cygnus atratus Running.jpg; CygneVaires.jpg; Black swan (Cygnus atratus) Scottsdale.jpg; Black swan jan09.jpg; Mute Swan Emsworth2.JPG"
+    "imageAttribution": "Wikimedia Commons — Cygnus atratus Running.jpg; Cygne tuberculé (Cygnus olor) qui plonge.jpg; Black swan (Cygnus atratus) Scottsdale.jpg; Cygne tuberculé (Cygnus olor) - tête (2).jpg; Cygnus olor flirt 2.jpg"
   },
   {
     "id": "goose",
@@ -1896,19 +1901,19 @@
         "h": 1693
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg/1280px-Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Branta_canadensis_Redwood_Shores_May_2011_004.jpg/1280px-Branta_canadensis_Redwood_Shores_May_2011_004.jpg",
         "w": 1280,
-        "h": 1055
+        "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/La_Roche-en-Ardenne_-_Bernache_du_Canada_%28Branta_canadensis%29.jpg/1280px-La_Roche-en-Ardenne_-_Bernache_du_Canada_%28Branta_canadensis%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/%C3%81nsar_com%C3%BAn_%28Anser_anser%29_en_el_Palacio_de_Nymphenburg%2C_M%C3%BAnich%2C_Alemania08.JPG/1280px-%C3%81nsar_com%C3%BAn_%28Anser_anser%29_en_el_Palacio_de_Nymphenburg%2C_M%C3%BAnich%2C_Alemania08.JPG",
         "w": 1280,
-        "h": 853
+        "h": 1626
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Canada_goose_on_Seedskadee_NWR_%2827826185489%29.jpg/1280px-Canada_goose_on_Seedskadee_NWR_%2827826185489%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Branta_canadensis_on_grass_at_Campbell_Park.jpg/1280px-Branta_canadensis_on_grass_at_Campbell_Park.jpg",
         "w": 1280,
-        "h": 974
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Greylag-Goose.jpg/1280px-Greylag-Goose.jpg",
@@ -1917,7 +1922,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Domestic_Goose.jpg/1280px-Domestic_Goose.jpg",
-    "imageAttribution": "Wikimedia Commons — Domestic Goose.jpg; Greylag Goose - St James's Park, London - Nov 2006.jpg; La Roche-en-Ardenne - Bernache du Canada (Branta canadensis).jpg; Canada goose on Seedskadee NWR (27826185489).jpg; Greylag-Goose.jpg"
+    "imageAttribution": "Wikimedia Commons — Domestic Goose.jpg; Branta canadensis Redwood Shores May 2011 004.jpg; Ánsar común (Anser anser) en el Palacio de Nymphenburg, Múnich, Alemania08.JPG; Branta canadensis on grass at Campbell Park.jpg; Greylag-Goose.jpg"
   },
   {
     "id": "hen",
@@ -1931,9 +1936,9 @@
         "h": 1280
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mother_hen_with_chicks02.jpg/1280px-Mother_hen_with_chicks02.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Blue_Cochin_hen.jpg/1280px-Blue_Cochin_hen.jpg",
         "w": 1280,
-        "h": 766
+        "h": 1624
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Rooster_and_Hen_08.jpg/1280px-Rooster_and_Hen_08.jpg",
@@ -1952,7 +1957,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Male_and_female_chicken_sitting_together.jpg",
-    "imageAttribution": "Wikimedia Commons — Male and female chicken sitting together.jpg; Mother hen with chicks02.jpg; Rooster and Hen 08.jpg; Chicken family.jpg; Day old chick black background.jpg"
+    "imageAttribution": "Wikimedia Commons — Male and female chicken sitting together.jpg; Blue Cochin hen.jpg; Rooster and Hen 08.jpg; Chicken family.jpg; Day old chick black background.jpg"
   },
   {
     "id": "rooster",
@@ -2181,9 +2186,9 @@
         "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Alcedo_azurea_-_Julatten.jpg/1280px-Alcedo_azurea_-_Julatten.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Common_kingfisher_%28Alcedo_atthis%29_emerging_from_water.jpg/1280px-Common_kingfisher_%28Alcedo_atthis%29_emerging_from_water.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Common_Kingfisher_Alcedo_atthis.jpg/1280px-Common_Kingfisher_Alcedo_atthis.jpg",
@@ -2191,13 +2196,13 @@
         "h": 1280
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Alcedo_atthis_-_Riserve_naturali_e_aree_contigue_della_fascia_fluviale_del_Po.jpg/1280px-Alcedo_atthis_-_Riserve_naturali_e_aree_contigue_della_fascia_fluviale_del_Po.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Common_Kingfisher_Alcedo_atthis_Belgaum%2C_Karnataka%2C_India_IMG20251118113500.jpg/1280px-Common_Kingfisher_Alcedo_atthis_Belgaum%2C_Karnataka%2C_India_IMG20251118113500.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/White_throat_Kingfisher_Uthandi_TN_Feb21_D72_19860.jpg/1280px-White_throat_Kingfisher_Uthandi_TN_Feb21_D72_19860.jpg",
-    "imageAttribution": "Wikimedia Commons — White throat Kingfisher Uthandi TN Feb21 D72 19860.jpg; Brown-headed Paradise-Kingfisher.jpg; Alcedo azurea - Julatten.jpg; Common Kingfisher Alcedo atthis.jpg; Alcedo atthis - Riserve naturali e aree contigue della fascia fluviale del Po.jpg"
+    "imageAttribution": "Wikimedia Commons — White throat Kingfisher Uthandi TN Feb21 D72 19860.jpg; Brown-headed Paradise-Kingfisher.jpg; Common kingfisher (Alcedo atthis) emerging from water.jpg; Common Kingfisher Alcedo atthis.jpg; Common Kingfisher Alcedo atthis Belgaum, Karnataka, India IMG20251118113500.jpg"
   },
   {
     "id": "woodpecker",
@@ -2276,14 +2281,14 @@
     "nameHi": "टुकन",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
-        "w": 1280,
-        "h": 853
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ramphastos_dicolorus_2.jpg",
+        "w": 1132,
+        "h": 1608
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Toucans_%28Ramphastidae%29.jpg",
-        "w": 1255,
-        "h": 778
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Yellow-throated_toucan_%2802917%29.jpg/1280px-Yellow-throated_toucan_%2802917%29.jpg",
+        "w": 1280,
+        "h": 1633
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Toco_toucan_%28Ramphastos_toco%29_adult.JPG/1280px-Toco_toucan_%28Ramphastos_toco%29_adult.JPG",
@@ -2291,9 +2296,9 @@
         "h": 853
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Toco_Toucan_%28Ramphastos_toco%29_-_48153967707.jpg/1280px-Toco_Toucan_%28Ramphastos_toco%29_-_48153967707.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Keel-billed_toucan_%28Ramphastos_sulfuratus_sulfuratus%29_Peten.jpg/1280px-Keel-billed_toucan_%28Ramphastos_sulfuratus_sulfuratus%29_Peten.jpg",
         "w": 1280,
-        "h": 820
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/White-throated_Toucan.jpg",
@@ -2301,8 +2306,8 @@
         "h": 1150
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/1280px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
-    "imageAttribution": "Wikimedia Commons — 006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent.jpg; Toucans (Ramphastidae).jpg; Toco toucan (Ramphastos toco) adult.JPG; Toco Toucan (Ramphastos toco) - 48153967707.jpg; White-throated Toucan.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ramphastos_dicolorus_2.jpg",
+    "imageAttribution": "Wikimedia Commons — Ramphastos dicolorus 2.jpg; Yellow-throated toucan (02917).jpg; Toco toucan (Ramphastos toco) adult.JPG; Keel-billed toucan (Ramphastos sulfuratus sulfuratus) Peten.jpg; White-throated Toucan.jpg"
   },
   {
     "id": "macaw",
@@ -2386,9 +2391,9 @@
         "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Serinus_canaria_-Parque_Rural_del_Nublo%2C_Gran_Canaria%2C_Spain_-male-8a.jpg/1280px-Serinus_canaria_-Parque_Rural_del_Nublo%2C_Gran_Canaria%2C_Spain_-male-8a.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/2_canaries_%28serinus_canaria%29.jpg/1280px-2_canaries_%28serinus_canaria%29.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Serinus_canaria_LC0210.jpg/1280px-Serinus_canaria_LC0210.jpg",
@@ -2396,9 +2401,9 @@
         "h": 917
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Serinus_canaria_3.jpg",
-        "w": 1203,
-        "h": 800
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Serinus_canaria_-Gran_Canaria%2C_Canary_Islands%2C_Spain-8_%282%29.jpg/1280px-Serinus_canaria_-Gran_Canaria%2C_Canary_Islands%2C_Spain-8_%282%29.jpg",
+        "w": 1280,
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Gelber_Kanarienvogel.JPG/1280px-Gelber_Kanarienvogel.JPG",
@@ -2407,7 +2412,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Serinus_canaria_gelb.JPG/1280px-Serinus_canaria_gelb.JPG",
-    "imageAttribution": "Wikimedia Commons — Serinus canaria gelb.JPG; Serinus canaria -Parque Rural del Nublo, Gran Canaria, Spain -male-8a.jpg; Serinus canaria LC0210.jpg; Serinus canaria 3.jpg; Gelber Kanarienvogel.JPG"
+    "imageAttribution": "Wikimedia Commons — Serinus canaria gelb.JPG; 2 canaries (serinus canaria).jpg; Serinus canaria LC0210.jpg; Serinus canaria -Gran Canaria, Canary Islands, Spain-8 (2).jpg; Gelber Kanarienvogel.JPG"
   },
   {
     "id": "robin",
@@ -2426,14 +2431,14 @@
         "h": 1658
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Erithacus_rubecula_with_cocked_head.jpg/1280px-Erithacus_rubecula_with_cocked_head.jpg",
-        "w": 1280,
-        "h": 1024
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Erithacus_rubecula_scotland.jpg",
+        "w": 1017,
+        "h": 1356
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/%D0%97%D0%B0%D1%80%D1%8F%D0%BD%D0%BA%D0%B0_-_%D0%BC%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_%28Erithacus_rubecula%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg/1280px-%D0%97%D0%B0%D1%80%D1%8F%D0%BD%D0%BA%D0%B0_-_%D0%BC%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_%28Erithacus_rubecula%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Erithacus_rubecula_-Netherlands-8.jpg/1280px-Erithacus_rubecula_-Netherlands-8.jpg",
         "w": 1280,
-        "h": 954
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Robin_%289509442456%29.jpg/1280px-Robin_%289509442456%29.jpg",
@@ -2442,7 +2447,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Young-robin-lg-wikipedia.jpg",
-    "imageAttribution": "Wikimedia Commons — Young-robin-lg-wikipedia.jpg; Rotkehlchen bird.jpg; Erithacus rubecula with cocked head.jpg; Зарянка - малиновка (Erithacus rubecula), Москва.jpg; Robin (9509442456).jpg"
+    "imageAttribution": "Wikimedia Commons — Young-robin-lg-wikipedia.jpg; Rotkehlchen bird.jpg; Erithacus rubecula scotland.jpg; Erithacus rubecula -Netherlands-8.jpg; Robin (9509442456).jpg"
   },
   {
     "id": "bluejay",
@@ -2461,23 +2466,23 @@
         "h": 1701
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cyanocitta-cristata-004.jpg/1280px-Cyanocitta-cristata-004.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Blue_Jay_%2844774075394%29.jpg/1280px-Blue_Jay_%2844774075394%29.jpg",
         "w": 1280,
-        "h": 853
+        "h": 2002
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Cyanocitta_cristata_blue_jay.jpg/1280px-Cyanocitta_cristata_blue_jay.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Blue_Jay_%2830560823797%29.jpg/1280px-Blue_Jay_%2830560823797%29.jpg",
         "w": 1280,
-        "h": 970
+        "h": 1792
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/BlueJay121513b.jpg/1280px-BlueJay121513b.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Blue_Jay_%2844585830485%29.jpg/1280px-Blue_Jay_%2844585830485%29.jpg",
         "w": 1280,
-        "h": 1024
+        "h": 1811
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Blue_jay_in_PP_%2830960%29.jpg/1280px-Blue_jay_in_PP_%2830960%29.jpg",
-    "imageAttribution": "Wikimedia Commons — Blue jay in PP (30960).jpg; Blue Jay (210140531).jpeg; Cyanocitta-cristata-004.jpg; Cyanocitta cristata blue jay.jpg; BlueJay121513b.jpg"
+    "imageAttribution": "Wikimedia Commons — Blue jay in PP (30960).jpg; Blue Jay (210140531).jpeg; Blue Jay (44774075394).jpg; Blue Jay (30560823797).jpg; Blue Jay (44585830485).jpg"
   },
   {
     "id": "cardinal",
@@ -2531,23 +2536,23 @@
         "h": 1582
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Zenaida_macroura1.jpg",
-        "w": 1231,
-        "h": 1024
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Spotted_Dove_%28Spilopelia_chinensis%29_%2821977771180%29.jpg/1280px-Spotted_Dove_%28Spilopelia_chinensis%29_%2821977771180%29.jpg",
+        "w": 1280,
+        "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Collared_Dove_-upper_body_profile-8.jpg/1280px-Collared_Dove_-upper_body_profile-8.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Eurasian_Collared-Dove_%28Streptopelia_decaocto%29_ML627811070.jpg/1280px-Eurasian_Collared-Dove_%28Streptopelia_decaocto%29_ML627811070.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Mourning_dove_perched_%2861179%29.jpg/1280px-Mourning_dove_perched_%2861179%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Spotted_dove_%28Spilopelia_chinensis%29_in_Jorhat_DSC_5800.jpg/1280px-Spotted_dove_%28Spilopelia_chinensis%29_in_Jorhat_DSC_5800.jpg",
         "w": 1280,
-        "h": 970
+        "h": 1600
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Tourterelles_-_Couv%C3%A9e_avril_2011_%285%29.JPG/1280px-Tourterelles_-_Couv%C3%A9e_avril_2011_%285%29.JPG",
-    "imageAttribution": "Wikimedia Commons — Tourterelles - Couvée avril 2011 (5).JPG; Spotted dove (Spilopelia chinensis suratensis).jpg; Zenaida macroura1.jpg; Collared Dove -upper body profile-8.jpg; Mourning dove perched (61179).jpg"
+    "imageAttribution": "Wikimedia Commons — Tourterelles - Couvée avril 2011 (5).JPG; Spotted dove (Spilopelia chinensis suratensis).jpg; Spotted Dove (Spilopelia chinensis) (21977771180).jpg; Eurasian Collared-Dove (Streptopelia decaocto) ML627811070.jpg; Spotted dove (Spilopelia chinensis) in Jorhat DSC 5800.jpg"
   },
   {
     "id": "seagull",
@@ -2561,14 +2566,14 @@
         "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Chroicocephalus_ridibundus_%28summer%29.jpg/1280px-Chroicocephalus_ridibundus_%28summer%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Chroicocephalus_ridibundus_%D0%B2_%D0%BB%D0%B5%D1%82%D0%BD%D0%B5%D0%BC_%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B8_01.jpg/1280px-Chroicocephalus_ridibundus_%D0%B2_%D0%BB%D0%B5%D1%82%D0%BD%D0%B5%D0%BC_%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B8_01.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1727
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Larus_canus_brachyrhynchus_in_flight.jpg/1280px-Larus_canus_brachyrhynchus_in_flight.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Go%C3%A9land_argent%C3%A9_%28Larus_argentatus%29_%2840%29.jpg/1280px-Go%C3%A9land_argent%C3%A9_%28Larus_argentatus%29_%2840%29.jpg",
         "w": 1280,
-        "h": 900
+        "h": 1646
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/LarusRidibundusinFlight.jpg",
@@ -2576,13 +2581,13 @@
         "h": 1201
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Havstrut_aka_Larus_marinus_aka_Great_black-backed_gull.jpg/1280px-Havstrut_aka_Larus_marinus_aka_Great_black-backed_gull.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mouette_rieuse_%28Chroicocephalus_ridibundus%29.jpg/1280px-Mouette_rieuse_%28Chroicocephalus_ridibundus%29.jpg",
         "w": 1280,
-        "h": 1105
+        "h": 1634
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Seagull_taking_off_the_Sandy_Hook_shore.jpg/1280px-Seagull_taking_off_the_Sandy_Hook_shore.jpg",
-    "imageAttribution": "Wikimedia Commons — Seagull taking off the Sandy Hook shore.jpg; Chroicocephalus ridibundus (summer).jpg; Larus canus brachyrhynchus in flight.jpg; LarusRidibundusinFlight.jpg; Havstrut aka Larus marinus aka Great black-backed gull.jpg"
+    "imageAttribution": "Wikimedia Commons — Seagull taking off the Sandy Hook shore.jpg; Chroicocephalus ridibundus в летнем оперении 01.jpg; Goéland argenté (Larus argentatus) (40).jpg; LarusRidibundusinFlight.jpg; Mouette rieuse (Chroicocephalus ridibundus).jpg"
   },
   {
     "id": "albatross",
@@ -2671,23 +2676,23 @@
         "h": 1024
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Emu-wild.jpg/1280px-Emu-wild.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Dromaius_novaehollandiae_%28head%29_Battersea_Park_Children%27s_Zoo.jpg/1280px-Dromaius_novaehollandiae_%28head%29_Battersea_Park_Children%27s_Zoo.jpg",
         "w": 1280,
-        "h": 854
+        "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Dromaius_novaehollandiae_-_02.jpg/1280px-Dromaius_novaehollandiae_-_02.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Healesville_Dromaius_novaehollandiae_in_Healesville_Sanctuary_04.jpg/1280px-Healesville_Dromaius_novaehollandiae_in_Healesville_Sanctuary_04.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1875
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Emus_bathing_Feb09.jpg",
-        "w": 1200,
-        "h": 800
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Emu_%28Dromaius_novaehollandiae%29_looking_backwards_at_Auckland_Zoo.jpg/1280px-Emu_%28Dromaius_novaehollandiae%29_looking_backwards_at_Auckland_Zoo.jpg",
+        "w": 1280,
+        "h": 2027
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Emu_zwyczajne_%E2%80%93_Emu_%E2%80%93_Dromaius_novaehollandiae.jpg/1280px-Emu_zwyczajne_%E2%80%93_Emu_%E2%80%93_Dromaius_novaehollandiae.jpg",
-    "imageAttribution": "Wikimedia Commons — Emu zwyczajne – Emu – Dromaius novaehollandiae.jpg; Emu 1 - Tidbinbilla.jpg; Emu-wild.jpg; Dromaius novaehollandiae - 02.jpg; Emus bathing Feb09.jpg"
+    "imageAttribution": "Wikimedia Commons — Emu zwyczajne – Emu – Dromaius novaehollandiae.jpg; Emu 1 - Tidbinbilla.jpg; Dromaius novaehollandiae (head) Battersea Park Children's Zoo.jpg; Healesville Dromaius novaehollandiae in Healesville Sanctuary 04.jpg; Emu (Dromaius novaehollandiae) looking backwards at Auckland Zoo.jpg"
   },
   {
     "id": "kiwi",
@@ -2776,23 +2781,23 @@
         "h": 1624
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Red-tailed_Hawk_Buteo_jamaicensis_Full_Body_1880px.jpg/1280px-Red-tailed_Hawk_Buteo_jamaicensis_Full_Body_1880px.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Red-tailed_hawk_in_Prospect_Park_%2805453%29.jpg/1280px-Red-tailed_hawk_in_Prospect_Park_%2805453%29.jpg",
         "w": 1280,
-        "h": 1413
+        "h": 1618
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Red-tailed_Hawk_%2845812546121%29.jpg/1280px-Red-tailed_Hawk_%2845812546121%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Red-tailed_hawk_in_Prospect_Park_%2821258%29.jpg/1280px-Red-tailed_hawk_in_Prospect_Park_%2821258%29.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1912
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Buteo_jamaicensis_Red_tailed_hawk_1.6.2008.jpg/1280px-Buteo_jamaicensis_Red_tailed_hawk_1.6.2008.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Red-tailed_hawk_in_Central_Park_%2892541%29.jpg/1280px-Red-tailed_hawk_in_Central_Park_%2892541%29.jpg",
         "w": 1280,
-        "h": 1280
+        "h": 1665
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Shikra2.jpg",
-    "imageAttribution": "Wikimedia Commons — Shikra2.jpg; Red-tailed hawk in flight.jpg; Red-tailed Hawk Buteo jamaicensis Full Body 1880px.jpg; Red-tailed Hawk (45812546121).jpg; Buteo jamaicensis Red tailed hawk 1.6.2008.jpg"
+    "imageAttribution": "Wikimedia Commons — Shikra2.jpg; Red-tailed hawk in flight.jpg; Red-tailed hawk in Prospect Park (05453).jpg; Red-tailed hawk in Prospect Park (21258).jpg; Red-tailed hawk in Central Park (92541).jpg"
   },
   {
     "id": "vulture",
@@ -2836,19 +2841,19 @@
     "nameHi": "मैगपाई",
     "images": [
       {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Eurasian_magpie_%28Pica_pica%29.jpg/1280px-Eurasian_magpie_%28Pica_pica%29.jpg",
+        "w": 1280,
+        "h": 1920
+      },
+      {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Pica_pica_-_Compans_Caffarelli_-_2012-03-16.jpg/1280px-Pica_pica_-_Compans_Caffarelli_-_2012-03-16.jpg",
         "w": 1280,
         "h": 1137
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B0_%28Pica_pica%29%2C_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4.jpg/1280px-%D0%A1%D0%BE%D1%80%D0%BE%D0%BA%D0%B0_%28Pica_pica%29%2C_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_03.jpg/1280px-Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_03.jpg",
         "w": 1280,
-        "h": 926
-      },
-      {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Eurasian_magpie_2024_03_03_02.jpg/1280px-Eurasian_magpie_2024_03_03_02.jpg",
-        "w": 1280,
-        "h": 853
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_04.jpg/1280px-Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_04.jpg",
@@ -2861,8 +2866,8 @@
         "h": 960
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Pica_pica_-_Compans_Caffarelli_-_2012-03-16.jpg/1280px-Pica_pica_-_Compans_Caffarelli_-_2012-03-16.jpg",
-    "imageAttribution": "Wikimedia Commons — Pica pica - Compans Caffarelli - 2012-03-16.jpg; Сорока (Pica pica), Калининград.jpg; Eurasian magpie 2024 03 03 02.jpg; Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 04.jpg; Pica pica1.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Eurasian_magpie_%28Pica_pica%29.jpg/1280px-Eurasian_magpie_%28Pica_pica%29.jpg",
+    "imageAttribution": "Wikimedia Commons — Eurasian magpie (Pica pica).jpg; Pica pica - Compans Caffarelli - 2012-03-16.jpg; Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 03.jpg; Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 04.jpg; Pica pica1.jpg"
   },
   {
     "id": "raven",
@@ -2876,9 +2881,9 @@
         "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg/1280px-Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg",
-        "w": 1280,
-        "h": 853
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Northern_Raven_%28Corvus_corax%29%2C_Hermaness_-_geograph.org.uk_-_6187209.jpg",
+        "w": 1064,
+        "h": 1600
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Corvus_corax.001_-_Tower_of_London.JPG/1280px-Corvus_corax.001_-_Tower_of_London.JPG",
@@ -2897,7 +2902,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Common_Raven_Grand_Canyon_1.jpg/1280px-Common_Raven_Grand_Canyon_1.jpg",
-    "imageAttribution": "Wikimedia Commons — Common Raven Grand Canyon 1.jpg; Corvus corax clarionensis, Point Reyes National Seashore.jpg; Corvus corax.001 - Tower of London.JPG; Corvus corax jouveniles.jpeg; Corvus corax by David Hofmann.jpg"
+    "imageAttribution": "Wikimedia Commons — Common Raven Grand Canyon 1.jpg; Northern Raven (Corvus corax), Hermaness - geograph.org.uk - 6187209.jpg; Corvus corax.001 - Tower of London.JPG; Corvus corax jouveniles.jpeg; Corvus corax by David Hofmann.jpg"
   },
   {
     "id": "starling",
@@ -2946,9 +2951,9 @@
         "h": 1748
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Indian-Mynah444.jpg/1280px-Indian-Mynah444.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Common_myna_or_Indian_myna_%2CAcridotheres_tristis.jpg/1280px-Common_myna_or_Indian_myna_%2CAcridotheres_tristis.jpg",
         "w": 1280,
-        "h": 869
+        "h": 1783
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Acridotheres_tristis_-Sydney%2C_Australia-8.jpg",
@@ -2956,18 +2961,18 @@
         "h": 999
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Common_myna002.jpg/1280px-Common_myna002.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Common_Myna_%28Acridotheres_tristis%29%2C_Koottanad%2C_Palakkad_district%2C_Kerala%2C_India_1.jpg/1280px-Common_Myna_%28Acridotheres_tristis%29%2C_Koottanad%2C_Palakkad_district%2C_Kerala%2C_India_1.jpg",
         "w": 1280,
-        "h": 813
+        "h": 1881
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Common_Myna_basking.JPG",
-        "w": 1000,
-        "h": 750
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Min%C3%A1_com%C3%BAn_%28Acridotheres_tristis%29%2C_Mah%C3%A9%2C_Seychelles%2C_2025-09-11%2C_DD_03.jpg/1280px-Min%C3%A1_com%C3%BAn_%28Acridotheres_tristis%29%2C_Mah%C3%A9%2C_Seychelles%2C_2025-09-11%2C_DD_03.jpg",
+        "w": 1280,
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Common_myna_in_Chandigarh.jpg/1280px-Common_myna_in_Chandigarh.jpg",
-    "imageAttribution": "Wikimedia Commons — Common myna in Chandigarh.jpg; Indian-Mynah444.jpg; Acridotheres tristis -Sydney, Australia-8.jpg; Common myna002.jpg; Common Myna basking.JPG"
+    "imageAttribution": "Wikimedia Commons — Common myna in Chandigarh.jpg; Common myna or Indian myna ,Acridotheres tristis.jpg; Acridotheres tristis -Sydney, Australia-8.jpg; Common Myna (Acridotheres tristis), Koottanad, Palakkad district, Kerala, India 1.jpg; Miná común (Acridotheres tristis), Mahé, Seychelles, 2025-09-11, DD 03.jpg"
   },
   {
     "id": "apple",
@@ -2991,9 +2996,9 @@
         "h": 854
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Fuji_apple.jpg/1280px-Fuji_apple.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Apples_on_tree_2026_G1.jpg/1280px-Apples_on_tree_2026_G1.jpg",
         "w": 1280,
-        "h": 807
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Malus-James-Grieve.jpg",
@@ -3002,7 +3007,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Apples.jpg/1280px-Apples.jpg",
-    "imageAttribution": "Wikimedia Commons — Apples.jpg; Red Apple.jpg; Golden delicious apple.jpg; Fuji apple.jpg; Malus-James-Grieve.jpg"
+    "imageAttribution": "Wikimedia Commons — Apples.jpg; Red Apple.jpg; Golden delicious apple.jpg; Apples on tree 2026 G1.jpg; Malus-James-Grieve.jpg"
   },
   {
     "id": "banana",
@@ -3011,9 +3016,9 @@
     "nameHi": "केला",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Bananas.jpg/1280px-Bananas.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/At_Tenerife_2022_227.jpg/1280px-At_Tenerife_2022_227.jpg",
         "w": 1280,
-        "h": 851
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Banane_%28Frucht%29_jm98240.jpg/1280px-Banane_%28Frucht%29_jm98240.jpg",
@@ -3036,8 +3041,8 @@
         "h": 853
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Bananas.jpg/1280px-Bananas.jpg",
-    "imageAttribution": "Wikimedia Commons — Bananas.jpg; Banane (Frucht) jm98240.jpg; Bananas (Alabama Extension).jpg; Inside a wild-type banana.jpg; Bananes (baie dHalong terrestre) (4369177548).jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/At_Tenerife_2022_227.jpg/1280px-At_Tenerife_2022_227.jpg",
+    "imageAttribution": "Wikimedia Commons — At Tenerife 2022 227.jpg; Banane (Frucht) jm98240.jpg; Bananas (Alabama Extension).jpg; Inside a wild-type banana.jpg; Bananes (baie dHalong terrestre) (4369177548).jpg"
   },
   {
     "id": "mango",
@@ -3051,9 +3056,9 @@
         "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/1280px-Mangos_-_single_and_halved.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Mango_raw_fruit.jpg/1280px-Mango_raw_fruit.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Mango_-_single.jpg/1280px-Mango_-_single.jpg",
@@ -3066,13 +3071,13 @@
         "h": 1523
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Mango_and_cross_section_edit.jpg/1280px-Mango_and_cross_section_edit.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/An_unripe_mango_in_jaffna.JPG/1280px-An_unripe_mango_in_jaffna.JPG",
         "w": 1280,
-        "h": 731
+        "h": 1707
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/MangoImmatureFruits.JPG",
-    "imageAttribution": "Wikimedia Commons — MangoImmatureFruits.JPG; Mangos - single and halved.jpg; Mango - single.jpg; Mangoes pic.jpg; Mango and cross section edit.jpg"
+    "imageAttribution": "Wikimedia Commons — MangoImmatureFruits.JPG; Mango raw fruit.jpg; Mango - single.jpg; Mangoes pic.jpg; An unripe mango in jaffna.JPG"
   },
   {
     "id": "orange",
@@ -3131,18 +3136,18 @@
         "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Grapes%2C_Rostov-on-Don%2C_Russia.jpg/1280px-Grapes%2C_Rostov-on-Don%2C_Russia.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Zametovka_Grape.jpg/1280px-Zametovka_Grape.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Duras_grape.jpg",
-        "w": 1118,
-        "h": 1024
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ripe_Zinfandel_grapes_in_Dry_Creek_Valley-8958.jpg/1280px-Ripe_Zinfandel_grapes_in_Dry_Creek_Valley-8958.jpg",
+        "w": 1280,
+        "h": 1792
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Wine_grapes03.jpg",
-    "imageAttribution": "Wikimedia Commons — Wine grapes03.jpg; Autumn Royal grapes.jpg; Grapes, Dry Creek Valley-7705.jpg; Grapes, Rostov-on-Don, Russia.jpg; Duras grape.jpg"
+    "imageAttribution": "Wikimedia Commons — Wine grapes03.jpg; Autumn Royal grapes.jpg; Grapes, Dry Creek Valley-7705.jpg; Zametovka Grape.jpg; Ripe Zinfandel grapes in Dry Creek Valley-8958.jpg"
   },
   {
     "id": "watermelon",
@@ -3166,9 +3171,9 @@
         "h": 960
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Watermelon_seedless.jpg/1280px-Watermelon_seedless.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/2026.08.27_Listapadavichi_Village_Salihorsk_District_Minsk_Region_Belarus_12.jpg/1280px-2026.08.27_Listapadavichi_Village_Salihorsk_District_Minsk_Region_Belarus_12.jpg",
         "w": 1280,
-        "h": 770
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Square_watermelon.jpg/1280px-Square_watermelon.jpg",
@@ -3177,7 +3182,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Vampire_watermelon.jpg",
-    "imageAttribution": "Wikimedia Commons — Vampire watermelon.jpg; Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg; Citrullus lanatus.jpg; Watermelon seedless.jpg; Square watermelon.jpg"
+    "imageAttribution": "Wikimedia Commons — Vampire watermelon.jpg; Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg; Citrullus lanatus.jpg; 2026.08.27 Listapadavichi Village Salihorsk District Minsk Region Belarus 12.jpg; Square watermelon.jpg"
   },
   {
     "id": "strawberry",
@@ -3196,9 +3201,9 @@
         "h": 960
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg/1280px-Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Walderdbeere_Frucht-20210617-RM-124006.jpg/1280px-Walderdbeere_Frucht-20210617-RM-124006.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1756
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Dahu_Township_Strawberry_1.jpg/1280px-Dahu_Township_Strawberry_1.jpg",
@@ -3206,13 +3211,13 @@
         "h": 853
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/2017-11-19_Strawberries_on_the_farm.jpg/1280px-2017-11-19_Strawberries_on_the_farm.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Organic-strawberries_Canada.jpg/1280px-Organic-strawberries_Canada.jpg",
         "w": 1280,
-        "h": 834
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Fragaria_vesca_LC0389.jpg/1280px-Fragaria_vesca_LC0389.jpg",
-    "imageAttribution": "Wikimedia Commons — Fragaria vesca LC0389.jpg; Strawberries.JPG; Garden strawberry (Fragaria × ananassa) single2.jpg; Dahu Township Strawberry 1.jpg; 2017-11-19 Strawberries on the farm.jpg"
+    "imageAttribution": "Wikimedia Commons — Fragaria vesca LC0389.jpg; Strawberries.JPG; Walderdbeere Frucht-20210617-RM-124006.jpg; Dahu Township Strawberry 1.jpg; Organic-strawberries Canada.jpg"
   },
   {
     "id": "pineapple",
@@ -3236,18 +3241,18 @@
         "h": 1447
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Ananas%21.jpg/1280px-Ananas%21.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Pi%C3%B1a_%28Ananas_comosus%29%2C_Parque_Nacional_de_Lokobe%2C_Nosy_Be%2C_Madagascar%2C_2025-09-21%2C_DD_39.jpg/1280px-Pi%C3%B1a_%28Ananas_comosus%29%2C_Parque_Nacional_de_Lokobe%2C_Nosy_Be%2C_Madagascar%2C_2025-09-21%2C_DD_39.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Pineapple_and_cross_section.jpg/1280px-Pineapple_and_cross_section.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Pineapple_on_the_Arruda_Plantation_in_Ponta_Delgada_04.jpg/1280px-Pineapple_on_the_Arruda_Plantation_in_Ponta_Delgada_04.jpg",
         "w": 1280,
-        "h": 1075
+        "h": 1920
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Pineapple1.JPG",
-    "imageAttribution": "Wikimedia Commons — Pineapple1.JPG; Pineapple (sliced).jpg; Ananaspflanze.jpg; Ananas!.jpg; Pineapple and cross section.jpg"
+    "imageAttribution": "Wikimedia Commons — Pineapple1.JPG; Pineapple (sliced).jpg; Ananaspflanze.jpg; Piña (Ananas comosus), Parque Nacional de Lokobe, Nosy Be, Madagascar, 2025-09-21, DD 39.jpg; Pineapple on the Arruda Plantation in Ponta Delgada 04.jpg"
   },
   {
     "id": "papaya",
@@ -3261,19 +3266,19 @@
         "h": 1912
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Carica_papaya_dsc07806.jpg/1280px-Carica_papaya_dsc07806.jpg",
-        "w": 1280,
-        "h": 921
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Unripe_papaya_fruit.JPG",
+        "w": 1080,
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Papaya_-_longitudinal_section.jpg/1280px-Papaya_-_longitudinal_section.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2016_Singapur%2C_Ogrody_botaniczne_%28167%29.jpg/1280px-2016_Singapur%2C_Ogrody_botaniczne_%28167%29.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1920
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Carica_papaya_005.JPG/1280px-Carica_papaya_005.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Papaya_fruits_in_India.jpg/1280px-Papaya_fruits_in_India.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Carica_papaya_at_Kadavoor.jpg/1280px-Carica_papaya_at_Kadavoor.jpg",
@@ -3282,7 +3287,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Papaya_BW_1.jpg/1280px-Papaya_BW_1.jpg",
-    "imageAttribution": "Wikimedia Commons — Papaya BW 1.jpg; Carica papaya dsc07806.jpg; Papaya - longitudinal section.jpg; Carica papaya 005.JPG; Carica papaya at Kadavoor.jpg"
+    "imageAttribution": "Wikimedia Commons — Papaya BW 1.jpg; Unripe papaya fruit.JPG; 2016 Singapur, Ogrody botaniczne (167).jpg; Papaya fruits in India.jpg; Carica papaya at Kadavoor.jpg"
   },
   {
     "id": "guava",
@@ -3290,6 +3295,11 @@
     "nameEn": "Guava",
     "nameHi": "अमरूद",
     "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Guava_September_2026.jpg/1280px-Guava_September_2026.jpg",
+        "w": 1280,
+        "h": 1707
+      },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Psidium_guajava_fruit.jpg",
         "w": 744,
@@ -3301,13 +3311,18 @@
         "h": 960
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Guava_pink_fruit.jpg/1280px-Guava_pink_fruit.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Guava_fruit_well_ripen.jpg/1280px-Guava_fruit_well_ripen.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Close_up_of_Fresh_Guava_Fruit_on_the_Tree.jpg/1280px-Close_up_of_Fresh_Guava_Fruit_on_the_Tree.jpg",
+        "w": 1280,
+        "h": 1707
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Psidium_guajava_fruit.jpg",
-    "imageAttribution": "Wikimedia Commons — Psidium guajava fruit.jpg; Starr 020803-0117 Psidium guajava.jpg; Guava pink fruit.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Guava_September_2026.jpg/1280px-Guava_September_2026.jpg",
+    "imageAttribution": "Wikimedia Commons — Guava September 2026.jpg; Psidium guajava fruit.jpg; Starr 020803-0117 Psidium guajava.jpg; Guava fruit well ripen.jpg; Close up of Fresh Guava Fruit on the Tree.jpg"
   },
   {
     "id": "pomegranate",
@@ -3476,9 +3491,9 @@
         "h": 1706
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Lemon_-_whole_and_split.jpg/1280px-Lemon_-_whole_and_split.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Five_Lemons_on_lemon_tree%2C_Burj_Bhalaike.jpg/1280px-Five_Lemons_on_lemon_tree%2C_Burj_Bhalaike.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Citrus_x_Limon_JPG1.jpg/1280px-Citrus_x_Limon_JPG1.jpg",
@@ -3497,7 +3512,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/P2101990%2Clemon.jpg/1280px-P2101990%2Clemon.jpg",
-    "imageAttribution": "Wikimedia Commons — P2101990,lemon.jpg; Lemon - whole and split.jpg; Citrus x Limon JPG1.jpg; Lemon.jpg; Citrus limonum 3.JPG"
+    "imageAttribution": "Wikimedia Commons — P2101990,lemon.jpg; Five Lemons on lemon tree, Burj Bhalaike.jpg; Citrus x Limon JPG1.jpg; Lemon.jpg; Citrus limonum 3.JPG"
   },
   {
     "id": "coconut",
@@ -3541,14 +3556,14 @@
         "h": 1600
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Avocado_Hass_-_single_and_halved.jpg/1280px-Avocado_Hass_-_single_and_halved.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Un_avocado.jpg/1280px-Un_avocado.jpg",
         "w": 1280,
-        "h": 853
+        "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Fiori_e_frutti_di_avocado.JPG/1280px-Fiori_e_frutti_di_avocado.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Avocado_Fruit_Harvested_From_Backyard.jpg/1280px-Avocado_Fruit_Harvested_From_Backyard.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1707
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Persea_americana_dsc07271.jpg/1280px-Persea_americana_dsc07271.jpg",
@@ -3562,7 +3577,7 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/1280px-Persea_americana_fruit_2.JPG",
-    "imageAttribution": "Wikimedia Commons — Persea americana fruit 2.JPG; Avocado Hass - single and halved.jpg; Fiori e frutti di avocado.JPG; Persea americana dsc07271.jpg; Avocado 6.JPG"
+    "imageAttribution": "Wikimedia Commons — Persea americana fruit 2.JPG; Un avocado.jpg; Avocado Fruit Harvested From Backyard.jpg; Persea americana dsc07271.jpg; Avocado 6.JPG"
   },
   {
     "id": "blueberry",
@@ -3571,14 +3586,14 @@
     "nameHi": "ब्लूबेरी",
     "images": [
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Blueberries-In-Pack.jpg/1280px-Blueberries-In-Pack.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Blueberries_in_a_polyhouse_in_Greek.jpg/1280px-Blueberries_in_a_polyhouse_in_Greek.jpg",
         "w": 1280,
-        "h": 1104
+        "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Vaccinium_fruit.JPG/1280px-Vaccinium_fruit.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Blueberries_in_harvest_season.jpg/1280px-Blueberries_in_harvest_season.jpg",
         "w": 1280,
-        "h": 960
+        "h": 1920
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Vaccinium_myrtilloides_berries.jpg/1280px-Vaccinium_myrtilloides_berries.jpg",
@@ -3591,13 +3606,13 @@
         "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Vaccinium_corymbosum3.jpg/1280px-Vaccinium_corymbosum3.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Blueberries_%28fruits%29.jpg/1280px-Blueberries_%28fruits%29.jpg",
         "w": 1280,
-        "h": 1572
+        "h": 1707
       }
     ],
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Blueberries-In-Pack.jpg/1280px-Blueberries-In-Pack.jpg",
-    "imageAttribution": "Wikimedia Commons — Blueberries-In-Pack.jpg; Vaccinium fruit.JPG; Vaccinium myrtilloides berries.jpg; Some blueberries 2007 1.JPG; Vaccinium corymbosum3.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Blueberries_in_a_polyhouse_in_Greek.jpg/1280px-Blueberries_in_a_polyhouse_in_Greek.jpg",
+    "imageAttribution": "Wikimedia Commons — Blueberries in a polyhouse in Greek.jpg; Blueberries in harvest season.jpg; Vaccinium myrtilloides berries.jpg; Some blueberries 2007 1.JPG; Blueberries (fruits).jpg"
   },
   {
     "id": "raspberry",
@@ -3616,14 +3631,14 @@
         "h": 853
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Raspberry_-_whole_%28Rubus_idaeus%29.jpg/1280px-Raspberry_-_whole_%28Rubus_idaeus%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Raspberries_in_Sweden.jpg/1280px-Raspberries_in_Sweden.jpg",
         "w": 1280,
-        "h": 852
+        "h": 1707
       },
       {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Himbeere_%2827946958786%29.jpg/1280px-Himbeere_%2827946958786%29.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/004_2018_06_14_Obst.jpg/1280px-004_2018_06_14_Obst.jpg",
         "w": 1280,
-        "h": 848
+        "h": 1813
       },
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Raspberry.jpg/1280px-Raspberry.jpg",
@@ -3632,6 +3647,6 @@
       }
     ],
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Raspberry_-_halved_%28Rubus_idaeus%29.jpg/1280px-Raspberry_-_halved_%28Rubus_idaeus%29.jpg",
-    "imageAttribution": "Wikimedia Commons — Raspberry - halved (Rubus idaeus).jpg; Raspberries (Rubus idaeus).jpg; Raspberry - whole (Rubus idaeus).jpg; Himbeere (27946958786).jpg; Raspberry.jpg"
+    "imageAttribution": "Wikimedia Commons — Raspberry - halved (Rubus idaeus).jpg; Raspberries (Rubus idaeus).jpg; Raspberries in Sweden.jpg; 004 2018 06 14 Obst.jpg; Raspberry.jpg"
   }
 ]

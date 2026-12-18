@@ -106,6 +106,25 @@ img {
   box-shadow: inset 0 0 0 2px rgba(247, 255, 249, 0.35);
 }
 
+/* Ghost buttons on the light Log / Places pages: forest outline, not reels white. */
+body:not(.reels-mode) .btn-ghost {
+  color: var(--accent);
+  box-shadow: inset 0 0 0 2px var(--accent-ring);
+}
+
+.btn:focus-visible,
+.chip:focus-visible,
+.bottom-nav a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+body.reels-mode .btn:focus-visible,
+body.reels-mode .chip:focus-visible,
+.bottom-nav.reels-nav a:focus-visible {
+  outline-color: var(--accent-2);
+}
+
 .field {
   display: flex;
   flex-direction: column;
@@ -123,7 +142,7 @@ img {
 .field textarea {
   min-height: var(--tap);
   padding: 0.7rem 0.9rem;
-  border: 2px solid #c5d6cb;
+  border: 2px solid var(--line);
   border-radius: 12px;
   background: var(--surface);
   color: var(--ink);
@@ -132,6 +151,29 @@ img {
 .field textarea {
   min-height: 6rem;
   resize: vertical;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--ink-muted);
+  opacity: 0.7;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.field select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.6rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5' fill='none' stroke='%232f6f4e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
 }
 
 .field-error {
@@ -167,14 +209,14 @@ img {
 
 .chip.active {
   border-color: var(--accent-2);
-  background: rgba(232, 163, 23, 0.18);
+  background: var(--sun-soft);
 }
 
 .list-row {
   display: grid;
   gap: 0.25rem;
   padding: 1rem 0;
-  border-bottom: 1px solid #c5d6cb;
+  border-bottom: 1px solid var(--line);
 }
 
 .list-row a {
@@ -217,7 +259,7 @@ img {
   padding: 0.4rem 0.5rem calc(0.4rem + var(--safe-bottom));
   background: rgba(243, 247, 244, 0.94);
   backdrop-filter: blur(10px);
-  border-top: 1px solid #c5d6cb;
+  border-top: 1px solid var(--line);
 }
 
 .bottom-nav a {
@@ -235,7 +277,7 @@ img {
 
 .bottom-nav a.active {
   color: var(--accent);
-  background: rgba(47, 111, 78, 0.1);
+  background: var(--accent-soft);
 }
 
 .bottom-nav.reels-nav {

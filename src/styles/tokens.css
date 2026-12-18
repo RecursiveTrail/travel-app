@@ -9,6 +9,10 @@
   --danger: #b33a3a;
   --reel-bg: #0f1f18;
   --reel-fg: #f7fff9;
+  --line: #c5d6cb;
+  --accent-soft: rgba(47, 111, 78, 0.1);
+  --accent-ring: rgba(47, 111, 78, 0.22);
+  --sun-soft: rgba(232, 163, 23, 0.18);
   --radius: 16px;
   --max: 480px;
   --font-display: "Fraunces", Georgia, serif;

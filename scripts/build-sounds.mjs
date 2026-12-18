@@ -129,11 +129,11 @@ export function encodeClip(src, p, out) {
 
 function credit(c) {
   return {
-    source: 'Wikimedia Commons',
+    source: c.source ?? 'Wikimedia Commons',
     author: c.author || 'Unknown',
     license: c.license,
     url: c.page,
-    title: c.file,
+    title: c.title && c.source === 'Freesound' ? c.title : c.file,
   }
 }
 

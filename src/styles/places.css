@@ -9,12 +9,12 @@
 
 .places-notice-error {
   color: var(--danger);
-  background: rgba(200, 60, 40, 0.08);
+  background: rgba(179, 58, 58, 0.08);
 }
 
 .places-notice-warn {
   color: var(--ink);
-  background: rgba(232, 163, 23, 0.18);
+  background: var(--sun-soft);
 }
 
 .places-refresh {

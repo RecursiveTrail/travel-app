@@ -13,8 +13,8 @@ export function CreditsPage() {
       </p>
       <h1 className="brand">Sound credits</h1>
       <p className="muted">
-        Animal and bird recordings from Wikimedia Commons, trimmed and volume-normalized for TrailTots. Each clip
-        keeps its original license.
+        Animal and bird recordings from Wikimedia Commons and Freesound, trimmed and volume-normalized for TrailTots.
+        Each clip keeps its original license.
       </p>
       <ul className="credits-list">
         {soundCredits.map((s) => (

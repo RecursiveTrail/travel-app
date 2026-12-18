@@ -1,0 +1,30 @@
+{
+  "koala": {
+    "candidates": [
+      {
+        "file": "Perception-of-Male-Caller-Identity-in-Koalas-(Phascolarctos-cinereus)-Acoustic-Analysis-and-pone.0020329.s001.ogv",
+        "page": "https://commons.wikimedia.org/wiki/File:Perception-of-Male-Caller-Identity-in-Koalas-(Phascolarctos-cinereus)-Acoustic-Analysis-and-pone.0020329.s001.ogv",
+        "license": "CC BY 2.5",
+        "author": "Charlton B, Ellis W, McKinnon A, Brumm J, Nilsson K, Fitch W (PLOS ONE)",
+        "description": "Supplementary video: male koala bellow. Audio track extracted from the Commons video.",
+        "source": "Wikimedia Commons",
+        "licenseOk": true,
+        "local": "scripts/.sound-cache/koala/vid-plos-koala-bellow.wav"
+      }
+    ]
+  },
+  "albatross": {
+    "candidates": [
+      {
+        "file": "Albatross courtship dance at Midway Atoll NWR (55078275671).webm",
+        "page": "https://commons.wikimedia.org/wiki/File:Albatross_courtship_dance_at_Midway_Atoll_NWR_(55078275671).webm",
+        "license": "Public domain",
+        "author": "USFWS Pacific",
+        "description": "Laysan albatross courtship calls. Audio track extracted from the Commons video.",
+        "source": "Wikimedia Commons",
+        "licenseOk": true,
+        "local": "scripts/.sound-cache/albatross/vid-midway-courtship.wav"
+      }
+    ]
+  }
+}

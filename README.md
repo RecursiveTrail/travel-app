@@ -71,6 +71,8 @@ Paging on Watch is an explicit gesture pager, not native scroll-snap: pointer ev
 npm run catalog:count
 node scripts/source-catalog-images.mjs   # rebuild images[] from species articles (en + 10 languages)
 node scripts/audit-images.mjs            # status/type/size/duplicates -> docs/qa/image-audit.md
+node scripts/find-portrait-images.mjs    # portrait candidates + contact sheets (scripts/.image-cache/portrait-sheets)
+node scripts/apply-portrait-swaps.mjs    # apply hand-picked scripts/portrait-swaps.json; pins the result in overrides
 ```
 
 - Picks rank by how many Wikipedia language editions use a file, then portrait orientation. Title filters drop maps, specimens, eggs, art, etc.
@@ -85,14 +87,17 @@ On Watch, each subject page plays the EN → HI voiceover, then the animal's rea
 - Attribution: `src/data/sounds.json`, shown at `/credits` (linked from Home)
 - Coverage + licenses: `docs/qa/sound-coverage.md`; verification: `docs/qa/sound-verification.md`
 
-Pipeline (Wikimedia Commons only; no Macaulay / YouTube):
+Pipeline (Wikimedia Commons and Freesound; no Macaulay / YouTube / unclear licenses):
 
 ```bash
 node scripts/fetch-sounds.mjs                 # candidates from species articles + Wikidata
 node scripts/fetch-sounds.mjs --search koala  # add Commons search hits (SEARCH_TERMS)
+node scripts/fetch-sounds-freesound.mjs koala # Freesound previews (CC0 / CC BY / CC BY-NC) -> sound-candidates-freesound.json
 node scripts/build-sounds.mjs --trial         # encode every candidate for review
 python scripts/tag-sounds.py                  # AudioSet tags (see file header for venv)
 node scripts/propose-sounds.mjs               # ranked candidates; then edit scripts/sound-picks.json by hand
 node scripts/build-sounds.mjs                 # write public/sounds, sounds.json, coverage report
 python scripts/tag-sounds.py --final          # verification report
 ```
+
+`build-sounds.mjs` merges every `docs/qa/sound-candidates*.json`. Audio tracks of Commons videos (koala, albatross) are listed in `sound-candidates-video.json` with the extracted wav as `local`.

@@ -351,23 +351,51 @@
       "Avocado 7.JPG",
       "Starr 060928-0513 Persea americana.jpg",
       "Persea americana20090705 42.jpg"
+    ],
+    "pin": [
+      "Persea americana fruit 2.JPG",
+      "Un avocado.jpg",
+      "Avocado Fruit Harvested From Backyard.jpg",
+      "Persea americana dsc07271.jpg",
+      "Avocado 6.JPG"
     ]
   },
   "banana": {
     "exclude": [
       "Baker Banana.jpg",
       "BananasBlueBagStLucia.jpg"
+    ],
+    "pin": [
+      "At Tenerife 2022 227.jpg",
+      "Banane (Frucht) jm98240.jpg",
+      "Bananas (Alabama Extension).jpg",
+      "Inside a wild-type banana.jpg",
+      "Bananes (baie dHalong terrestre) (4369177548).jpg"
     ]
   },
   "camel": {
     "exclude": [
       "Dromedary heart.jpg",
       "Camel kidney (longitudinal cut).- FMVZ USP-30.jpg"
+    ],
+    "pin": [
+      "Camel portrait.jpg",
+      "07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg",
+      "Camelmomandbaby.jpg",
+      "Unta Camelus dromedarius in Bandung Zoo.jpg",
+      "Camelidae Camelus bactrianus 4.jpg"
     ]
   },
   "canary": {
     "exclude": [
       "Serinus canaria MHNT 223 Tenerife 2000m pin RdN.jpg"
+    ],
+    "pin": [
+      "Serinus canaria gelb.JPG",
+      "2 canaries (serinus canaria).jpg",
+      "Serinus canaria LC0210.jpg",
+      "Serinus canaria -Gran Canaria, Canary Islands, Spain-8 (2).jpg",
+      "Gelber Kanarienvogel.JPG"
     ]
   },
   "cat": {
@@ -379,17 +407,38 @@
       "KATZENKRALLE Anatomische Skizze.jpg",
       "Cat eating a rabbit.jpeg",
       "Feral Cat (5573630708).jpg"
+    ],
+    "pin": [
+      "Cat November 2010-1a.jpg",
+      "Tabby cat with visible nictitating membrane.jpg",
+      "Felis silvestris catus (Brunei) 02.jpg",
+      "Wraxall 2012 MMB 24 Smudge.jpg",
+      "White cat on concrete stairs - 01.jpg"
     ]
   },
   "chameleon": {
     "exclude": [
       "Chamaeleonidae-01.jpg"
+    ],
+    "pin": [
+      "Flap-necked chameleon (Chamaeleo dilepis) female 2.jpg",
+      "Chamaeleo chamaeleon - Common Chameleon - Bukalemun.jpg",
+      "Chamaeleo zeylanicus (Indian chamaeleon).jpg",
+      "Chamaeleo calyptratus Orchi 97.jpg",
+      "FurciferPardalisFemale.JPG"
     ]
   },
   "cheetah": {
     "exclude": [
       "King cheetah.jpg",
       "Acinonyx jubatus King Cheetah.jpg"
+    ],
+    "pin": [
+      "Felidae Acinonyx jubatus jubatus 2.jpg",
+      "Male cheetah facing left in South Africa.jpg",
+      "Africat Cheetah.jpg",
+      "Guepardos (Acinonyx jubatus), parque nacional de Tarangire, Tanzania, 2024-05-24, DD 60.jpg",
+      "Cheetah, Masai Mara (52448477516).jpg"
     ]
   },
   "cherry": {
@@ -410,17 +459,38 @@
   "cow": {
     "exclude": [
       "Artificial insemination of a dairy cow.jpg"
+    ],
+    "pin": [
+      "CH cow 2.jpg",
+      "Portrait Brown Cow Zanzibar Oct26 A7CR 15210.jpg",
+      "Cow Slavne 2022 G2.jpg",
+      "Zebu (cropped).JPG",
+      "Flumserberg (Schweiz), Liegende Kuh -- 2011 -- 1526.jpg"
     ]
   },
   "crocodile": {
     "exclude": [
       "Crocodylus-krokodilskopf.jpg",
       "0 Tête de crocodile naturalisée.jpg"
+    ],
+    "pin": [
+      "Bazoule sacred crocodiles MS 6706.JPG",
+      "Crocodylus acutus mexico 01.jpg",
+      "Crocodile marin Thoiry 19803.jpg",
+      "Marsh crocodile - Basking in the sun.jpg",
+      "Two Crocodylus moreletii at Balancan, 2025-08.jpg"
     ]
   },
   "crow": {
     "exclude": [
       "Corvus macrorhynchos MHNT.ZOO.2010.11.170.6.jpg"
+    ],
+    "pin": [
+      "House Crow (Corvus splendens) from Villupuram dt JEG6470.JPG",
+      "Corvus corone looking left.jpg",
+      "House Crow Perched Rubble Muttukadu TN Jan22 D72 22466.jpg",
+      "House-Crow444.jpg",
+      "House Crow Perched Fumba Zanzibar Nov26 A7CR 17784.jpg"
     ]
   },
   "dog": {
@@ -436,16 +506,37 @@
   "dolphin": {
     "exclude": [
       "NMMP dolphin with locator.jpeg"
+    ],
+    "pin": [
+      "Dolphins at Loro Parque 14.JPG",
+      "Baby Roaz.jpg",
+      "Bottlenose dolphin mother and juvenile.jpg",
+      "Tursiops truncatus truncatus 01 (cropped).jpg",
+      "Dolphins gesture language.jpg"
     ]
   },
   "donkey": {
     "exclude": [
       "Burros en un relieve egipcio en piedra caliza, Imperio Antiguo, Museo Egipcio de Berlín.jpg"
+    ],
+    "pin": [
+      "Ânes à Bréziers, Hautes-Alpes 01.jpg",
+      "Burro - Red Rock Canyon National Conservation Area (18030880416).2.jpg",
+      "Cyprus donkey, Karpaz, Northern Cyprus.jpg",
+      "Vida no Parque Nacional de Jericoacoara.jpg",
+      "Donkey 0002.jpg"
     ]
   },
   "dove": {
     "exclude": [
       "Tourterelle turque MHNT.jpg"
+    ],
+    "pin": [
+      "Tourterelles - Couvée avril 2011 (5).JPG",
+      "Spotted dove (Spilopelia chinensis suratensis).jpg",
+      "Spotted Dove (Spilopelia chinensis) (21977771180).jpg",
+      "Eurasian Collared-Dove (Streptopelia decaocto) ML627811070.jpg",
+      "Spotted dove (Spilopelia chinensis) in Jorhat DSC 5800.jpg"
     ]
   },
   "elephant": {
@@ -459,6 +550,13 @@
       "Dromaius novaehollandiae MHNT.ZOO.2010.11.1.7.jpg",
       "Emu Gelege.jpg",
       "Emu caller.jpg"
+    ],
+    "pin": [
+      "Emu zwyczajne – Emu – Dromaius novaehollandiae.jpg",
+      "Emu 1 - Tidbinbilla.jpg",
+      "Dromaius novaehollandiae (head) Battersea Park Children's Zoo.jpg",
+      "Healesville Dromaius novaehollandiae in Healesville Sanctuary 04.jpg",
+      "Emu (Dromaius novaehollandiae) looking backwards at Auckland Zoo.jpg"
     ]
   },
   "exclude": [],
@@ -474,16 +572,37 @@
       "Bruno Liljefors - Beagle and Fox.jpg",
       "Vulpes vulpes Mutation.jpg",
       "Vulpes vulpes (cross fox) Norway & Canada.jpg"
+    ],
+    "pin": [
+      "Red Fox in Egypt.jpg",
+      "Vulpes vulpes in Ladakh (cropped).jpg",
+      "Vulpes vulpes ssp fulvus 6568084.jpg",
+      "Vulpes vulpes ssp fulvus.jpg",
+      "Vulpes vulpes 751908352.jpg"
     ]
   },
   "goat": {
     "exclude": [
       "Oinochoe Wild Goat Louvre A311.jpg"
+    ],
+    "pin": [
+      "Irish Goat.jpg",
+      "Capra aegagrus hircus, Neuss (DE) -- 2023 -- 0021.jpg",
+      "Cabra (Capra aegagrus hircus), Tierpark Hellabrunn, Múnich, Alemania, 2012-06-17, DD 03.JPG",
+      "Goats Go Inspecting..jpg",
+      "Capra aegagrus hircus, Moers.jpg"
     ]
   },
   "goose": {
     "exclude": [
       "Branta canadensis MHNT.ZOO.2010.11.13.6.jpg"
+    ],
+    "pin": [
+      "Domestic Goose.jpg",
+      "Branta canadensis Redwood Shores May 2011 004.jpg",
+      "Ánsar común (Anser anser) en el Palacio de Nymphenburg, Múnich, Alemania08.JPG",
+      "Branta canadensis on grass at Campbell Park.jpg",
+      "Greylag-Goose.jpg"
     ]
   },
   "guava": {
@@ -495,11 +614,25 @@
       "Psidium guajava2951571791.jpg",
       "Guava oil.JPG",
       "Psidium guajava.jpg"
+    ],
+    "pin": [
+      "Guava September 2026.jpg",
+      "Psidium guajava fruit.jpg",
+      "Starr 020803-0117 Psidium guajava.jpg",
+      "Guava fruit well ripen.jpg",
+      "Close up of Fresh Guava Fruit on the Tree.jpg"
     ]
   },
   "hamster": {
     "exclude": [
       "Hamster fight.jpg"
+    ],
+    "pin": [
+      "Juvenile Female Mesocricetus auratus in Pet Store enclosure, Illinois, USA.jpg",
+      "European hamster in Vienna.jpg",
+      "Golden hamster front 1.jpg",
+      "GoldenHamster.jpg",
+      "C.cricetus Lublin1.jpg"
     ]
   },
   "hawk": {
@@ -507,26 +640,61 @@
       "Buteo calurus.jpg",
       "Roadside hawk (Rupornis magnirostris) immature 2.jpg",
       "Accipiter badius MHNT.ZOO.2010.11.94.1.jpg"
+    ],
+    "pin": [
+      "Shikra2.jpg",
+      "Red-tailed hawk in flight.jpg",
+      "Red-tailed hawk in Prospect Park (05453).jpg",
+      "Red-tailed hawk in Prospect Park (21258).jpg",
+      "Red-tailed hawk in Central Park (92541).jpg"
     ]
   },
   "hedgehog": {
     "exclude": [
       "Rhyton hedgehog Mycenaean, Staatliche Antikensammlungen Munich 120521.jpg"
+    ],
+    "pin": [
+      "Erinaceus-europaeus 3.jpg",
+      "Erinaceus europaeus LC0119.jpg",
+      "Igel.JPG",
+      "Close-up snout Erinaceus europaeus B 2011-05-12 HBP.jpg",
+      "Baby Erinaceus europaeus (1).jpg"
     ]
   },
   "hen": {
     "exclude": [
       "Industrial-Chicken-Coop.JPG"
+    ],
+    "pin": [
+      "Male and female chicken sitting together.jpg",
+      "Blue Cochin hen.jpg",
+      "Rooster and Hen 08.jpg",
+      "Chicken family.jpg",
+      "Day old chick black background.jpg"
     ]
   },
   "hippo": {
     "exclude": [
       "Hippopotamus amphibius in Tanzania 2838 Nevit.jpg"
+    ],
+    "pin": [
+      "Hipopótamo (Hippopotamus amphibius), reserva natural Masái Mara, Kenia, 2024-05-20, DD 75.jpg",
+      "African hippopotamus greeting guests, Gembira Loka Zoo, Yogyakarta, 2015-03-15 01.jpg",
+      "Hippopotamus in San Diego Zoo.jpg",
+      "Hippo at dawn.jpg",
+      "Hipopótamos (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 81.jpg"
     ]
   },
   "horse": {
     "exclude": [
       "Pferdeauge.jpg"
+    ],
+    "pin": [
+      "Horse in Manno (Switzerland).jpg",
+      "Haflinger Fohlen 01.jpg",
+      "Face of Horse in Manno (Switzerland)2.jpg",
+      "Mare foal poland.jpg",
+      "Pferde knabbern.JPG"
     ]
   },
   "hummingbird": {
@@ -539,6 +707,13 @@
       "Panthera onca hernandesii.jpg",
       "Jaguar warrior.jpg",
       "3 Jaguars killing a Caiman, Parque Estadual Encontro das Águas Thomas-Fuhrmann.jpg"
+    ],
+    "pin": [
+      "163 Jaguar in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+      "Jaguar at Edinburgh Zoo.jpg",
+      "Panthera onca at the Toronto Zoo 2.jpg",
+      "114 Jaguar in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+      "Tigre mariposa (Panthera onca) en Zoológico de Paraguaná.jpg"
     ]
   },
   "kiwi": {
@@ -564,6 +739,13 @@
       "Lemon-citrus limon seedling.jpg",
       "Citrus limon - Lemon tree - Limonero - Limoeiro.JPG",
       "Citrus limon a.JPG"
+    ],
+    "pin": [
+      "P2101990,lemon.jpg",
+      "Five Lemons on lemon tree, Burj Bhalaike.jpg",
+      "Citrus x Limon JPG1.jpg",
+      "Lemon.jpg",
+      "Citrus limonum 3.JPG"
     ]
   },
   "leopard": {
@@ -576,6 +758,13 @@
     "exclude": [
       "Nederlandsche vogelen (KB) - Pica pica (002a).jpg",
       "Pica pica pica MHNT.ZOO.2010.11.169.1.jpg"
+    ],
+    "pin": [
+      "Eurasian magpie (Pica pica).jpg",
+      "Pica pica - Compans Caffarelli - 2012-03-16.jpg",
+      "Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 03.jpg",
+      "Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 04.jpg",
+      "Pica pica1.jpg"
     ]
   },
   "mango": {
@@ -584,6 +773,13 @@
       "Mango blossoms.jpg",
       "Owoce Mango.jpg",
       "MANGOTREE247.JPG"
+    ],
+    "pin": [
+      "MangoImmatureFruits.JPG",
+      "Mango raw fruit.jpg",
+      "Mango - single.jpg",
+      "Mangoes pic.jpg",
+      "An unripe mango in jaffna.JPG"
     ]
   },
   "monkey": {
@@ -596,12 +792,26 @@
       "Mus musculus MHNT.ZOO.2010.11.236.29.jpg",
       "Mausfras.JPG",
       "Mus musculus 04 10th day.jpg"
+    ],
+    "pin": [
+      "Close-up of a white mouse in an enclosure.jpg",
+      "Maus im Haus.JPG",
+      "Apodemus sylvaticus bosmuis.jpg",
+      "Mus musculus.jpg",
+      "Wood Mouse (Apodemus sylvaticus) - geograph.org.uk - 8254787.jpg"
     ]
   },
   "myna": {
     "exclude": [
       "Acridotheres tristis MHNT 227 La Reunion.jpg",
       "Common Myna bathing.JPG"
+    ],
+    "pin": [
+      "Common myna in Chandigarh.jpg",
+      "Common myna or Indian myna ,Acridotheres tristis.jpg",
+      "Acridotheres tristis -Sydney, Australia-8.jpg",
+      "Common Myna (Acridotheres tristis), Koottanad, Palakkad district, Kerala, India 1.jpg",
+      "Miná común (Acridotheres tristis), Mahé, Seychelles, 2025-09-11, DD 03.jpg"
     ]
   },
   "orange": {
@@ -622,6 +832,13 @@
   "panda": {
     "exclude": [
       "Chengdu-pandas-d18.jpg"
+    ],
+    "pin": [
+      "Panda at the Chengdu Research Base of Giant Panda Breeding, Chengdu, China - panoramio.jpg",
+      "Bai yun giant panda.jpg",
+      "Ailuropoda melanoleuca - Beijing Zoo.JPG",
+      "A. melanoleuca.jpg",
+      "Panda ChiangMaiZoo humarkus.jpg"
     ]
   },
   "papaya": {
@@ -632,6 +849,13 @@
       "Papayer-mâle-Réunion.JPG",
       "Papaya tree DRC.jpg",
       "Carica papaya fl fem.jpg"
+    ],
+    "pin": [
+      "Papaya BW 1.jpg",
+      "Unripe papaya fruit.JPG",
+      "2016 Singapur, Ogrody botaniczne (167).jpg",
+      "Papaya fruits in India.jpg",
+      "Carica papaya at Kadavoor.jpg"
     ]
   },
   "peach": {
@@ -646,6 +870,13 @@
   "peacock": {
     "exclude": [
       "Pavo cristatus MHNT.ZOO.2010.11.10.4.jpg"
+    ],
+    "pin": [
+      "Peacock on tree (52077240794).jpg",
+      "Pavo cristatus male.jpg",
+      "Blauer Pfau 1.jpg",
+      "Pavo cristatus Campo Grande.jpg",
+      "Blue Peafowl (Pavo cristatus).jpg"
     ]
   },
   "pear": {
@@ -665,6 +896,13 @@
   "pigeon": {
     "exclude": [
       "Columba livia MHNT.ZOO.2010.11.73.7.jpg"
+    ],
+    "pin": [
+      "Paloma bravía (Columba livia), Palacio de Nymphenburg, Múnich, Alemania01.JPG",
+      "Portrait columba livia.jpg",
+      "Dove columba livia.jpg",
+      "Compans Cafarelli - Columba livia - 2012-02-11 - 2.jpg",
+      "Pigeon portrait 4861.jpg"
     ]
   },
   "pin": {},
@@ -675,6 +913,13 @@
       "Ananas comosus 002.JPG",
       "Owoce Ananas.jpg",
       "Pineapple field.jpg"
+    ],
+    "pin": [
+      "Pineapple1.JPG",
+      "Pineapple (sliced).jpg",
+      "Ananaspflanze.jpg",
+      "Piña (Ananas comosus), Parque Nacional de Lokobe, Nosy Be, Madagascar, 2025-09-21, DD 39.jpg",
+      "Pineapple on the Arruda Plantation in Ponta Delgada 04.jpg"
     ]
   },
   "pomegranate": {
@@ -687,18 +932,39 @@
     "exclude": [
       "Droppings feral rabbit.jpg",
       "RabbitMyxomatoseHead.JPG"
+    ],
+    "pin": [
+      "Oryctolagus cuniculus Tasmania 2.jpg",
+      "Oryctolagus cuniculus Rcdo.jpg",
+      "Kaninchen.jpg",
+      "Oryctolagus cuniculus - euqirneto - 419737670 (cropped).jpeg",
+      "Geneuille (Doubs) chat hdsr Lapin de garenne 2018 07 28 9999 7.jpg"
     ]
   },
   "raven": {
     "exclude": [
       "Corvus corax tingitanus MHNT 232 HdB Djebel Messaad Algerie.jpg",
       "Korp - Common raven - (Corvus corax) - Ystad - 2025.jpg"
+    ],
+    "pin": [
+      "Common Raven Grand Canyon 1.jpg",
+      "Northern Raven (Corvus corax), Hermaness - geograph.org.uk - 6187209.jpg",
+      "Corvus corax.001 - Tower of London.JPG",
+      "Corvus corax jouveniles.jpeg",
+      "Corvus corax by David Hofmann.jpg"
     ]
   },
   "rhino": {
     "exclude": [
       "RhinoHuntBabur.jpg",
       "Rhinoceros unicornis (posterior).jpg"
+    ],
+    "pin": [
+      "One-horned Rhinoceros at Chitwan National Park.jpg",
+      "Indian rhinoceros in Kaziranga National Park March 2025 by Tisha Mukherjee 06.jpg",
+      "Indian rhinoceros (Rhinoceros unicornis) 1.jpg",
+      "White Rhinoceros Alert 2019-07-27.jpg",
+      "109 Male White rhinoceros walking in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg"
     ]
   },
   "rooster": {
@@ -712,11 +978,25 @@
   "seagull": {
     "exclude": [
       "Chroicocephalus ridibundus MHNT.ZOO.2010.11.128.1.jpg"
+    ],
+    "pin": [
+      "Seagull taking off the Sandy Hook shore.jpg",
+      "Chroicocephalus ridibundus в летнем оперении 01.jpg",
+      "Goéland argenté (Larus argentatus) (40).jpg",
+      "LarusRidibundusinFlight.jpg",
+      "Mouette rieuse (Chroicocephalus ridibundus).jpg"
     ]
   },
   "seal": {
     "exclude": [
       "Seal kidney-- FMVZ USP-08.jpg"
+    ],
+    "pin": [
+      "020 Wild harbor seal at Jökulsárlón (Iceland) Photo by Giles Laurent.jpg",
+      "Common Seal Phoca vitulina.jpg",
+      "Halichoerus grypus He3.jpg",
+      "Seehund.jpg",
+      "Halichoerus grypus male.jpg"
     ]
   },
   "shark": {
@@ -724,6 +1004,13 @@
       "Tiger shark, Hawaii Aii.jpg",
       "Chinese cuisine-Shark fin soup-01.jpg",
       "Sharks-coll-001.jpg"
+    ],
+    "pin": [
+      "Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 24.jpg",
+      "White shark.jpg",
+      "Great White Shark (14730744390).jpg",
+      "Carcharodon carcharias.jpg",
+      "Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 21.jpg"
     ]
   },
   "snake": {
@@ -737,12 +1024,26 @@
       "Tree of sparrows.jpg",
       "Nederlandsche vogelen (KB) - Passer montanus (078b).jpg",
       "Passer (Naumann).jpg"
+    ],
+    "pin": [
+      "Tree Sparrow 20080423.JPG",
+      "House sparrow (Passer domesticus) female Reunion.jpg",
+      "Male House Sparrow Passer Domesticus Brackley 2025 01.jpg",
+      "Passer montanus saturatus s2.JPG",
+      "Passer domesticus Oulu Finland 2020-09-10.jpg"
     ]
   },
   "squirrel": {
     "exclude": [
       "Baby of squirrel.jpg",
       "Indian Palm Squirrel Bangalore 2009.jpg"
+    ],
+    "pin": [
+      "Indian Palm Squirrel (Funambulus palmarum).jpg",
+      "Алматы, Роща Баума, белка (6).jpg",
+      "Squirrel posing.jpg",
+      "Wiewiórka w Parku Bednarskiego w Krakowie, 20251026 0912 4750.jpg",
+      "Алматы, ботсад, белка (8).jpg"
     ]
   },
   "starling": {
@@ -761,6 +1062,13 @@
     "exclude": [
       "Chocolate strawberries.jpg",
       "Fragaria ×ananassa TK 2021-05-16 1.jpg"
+    ],
+    "pin": [
+      "Fragaria vesca LC0389.jpg",
+      "Strawberries.JPG",
+      "Walderdbeere Frucht-20210617-RM-124006.jpg",
+      "Dahu Township Strawberry 1.jpg",
+      "Organic-strawberries Canada.jpg"
     ]
   },
   "tokens": {
@@ -881,16 +1189,37 @@
       "Haeckel Chelonia.jpg",
       "Origin of Turtle Body Plan.jpg",
       "Turtle diversity.jpg"
+    ],
+    "pin": [
+      "Sea turtle entangled in a ghost net.jpg",
+      "Green sea turtle - giant 3.jpg",
+      "Chelonia mydas is going for the air edit.jpg",
+      "Green Sea Turtle grazing seagrass.jpg",
+      "Tortuga carey (Eretmochelys imbricata), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 62.jpg"
     ]
   },
   "watermelon": {
     "exclude": [
       "Densuke watermelon.jpg"
+    ],
+    "pin": [
+      "Vampire watermelon.jpg",
+      "Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg",
+      "Citrullus lanatus.jpg",
+      "2026.08.27 Listapadavichi Village Salihorsk District Minsk Region Belarus 12.jpg",
+      "Square watermelon.jpg"
     ]
   },
   "wolf": {
     "exclude": [
       "Canis lupus resting in front of den.jpg"
+    ],
+    "pin": [
+      "Grey Wolf 7.jpg",
+      "Canis lupus PO.jpg",
+      "Front view of a resting Canis lupus ssp.jpg",
+      "Loup du Canada DSCF5778.jpg",
+      "Wolf Alpenzoo Innsbruck.jpg"
     ]
   },
   "woodpecker": {
@@ -898,6 +1227,159 @@
       "Woodpecker feeding holes.JPG",
       "WoodpeckerHoles.jpg",
       "Dendrocopos leucotos.jpg"
+    ]
+  },
+  "apple": {
+    "pin": [
+      "Apples.jpg",
+      "Red Apple.jpg",
+      "Golden delicious apple.jpg",
+      "Apples on tree 2026 G1.jpg",
+      "Malus-James-Grieve.jpg"
+    ]
+  },
+  "blueberry": {
+    "pin": [
+      "Blueberries in a polyhouse in Greek.jpg",
+      "Blueberries in harvest season.jpg",
+      "Vaccinium myrtilloides berries.jpg",
+      "Some blueberries 2007 1.JPG",
+      "Blueberries (fruits).jpg"
+    ]
+  },
+  "bluejay": {
+    "pin": [
+      "Blue jay in PP (30960).jpg",
+      "Blue Jay (210140531).jpeg",
+      "Blue Jay (44774075394).jpg",
+      "Blue Jay (30560823797).jpg",
+      "Blue Jay (44585830485).jpg"
+    ]
+  },
+  "buffalo": {
+    "pin": [
+      "Water buffalo the feet in a pond looking at the viewer at golden hour in Laos.jpg",
+      "Indian Water Buffalo Bubalus arnee by Dr Raju Kasambe IMG 0347 (11) (cropped).jpg",
+      "Wild water buffalo in Kaziranga National Park March 2025 by Tisha Mukherjee 02.jpg",
+      "Two water buffaloes bathing at sunset.jpg",
+      "Asian water buffalo (Bubalus bubalis) in shallow water 01.jpg"
+    ]
+  },
+  "duck": {
+    "pin": [
+      "Mallard male female.jpg",
+      "Anas platyrhynchos male female quadrat.jpg",
+      "Portrait of a Pukin duck (Anas platyrhynchos domesticus), Jardim da Fundação Calouste Gulbenkian, Lisbon, Portugal julesvernex2-2.jpg",
+      "Male mallard (Anas platyrhynchos) on a shallow pond, Jardim da Fundação Calouste Gulbenkian, Lisbon, Portugal julesvernex2.jpg",
+      "Meiningen, Anas platyrhynchos ♀ Portrait HBP 2020-04-06.jpg"
+    ]
+  },
+  "frog": {
+    "pin": [
+      "Tree frog congo.jpg",
+      "European Common Frog Rana temporaria (cropped).jpg",
+      "Common frog.jpg",
+      "Agalychnis callidryas (eye detail).jpg",
+      "Laubfrosch.jpg"
+    ]
+  },
+  "grape": {
+    "pin": [
+      "Wine grapes03.jpg",
+      "Autumn Royal grapes.jpg",
+      "Grapes, Dry Creek Valley-7705.jpg",
+      "Zametovka Grape.jpg",
+      "Ripe Zinfandel grapes in Dry Creek Valley-8958.jpg"
+    ]
+  },
+  "kangaroo": {
+    "pin": [
+      "Kangaroo and joey03.jpg",
+      "Eastern grey kangaroo dec07 02.jpg",
+      "Western Grey Kangaroo, Dhilba Guuranda–Innes NP 20230208-2.jpg",
+      "Macropus giganteus - Brunkerville.jpg",
+      "Forester kangaroo (Macropus giganteus tasmaniensis) portrait Esk Valley.jpg"
+    ]
+  },
+  "kingfisher": {
+    "pin": [
+      "White throat Kingfisher Uthandi TN Feb21 D72 19860.jpg",
+      "Brown-headed Paradise-Kingfisher.jpg",
+      "Common kingfisher (Alcedo atthis) emerging from water.jpg",
+      "Common Kingfisher Alcedo atthis.jpg",
+      "Common Kingfisher Alcedo atthis Belgaum, Karnataka, India IMG20251118113500.jpg"
+    ]
+  },
+  "lion": {
+    "pin": [
+      "León (Panthera leo), parque nacional del lago Nakuru, Kenia, 2024-05-18, DD 71.jpg",
+      "Lion waiting in Namibia.jpg",
+      "011 The lion king Tryggve in the Serengeti National Park Photo by Giles Laurent.jpg",
+      "León (Panthera leo), parque nacional del lago Nakuru, Kenia, 2024-05-18, DD 61.jpg",
+      "Okonjima Lioness.jpg"
+    ]
+  },
+  "lizard": {
+    "pin": [
+      "Iguana iguana (male resting).jpg",
+      "Garden Lizard kolkata 2009 05 07.JPG",
+      "AA Iguana Fot Ars Summum.JPG",
+      "Grüne Leguan Iguana iguana.jpg",
+      "Common green forest lizard (Calotes calotes).jpg"
+    ]
+  },
+  "raspberry": {
+    "pin": [
+      "Raspberry - halved (Rubus idaeus).jpg",
+      "Raspberries (Rubus idaeus).jpg",
+      "Raspberries in Sweden.jpg",
+      "004 2018 06 14 Obst.jpg",
+      "Raspberry.jpg"
+    ]
+  },
+  "robin": {
+    "pin": [
+      "Young-robin-lg-wikipedia.jpg",
+      "Rotkehlchen bird.jpg",
+      "Erithacus rubecula scotland.jpg",
+      "Erithacus rubecula -Netherlands-8.jpg",
+      "Robin (9509442456).jpg"
+    ]
+  },
+  "sheep": {
+    "pin": [
+      "Flock of sheep.jpg",
+      "Ovis orientalis aries 'Skudde' (aka).jpg",
+      "Villsau Bragdøya-5.jpg",
+      "Bovidae Ovis aries (Valais Blacknose Sheep) 2.jpg",
+      "01 Ovis orientalis aries portrait.jpg"
+    ]
+  },
+  "swan": {
+    "pin": [
+      "Cygnus atratus Running.jpg",
+      "Cygne tuberculé (Cygnus olor) qui plonge.jpg",
+      "Black swan (Cygnus atratus) Scottsdale.jpg",
+      "Cygne tuberculé (Cygnus olor) - tête (2).jpg",
+      "Cygnus olor flirt 2.jpg"
+    ]
+  },
+  "toucan": {
+    "pin": [
+      "Ramphastos dicolorus 2.jpg",
+      "Yellow-throated toucan (02917).jpg",
+      "Toco toucan (Ramphastos toco) adult.JPG",
+      "Keel-billed toucan (Ramphastos sulfuratus sulfuratus) Peten.jpg",
+      "White-throated Toucan.jpg"
+    ]
+  },
+  "zebra": {
+    "pin": [
+      "Plains Zebra Equus quagga.jpg",
+      "Zebra in Hluhluwe–Imfolozi Park 03.jpg",
+      "Beautiful Zebra in South Africa.JPG",
+      "Steppenzebra (Equus quagga), Fohlen.jpg",
+      "Head Zebra Quagga Luangwa Zambia Jul23 A7R 06803.jpg"
     ]
   }
 }
