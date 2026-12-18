@@ -238,6 +238,7 @@ export function useSubjectAudio(
     subjectRef.current = subject
   })
 
+  // No cleanup here: start() fades the previous page out, and muting must cut instantly.
   useEffect(() => {
     const s = subjectRef.current
     if (!s || !enabled) {
@@ -246,8 +247,9 @@ export function useSubjectAudio(
     }
     pageStart.current = Date.now()
     start(s, false)
-    return () => stopAll(FADE_OUT_S)
   }, [subjectId, enabled, start, stopAll])
+
+  useEffect(() => () => stopAll(0.05), [stopAll])
 
   const nextId = nextSubject?.id
   useEffect(() => {
