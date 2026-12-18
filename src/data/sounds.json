@@ -1,0 +1,20 @@
+[
+  {
+    "id": "lion",
+    "file": "sounds/lion.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Jonathan Growcott, Alex Lobora, Andrew Markham, Charlotte E. Searle, Johan Wahlström, Matthew Wijers, Benno I. Simmons",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lionroar.wav",
+    "title": "Lionroar.wav"
+  },
+  {
+    "id": "dog",
+    "file": "sounds/dog.mp3",
+    "source": "Wikimedia Commons",
+    "author": "Amada44",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Barking_of_a_dog_2.ogg",
+    "title": "Barking of a dog 2.ogg"
+  }
+]

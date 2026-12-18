@@ -18,6 +18,9 @@ export function HomePage() {
             Watch
           </Link>
         </div>
+        <Link className="home-credits muted" to="/credits">
+          Sound credits
+        </Link>
       </div>
       <style>{`
         .home-page {
@@ -60,6 +63,11 @@ export function HomePage() {
           display: grid;
           gap: 0.75rem;
           margin-top: 1.25rem;
+        }
+        .home-credits {
+          align-self: center;
+          margin-top: 0.5rem;
+          font-size: 0.9rem;
         }
         .home-watch {
           background: var(--accent-2);

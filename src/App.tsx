@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { AppShell } from './components/AppShell'
+import { CreditsPage } from './pages/CreditsPage'
 import { HomePage } from './pages/HomePage'
 import { LogPage } from './pages/LogPage'
 import { PlacesPage } from './pages/PlacesPage'
@@ -14,6 +15,7 @@ export default function App() {
           <Route path="log" element={<LogPage />} />
           <Route path="places" element={<PlacesPage />} />
           <Route path="watch" element={<WatchPage />} />
+          <Route path="credits" element={<CreditsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
