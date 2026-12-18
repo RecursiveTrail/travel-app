@@ -13,8 +13,8 @@ Mobile-first static app for road-trip **place logging** and toddler **animal ree
 | Path | Purpose |
 | --- | --- |
 | `/` | Home hub — Log / Places / Watch |
-| `/log` | Native places form → Google Forms `formResponse` (when linked) |
-| `/places` | Newest-first list from published CSV (or sample fixture) |
+| `/log` | Native places form → Places API (Apps Script) appends a Sheet row |
+| `/places` | Newest-first list from the same API, plus entries still queued on the phone |
 | `/watch` | Baby reels (105 subjects, one 10s page each cycling 3–5 photos) |
 
 ## Local development
@@ -32,18 +32,23 @@ npm run preview
 # open http://localhost:4173/travel-app/
 ```
 
-## Places CSV
+## Places API
 
-- Default demo: `public/places-sample.csv`
-- Live: set `VITE_PLACES_CSV_URL` to the Sheet **Publish to web** CSV URL (or GitHub Actions variable of the same name)
+Spreadsheet (live): [TrailTots Places Log](https://docs.google.com/spreadsheets/d/1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI/edit), tab `places`.
 
-Spreadsheet (live): [TrailTots Places Log](https://docs.google.com/spreadsheets/d/1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI/edit)
+- Backend: Apps Script web app bound to the Sheet, source `scripts/apps-script/Code.gs` (`doPost` appends a row, `doGet` returns `{ ok, rows }` newest first).
+- URL: `src/content/places-api.json` → `{ "url": "https://script.google.com/macros/s/<id>/exec" }`. `VITE_PLACES_API_URL` overrides it (local mock). Without a URL, Submit is disabled and says why.
+- Client: `src/lib/placesApi.ts`. POST is `text/plain;charset=utf-8` JSON (no CORS preflight); success is shown only on `{ ok: true }`.
+- Offline: a failed save (network / non-200) is kept in `localStorage` (`trailtots.pendingPlaces`) and retried on app open, the `online` event and each successful Places refresh. `{ ok: false }` (server rejected) is shown as an error and not queued.
+- Form fields / honeypot / min submit time: `src/content/places-form.json`.
 
-## Google Form
+Local mock of the API (mimics the Apps Script 302 redirect and supports fault injection):
 
-Native UI posts to `formResponse` via hidden iframe (Petworld / Recursive Trail pattern). Config: `src/content/places-form.json`.
-
-Until Form IDs are pasted, submit still **validates** and shows in-app success (does not POST). Create/link Form using `docs/ops-sheet.md`.
+```bash
+node scripts/mock-places-api.mjs 8787
+VITE_PLACES_API_URL=http://localhost:8787/exec npm run dev
+curl "http://localhost:8787/fail?mode=down"   # ok | slow | 500 | reject | down
+```
 
 ## PWA
 

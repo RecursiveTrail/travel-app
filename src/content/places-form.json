@@ -1,29 +1,23 @@
 {
-  "action": "https://docs.google.com/forms/d/e/PLACEHOLDER_FORM_ID/formResponse",
-  "method": "POST",
   "minSubmitMs": 2500,
   "honeypotName": "website_url",
   "spreadsheetId": "1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI",
   "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI/edit",
   "sheetTab": "places",
-  "status": "placeholder — create Google Form, link to TrailTots Places Log, paste formResponse + entry.* IDs (see docs/ops-sheet.md)",
   "fields": {
     "placeName": {
-      "entry": "entry.PLACEHOLDER_NAME",
       "label": "Place name",
       "type": "text",
       "required": true,
       "placeholder": "Cafe by the lake"
     },
     "mapsLink": {
-      "entry": "entry.PLACEHOLDER_MAPS",
       "label": "Google Maps link",
       "type": "url",
       "required": true,
       "placeholder": "https://maps.google.com/…"
     },
     "category": {
-      "entry": "entry.PLACEHOLDER_CATEGORY",
       "label": "Category",
       "type": "select",
       "required": true,
@@ -40,31 +34,41 @@
       ]
     },
     "visitStatus": {
-      "entry": "entry.PLACEHOLDER_STATUS",
       "label": "Visit status",
       "type": "select",
       "required": true,
       "placeholder": "Choose status",
-      "options": ["Planned", "Visited", "Skipped"]
+      "options": [
+        "Planned",
+        "Visited",
+        "Skipped"
+      ]
     },
     "kidFriendly": {
-      "entry": "entry.PLACEHOLDER_KID",
       "label": "Kid-friendly",
       "type": "select",
       "required": false,
       "placeholder": "Optional",
-      "options": ["Yes", "No", "Unsure"]
+      "options": [
+        "Yes",
+        "No",
+        "Unsure"
+      ]
     },
     "rating": {
-      "entry": "entry.PLACEHOLDER_RATING",
       "label": "Rating",
       "type": "select",
       "required": false,
       "placeholder": "Optional",
-      "options": ["1", "2", "3", "4", "5"]
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
     },
     "notes": {
-      "entry": "entry.PLACEHOLDER_NOTES",
       "label": "Notes",
       "type": "textarea",
       "required": false,
@@ -72,14 +76,12 @@
       "rows": 3
     },
     "tripDay": {
-      "entry": "entry.PLACEHOLDER_TRIPDAY",
       "label": "Trip day",
       "type": "text",
       "required": false,
       "placeholder": "Day 1"
     },
     "submittedBy": {
-      "entry": "entry.PLACEHOLDER_BY",
       "label": "Submitted by",
       "type": "text",
       "required": false,

@@ -1,0 +1,55 @@
+.places-notice {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  font-size: 0.95rem;
+}
+
+.places-notice-error {
+  color: var(--danger);
+  background: rgba(200, 60, 40, 0.08);
+}
+
+.places-notice-warn {
+  color: var(--ink);
+  background: rgba(232, 163, 23, 0.18);
+}
+
+.places-refresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.places-spinner {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: places-spin 0.8s linear infinite;
+}
+
+@keyframes places-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.places-tag {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-2);
+  color: var(--ink);
+  font-size: 0.75rem;
+  vertical-align: middle;
+}
+
+.places-pending-note {
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+}

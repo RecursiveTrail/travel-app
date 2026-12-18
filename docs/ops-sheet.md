@@ -1,4 +1,4 @@
-# TrailTots Places — Google Sheet / Form ops
+# TrailTots Places — Google Sheet / API ops
 
 ## Spreadsheet (created 2026-12-18 — live)
 
@@ -12,34 +12,22 @@
 
 **Agent access:** Google Sheets MCP can create / read / write this workbook.
 
-## Google Form (not created yet)
+## Places API (Apps Script web app)
 
-There is **no** Forms MCP/CLI in the agent environment. One-time human (or browser) steps:
+The Google Form path was never built and is gone. Saves and the list go through an Apps Script web app bound to the Sheet (requirements: `docs/specs/2026-12-18-places-save-and-refresh-requirements.md`).
 
-1. Create a Google Form titled **TrailTots — Log a place** with questions matching the `places` headers (skip Timestamp — Form adds it).
-2. Form → Responses → ⋮ → **Select response destination** → **Select existing spreadsheet** → this workbook → prefer tab that becomes responses (rename/merge into `places` if Google creates `Form Responses 1`).
-3. Publish form; copy **formResponse** action URL + `entry.*` IDs into `src/content/places-form.json` (pre-filled link or viewform source).
-4. Sheet → File → Share → **Publish to web** → `places` CSV → put URL in `VITE_PLACES_CSV_URL` / env for the in-app list.
+1. Sheet → Extensions → Apps Script → paste `scripts/apps-script/Code.gs`.
+2. Deploy → New deployment → Web app, Execute as: **Me**, Who has access: **Anyone**.
+3. Put the `/exec` URL in `src/content/places-api.json` as `{ "url": "…/exec" }` and push.
+4. Smoke: `curl -sL "<url>"` returns `{ "ok": true, "rows": [...] }`.
+
+Editing `Code.gs` later: Deploy → Manage deployments → edit the existing deployment → New version, so the URL stays the same.
 
 ## App config paths
 
 | Item | Path |
 | --- | --- |
-| Form action + `entry.*` | `src/content/places-form.json` (placeholders until Form exists) |
-| Demo CSV (committed) | `public/places-sample.csv` |
-| Live CSV env | `VITE_PLACES_CSV_URL` (Pages Actions variable optional) |
-| Spreadsheet ID (also in form JSON) | `1HIDvXAQAdjMD7zf_8aYuYFdtXLyDghAAWkXluUIYWGI` |
-
-**Refreshing entry IDs:** Open the published viewform → page source `FB_PUBLIC_LOAD_DATA_`, or ⋯ → Get pre-filled link → fill sample → Get link (`entry.*` appear in the URL).
-
-## Capability matrix (2026-12-18 smoke)
-
-| Capability | Status |
-| --- | --- |
-| Create Sheet | ✅ |
-| Write Sheet | ✅ (demo rows appended to `places`) |
-| Read Sheet | ✅ |
-| Create Form via agent API | ❌ — browser / manual |
-| Link Form → Sheet | ❌ agent — manual once |
-| Publish CSV | ❌ agent — manual once (or script later) |
-| In-app list without published CSV | ✅ via `places-sample.csv` fixture |
+| API URL | `src/content/places-api.json` (`VITE_PLACES_API_URL` overrides, e.g. local mock) |
+| Form fields, honeypot, min submit time | `src/content/places-form.json` |
+| Client + offline queue | `src/lib/placesApi.ts` (`localStorage` key `trailtots.pendingPlaces`) |
+| Local mock API | `scripts/mock-places-api.mjs` |

@@ -1,79 +1,108 @@
-import { useMemo, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import formConfig from '../content/places-form.json'
+import {
+  PLACES_API_URL,
+  RejectedError,
+  queuePlace,
+  readPending,
+  removePending,
+  submitPlace,
+  waitForFlush,
+  type PlacePayload,
+} from '../lib/placesApi'
 
 type FieldKey = keyof typeof formConfig.fields
+type Values = Record<FieldKey, string>
 
-const isPlaceholderAction = formConfig.action.includes('PLACEHOLDER')
+const fieldKeys = Object.keys(formConfig.fields) as FieldKey[]
+const emptyValues = Object.fromEntries(fieldKeys.map((k) => [k, ''])) as Values
+
+type Status =
+  | { kind: 'idle' }
+  | { kind: 'sending' }
+  | { kind: 'queued'; reason: string }
+  | { kind: 'error'; message: string }
 
 export function LogPage() {
   const startedAt = useRef(Date.now())
+  const [values, setValues] = useState<Values>(emptyValues)
+  const [honeypot, setHoneypot] = useState('')
   const [errors, setErrors] = useState<Partial<Record<FieldKey | 'form', string>>>({})
-  const [busy, setBusy] = useState(false)
+  const [status, setStatus] = useState<Status>({ kind: 'idle' })
+  const [queuedId, setQueuedId] = useState<string | null>(null)
   const [success, setSuccess] = useState(false)
-  const [awaiting, setAwaiting] = useState(false)
-  const [demoNote, setDemoNote] = useState(false)
 
   const fields = formConfig.fields
+  const configured = Boolean(PLACES_API_URL)
+  const busy = status.kind === 'sending'
 
-  const requiredKeys = useMemo(
-    () => (Object.keys(fields) as FieldKey[]).filter((k) => fields[k].required),
-    [fields],
-  )
+  function setValue(key: FieldKey, value: string) {
+    setValues((v) => ({ ...v, [key]: value }))
+  }
 
-  function validate(form: HTMLFormElement): boolean {
+  function validate(): boolean {
     const next: Partial<Record<FieldKey | 'form', string>> = {}
-    for (const key of requiredKeys) {
-      const field = fields[key]
-      const el = form.elements.namedItem(field.entry) as HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement | null
-      const value = el?.value?.trim() ?? ''
-      if (!value) next[key] = 'Required'
+    for (const key of fieldKeys) {
+      if (fields[key].required && !values[key].trim()) next[key] = 'Required'
     }
-    const maps = (form.elements.namedItem(fields.mapsLink.entry) as HTMLInputElement | null)?.value?.trim() ?? ''
-    if (maps && !/^https?:\/\//i.test(maps)) {
-      next.mapsLink = 'Maps link must start with http'
-    }
+    const maps = values.mapsLink.trim()
+    if (maps && !/^https?:\/\//i.test(maps)) next.mapsLink = 'Maps link must start with http'
     setErrors(next)
     return Object.keys(next).length === 0
   }
 
-  function onSubmit(e: FormEvent<HTMLFormElement>) {
-    const form = e.currentTarget
-    const hp = form.elements.namedItem(formConfig.honeypotName) as HTMLInputElement | null
-    if (hp?.value) {
-      e.preventDefault()
-      return
-    }
-    if (!validate(form)) {
-      e.preventDefault()
-      return
-    }
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault()
+    if (!configured || busy || !validate()) return
     if (Date.now() - startedAt.current < formConfig.minSubmitMs) {
-      e.preventDefault()
       setErrors({ form: 'Please take a moment before submitting.' })
       return
     }
 
-    if (isPlaceholderAction) {
-      e.preventDefault()
-      setBusy(true)
-      setDemoNote(true)
-      window.setTimeout(() => {
-        setBusy(false)
+    const payload = {
+      ...(Object.fromEntries(fieldKeys.map((k) => [k, values[k].trim()])) as Values),
+      website_url: honeypot,
+    } satisfies PlacePayload
+
+    setStatus({ kind: 'sending' })
+
+    if (queuedId) {
+      await waitForFlush()
+      if (!readPending().some((p) => p.id === queuedId)) {
+        setQueuedId(null)
+        setStatus({ kind: 'idle' })
         setSuccess(true)
-      }, 500)
-      return
+        return
+      }
+      removePending(queuedId)
     }
 
-    setBusy(true)
-    setAwaiting(true)
+    try {
+      await submitPlace(payload)
+      setQueuedId(null)
+      setStatus({ kind: 'idle' })
+      setSuccess(true)
+    } catch (err) {
+      const message = err instanceof Error ? err.message : 'Something went wrong'
+      if (err instanceof RejectedError) {
+        setQueuedId(null)
+        setStatus({ kind: 'error', message: `Not saved: ${message}` })
+        return
+      }
+      setQueuedId(queuePlace(payload, message, queuedId ?? undefined))
+      setStatus({ kind: 'queued', reason: message })
+    }
   }
 
-  function onIframeLoad() {
-    if (!awaiting) return
-    setAwaiting(false)
-    setBusy(false)
-    setSuccess(true)
+  function logAnother() {
+    setValues(emptyValues)
+    setHoneypot('')
+    setErrors({})
+    setStatus({ kind: 'idle' })
+    setQueuedId(null)
+    setSuccess(false)
+    startedAt.current = Date.now()
   }
 
   if (success) {
@@ -83,12 +112,8 @@ export function LogPage() {
           <h1 className="brand" style={{ marginTop: 0 }}>
             Saved
           </h1>
-          <p className="muted">
-            {demoNote
-              ? 'Form IDs are still placeholders — create/link the Google Form (docs/ops-sheet.md). Your values were validated in-app. Demo places are in the Places list via sample CSV; live Sheet already has headers + sample rows.'
-              : 'Thanks — the place was sent to the TrailTots sheet.'}
-          </p>
-          <button className="btn" type="button" onClick={() => { setSuccess(false); setDemoNote(false); startedAt.current = Date.now() }}>
+          <p className="muted">The place is in the TrailTots trip sheet.</p>
+          <button className="btn" type="button" onClick={logAnother}>
             Log another
           </button>
         </div>
@@ -104,28 +129,28 @@ export function LogPage() {
       <p className="muted" style={{ marginTop: 0 }}>
         Quick stop notes for the road trip sheet.
       </p>
-      {isPlaceholderAction && (
-        <p className="muted" style={{ fontSize: '0.9rem' }}>
-          Google Form not linked yet — submit still validates and shows success; wire <code>places-form.json</code> when Form is ready.
+      {!configured && (
+        <p role="alert" className="places-notice places-notice-error">
+          Saving is switched off: the trip sheet link isn't set up in this build yet.
         </p>
       )}
 
-      <form
-        action={formConfig.action}
-        method={formConfig.method}
-        target="places-iframe"
-        noValidate
-        onSubmit={onSubmit}
-        style={{ position: 'relative', paddingBottom: '4.5rem' }}
-      >
+      <form noValidate onSubmit={onSubmit} style={{ position: 'relative', paddingBottom: '4.5rem' }}>
         <div className="honeypot" aria-hidden="true">
           <label>
             Leave blank
-            <input type="text" name={formConfig.honeypotName} tabIndex={-1} autoComplete="off" />
+            <input
+              type="text"
+              name={formConfig.honeypotName}
+              tabIndex={-1}
+              autoComplete="off"
+              value={honeypot}
+              onChange={(e) => setHoneypot(e.target.value)}
+            />
           </label>
         </div>
 
-        {(Object.keys(fields) as FieldKey[]).map((key) => {
+        {fieldKeys.map((key) => {
           const field = fields[key]
           const id = `field-${key}`
           return (
@@ -135,9 +160,16 @@ export function LogPage() {
                 {field.required ? ' *' : ''}
               </label>
               {field.type === 'textarea' ? (
-                <textarea id={id} name={field.entry} rows={'rows' in field ? field.rows : 3} placeholder={field.placeholder} />
+                <textarea
+                  id={id}
+                  name={key}
+                  rows={'rows' in field ? field.rows : 3}
+                  placeholder={field.placeholder}
+                  value={values[key]}
+                  onChange={(e) => setValue(key, e.target.value)}
+                />
               ) : field.type === 'select' ? (
-                <select id={id} name={field.entry} defaultValue="">
+                <select id={id} name={key} value={values[key]} onChange={(e) => setValue(key, e.target.value)}>
                   <option value="">{field.placeholder}</option>
                   {'options' in field && field.options.map((opt) => (
                     <option key={opt} value={opt}>
@@ -148,10 +180,12 @@ export function LogPage() {
               ) : (
                 <input
                   id={id}
-                  name={field.entry}
+                  name={key}
                   type={field.type === 'url' ? 'url' : 'text'}
                   placeholder={field.placeholder}
                   inputMode={field.type === 'url' ? 'url' : undefined}
+                  value={values[key]}
+                  onChange={(e) => setValue(key, e.target.value)}
                 />
               )}
               <div className="field-error">{errors[key] ?? ''}</div>
@@ -164,15 +198,29 @@ export function LogPage() {
             {errors.form}
           </p>
         )}
+        {status.kind === 'queued' && (
+          <div role="alert" className="places-notice places-notice-warn">
+            <strong>Saved on phone, will send when online.</strong>
+            <span>Couldn't reach the trip sheet ({status.reason}). Your entry is kept below; tap Try again to resend now.</span>
+          </div>
+        )}
+        {status.kind === 'error' && (
+          <p role="alert" className="places-notice places-notice-error">
+            {status.message}
+          </p>
+        )}
 
         <div style={{ position: 'sticky', bottom: 'calc(var(--nav-h) + 0.5rem)', background: 'linear-gradient(transparent, var(--bg) 30%)', paddingTop: '1rem' }}>
-          <button className="btn" type="submit" disabled={busy} style={{ width: '100%' }}>
-            {busy ? 'Sending…' : 'Submit'}
+          <button className="btn" type="submit" disabled={busy || !configured} style={{ width: '100%' }}>
+            {busy ? 'Sending…' : status.kind === 'queued' ? 'Try again' : 'Submit'}
           </button>
+          {status.kind === 'queued' && (
+            <button className="btn btn-ghost" type="button" onClick={logAnother} style={{ width: '100%', marginTop: '0.5rem' }}>
+              Log another (this one stays queued)
+            </button>
+          )}
         </div>
       </form>
-
-      <iframe name="places-iframe" id="places-iframe" title="Form submission target" hidden tabIndex={-1} onLoad={onIframeLoad} />
     </main>
   )
 }

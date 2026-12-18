@@ -1,34 +1,62 @@
 import { useCallback, useEffect, useState } from 'react'
-import { parsePlacesCsv, type PlaceRow } from '../lib/csv'
+import {
+  PENDING_EVENT,
+  PLACES_API_URL,
+  fetchPlaces,
+  flushPending,
+  readPending,
+  removePending,
+  type PendingPlace,
+  type PlaceRow,
+} from '../lib/placesApi'
 
-function csvUrl(): string {
-  const env = import.meta.env.VITE_PLACES_CSV_URL as string | undefined
-  if (env && env.trim()) {
-    const u = new URL(env, window.location.origin)
-    u.searchParams.set('t', String(Date.now()))
-    return u.toString()
-  }
-  const base = import.meta.env.BASE_URL || '/'
-  return `${base}places-sample.csv?t=${Date.now()}`
+function updatedLabel(at: number, now: number): string {
+  const mins = Math.floor((now - at) / 60000)
+  if (mins < 1) return 'Updated just now'
+  if (mins === 1) return 'Updated 1 min ago'
+  if (mins < 60) return `Updated ${mins} min ago`
+  return `Updated at ${new Date(at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`
+}
+
+function PlaceDetails({ row }: { row: Omit<PlaceRow, 'timestamp'> }) {
+  return (
+    <>
+      <span className="muted">{[row.category, row.visitStatus, row.tripDay].filter(Boolean).join(' · ')}</span>
+      {row.mapsLink && (
+        <a href={row.mapsLink} target="_blank" rel="noreferrer">
+          Open in Maps
+        </a>
+      )}
+      {row.notes && <span className="muted">{row.notes}</span>}
+    </>
+  )
 }
 
 export function PlacesPage() {
   const [rows, setRows] = useState<PlaceRow[]>([])
+  const [pending, setPending] = useState<PendingPlace[]>(() => readPending())
   const [error, setError] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
+  const [updatedAt, setUpdatedAt] = useState<number | null>(null)
+  const [now, setNow] = useState(() => Date.now())
 
   const load = useCallback(async () => {
+    if (!PLACES_API_URL) {
+      setLoading(false)
+      setError("The trip sheet link isn't set up in this build yet.")
+      return
+    }
     setLoading(true)
     setError(null)
     try {
-      const res = await fetch(csvUrl(), { cache: 'no-store' })
-      if (!res.ok) throw new Error(`Could not load places (${res.status})`)
-      const text = await res.text()
-      const parsed = parsePlacesCsv(text)
-      setRows(parsed)
-      if (parsed.length === 0) setError('No places yet — log one or check the CSV URL.')
+      setRows(await fetchPlaces())
+      setUpdatedAt(Date.now())
+      setNow(Date.now())
+      if ((await flushPending()) > 0) {
+        setRows(await fetchPlaces())
+        setUpdatedAt(Date.now())
+      }
     } catch (err) {
-      setRows([])
       setError(err instanceof Error ? err.message : 'Failed to load places')
     } finally {
       setLoading(false)
@@ -39,38 +67,77 @@ export function PlacesPage() {
     void load()
   }, [load])
 
+  useEffect(() => {
+    const sync = () => setPending(readPending())
+    window.addEventListener(PENDING_EVENT, sync)
+    window.addEventListener('storage', sync)
+    return () => {
+      window.removeEventListener(PENDING_EVENT, sync)
+      window.removeEventListener('storage', sync)
+    }
+  }, [])
+
+  useEffect(() => {
+    const id = window.setInterval(() => setNow(Date.now()), 30000)
+    return () => window.clearInterval(id)
+  }, [])
+
+  const pendingNewestFirst = [...pending].reverse()
+  const empty = !loading && !error && rows.length === 0 && pending.length === 0
+
   return (
     <main className="page">
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem' }}>
         <h1 className="brand" style={{ margin: 0, fontSize: '2rem' }}>
           Places
         </h1>
-        <button className="btn btn-secondary" type="button" onClick={() => void load()} disabled={loading}>
-          Refresh
+        <button
+          className="btn btn-secondary places-refresh"
+          type="button"
+          onClick={() => void load()}
+          disabled={loading || !PLACES_API_URL}
+          aria-busy={loading}
+        >
+          {loading && <span className="places-spinner" aria-hidden="true" />}
+          {loading ? 'Refreshing…' : 'Refresh'}
         </button>
       </div>
-      <p className="muted">Newest first from the trip sheet CSV.</p>
+      <p className="muted" aria-live="polite">
+        Newest first from the trip sheet.
+        {updatedAt && !loading ? ` ${updatedLabel(updatedAt, now)}.` : ''}
+      </p>
 
-      {loading && <p className="muted">Loading…</p>}
       {error && !loading && (
-        <p role="alert" style={{ color: 'var(--danger)' }}>
+        <p role="alert" className="places-notice places-notice-error">
           {error}
+          {rows.length > 0 ? ' Showing the last list loaded.' : ''}
         </p>
       )}
+      {empty && <p className="muted">No places yet. Log one from the Log tab.</p>}
 
       <div>
+        {pendingNewestFirst.map((item) => (
+          <article className="list-row" key={item.id}>
+            <strong style={{ fontSize: '1.15rem' }}>
+              {item.payload.placeName} <span className="places-tag">Not sent yet</span>
+            </strong>
+            <PlaceDetails row={item.payload} />
+            {item.rejected ? (
+              <span className="places-pending-note">
+                The sheet refused this entry: {item.lastError}{' '}
+                <button className="btn btn-ghost" type="button" onClick={() => removePending(item.id)}>
+                  Discard
+                </button>
+              </span>
+            ) : (
+              <span className="places-pending-note">Saved on phone, will send when online.</span>
+            )}
+          </article>
+        ))}
         {rows.map((row, i) => (
           <article className="list-row" key={`${row.placeName}-${row.timestamp}-${i}`}>
             <strong style={{ fontSize: '1.15rem' }}>{row.placeName}</strong>
-            <span className="muted">
-              {[row.category, row.visitStatus, row.tripDay].filter(Boolean).join(' · ')}
-            </span>
-            {row.mapsLink && (
-              <a href={row.mapsLink} target="_blank" rel="noreferrer">
-                Open in Maps
-              </a>
-            )}
-            {row.notes && <span className="muted">{row.notes}</span>}
+            <PlaceDetails row={row} />
           </article>
         ))}
       </div>
