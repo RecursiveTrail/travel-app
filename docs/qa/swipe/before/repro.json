@@ -1,0 +1,134 @@
+{
+  "iphone13": [
+    {
+      "step": "start",
+      "idx": 0,
+      "subject": "lion",
+      "scrollTop": 0,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe up",
+      "idx": 1,
+      "subject": "tiger",
+      "scrollTop": 664,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe up",
+      "idx": 2,
+      "subject": "elephant",
+      "scrollTop": 1328,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe up",
+      "idx": 3,
+      "subject": "giraffe",
+      "scrollTop": 1992,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe down",
+      "idx": 2,
+      "subject": "elephant",
+      "scrollTop": 1328,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe down",
+      "idx": 1,
+      "subject": "tiger",
+      "scrollTop": 664,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe down",
+      "idx": 0,
+      "subject": "lion",
+      "scrollTop": 0,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe down",
+      "idx": 0,
+      "subject": "lion",
+      "scrollTop": 0,
+      "n": 105,
+      "docScroll": 0
+    }
+  ],
+  "pixel7": [
+    {
+      "step": "start",
+      "idx": 0,
+      "subject": "lion",
+      "scrollTop": 0,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe up",
+      "idx": 1,
+      "subject": "tiger",
+      "scrollTop": 839,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe up",
+      "idx": 2,
+      "subject": "elephant",
+      "scrollTop": 1678,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe up",
+      "idx": 3,
+      "subject": "giraffe",
+      "scrollTop": 2517,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe down",
+      "idx": 2,
+      "subject": "elephant",
+      "scrollTop": 1678,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe down",
+      "idx": 1,
+      "subject": "tiger",
+      "scrollTop": 839,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe down",
+      "idx": 0,
+      "subject": "lion",
+      "scrollTop": 0,
+      "n": 105,
+      "docScroll": 0
+    },
+    {
+      "step": "swipe down",
+      "idx": 0,
+      "subject": "lion",
+      "scrollTop": 0,
+      "n": 105,
+      "docScroll": 0
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "iphone13": [
+    {
+      "step": "A: 6 rapid ups from 0 (expect 6)",
+      "idx": 5,
+      "shownPage": 5
+    },
+    {
+      "step": "A: 6 rapid downs (expect 0)",
+      "idx": 0,
+      "shownPage": 0
+    },
+    {
+      "step": "B: down on first (expect last=104)",
+      "idx": 0,
+      "shownPage": 0
+    },
+    {
+      "step": "C: swipe up at ~12s as auto-advance fires (expect 2)",
+      "idx": 2,
+      "shownPage": 2
+    },
+    {
+      "step": "D: swipe up ~100ms after an auto-advance from 2 (expect 4)",
+      "idx": 3,
+      "shownPage": 3
+    },
+    {
+      "step": "E: swipe up starting on the name labels (expect 4)",
+      "idx": 3,
+      "shownPage": 3
+    },
+    {
+      "step": "E: swipe down starting on the chip row (expect 2)",
+      "idx": 3,
+      "shownPage": 3
+    }
+  ],
+  "pixel7": [
+    {
+      "step": "A: 6 rapid ups from 0 (expect 6)",
+      "idx": 6,
+      "shownPage": 6
+    },
+    {
+      "step": "A: 6 rapid downs (expect 0)",
+      "idx": 0,
+      "shownPage": 0
+    },
+    {
+      "step": "B: down on first (expect last=104)",
+      "idx": 0,
+      "shownPage": 0
+    },
+    {
+      "step": "C: swipe up at ~12s as auto-advance fires (expect 2)",
+      "idx": 2,
+      "shownPage": 2
+    },
+    {
+      "step": "D: swipe up ~100ms after an auto-advance from 2 (expect 4)",
+      "idx": 3,
+      "shownPage": 3
+    },
+    {
+      "step": "E: swipe up starting on the name labels (expect 4)",
+      "idx": 3,
+      "shownPage": 3
+    },
+    {
+      "step": "E: swipe down starting on the chip row (expect 2)",
+      "idx": 3,
+      "shownPage": 3
+    }
+  ]
+}

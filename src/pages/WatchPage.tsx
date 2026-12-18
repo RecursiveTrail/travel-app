@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import type { PointerEvent as ReactPointerEvent, WheelEvent as ReactWheelEvent } from 'react'
 import catalogData from '../data/catalog.json'
 import type { CatalogCategory, CatalogItem } from '../data/types'
 import { backdropSrc, itemImages } from '../data/types'
@@ -12,6 +13,14 @@ const AUTO_MS = 10_000
 const FADE_MS = 600
 const CHROME_HIDE_MS = 3000
 const LANDSCAPE_PHONE = '(orientation: landscape) and (max-height: 500px)'
+const PAGE_MS = 280
+const TAP_PX = 10
+const SWIPE_PX = 40
+const FLICK_PX_PER_MS = 0.5
+const WHEEL_PX = 30
+const WHEEL_GAP_MS = 200
+
+type Drag = { id: number; x: number; y: number; t: number; dy: number; on: boolean }
 
 function useMediaQuery(query: string): boolean {
   const [matches, setMatches] = useState(() => window.matchMedia(query).matches)
@@ -29,17 +38,19 @@ export function WatchPage() {
   const [filter, setFilter] = useState<Filter>('all')
   const [active, setActive] = useState(0)
   const [userPaused, setUserPaused] = useState(false)
-  const [holding, setHolding] = useState(false)
+  const [moving, setMoving] = useState(false)
   const [soundOn, toggleSound] = useSoundSetting()
   const landscape = useMediaQuery(LANDSCAPE_PHONE)
   useWakeLock(!userPaused)
   const [chromeHidden, setChromeHidden] = useState(false)
   const [chromeWake, setChromeWake] = useState(0)
   const [wasLandscape, setWasLandscape] = useState(landscape)
-  const scrollerRef = useRef<HTMLDivElement | null>(null)
-  const scrollLock = useRef(false)
-  const holdTimer = useRef<number | undefined>(undefined)
+  const trackRef = useRef<HTMLDivElement | null>(null)
   const activeRef = useRef(active)
+  const anim = useRef<{ target: number; timer: number } | null>(null)
+  const drag = useRef<Drag | null>(null)
+  const suppressClickUntil = useRef(0)
+  const wheel = useRef({ last: -Infinity, sum: 0, fired: false })
 
   if (landscape !== wasLandscape) {
     setWasLandscape(landscape)
@@ -61,46 +72,60 @@ export function WatchPage() {
     return () => window.clearTimeout(t)
   }, [landscape, chromeHidden, chromeWake])
 
-  // A height change (rotation, URL bar) leaves scrollTop pointing between pages; pin it back to the current subject.
-  useEffect(() => {
-    const el = scrollerRef.current
-    if (!el) return
-    let release: number | undefined
-    let lastH = el.clientHeight
-    const realign = () => {
-      const h = el.clientHeight
-      if (!h || h === lastH) return
-      lastH = h
-      scrollLock.current = true
-      window.clearTimeout(release)
-      el.scrollTo({ top: activeRef.current * h, behavior: 'instant' })
-      release = window.setTimeout(() => {
-        el.scrollTo({ top: activeRef.current * el.clientHeight, behavior: 'instant' })
-        scrollLock.current = false
-      }, 250)
-    }
-    const ro = new ResizeObserver(realign)
-    ro.observe(el)
-    window.addEventListener('resize', realign)
-    window.addEventListener('orientationchange', realign)
-    return () => {
-      ro.disconnect()
-      window.removeEventListener('resize', realign)
-      window.removeEventListener('orientationchange', realign)
-      window.clearTimeout(release)
-    }
-  }, [])
-
   const items = useMemo(() => {
     if (filter === 'all') return catalog
     return catalog.filter((c) => c.category === filter)
   }, [filter])
 
-  useEffect(() => {
+  const setTrack = useCallback((y: string, animate: boolean) => {
+    const el = trackRef.current
+    if (!el) return
+    el.style.transition = animate ? `transform ${PAGE_MS}ms cubic-bezier(0.22, 0.8, 0.3, 1)` : 'none'
+    el.style.transform = `translate3d(0, ${y}, 0)`
+  }, [])
+
+  // The track is shifted by one page while a page change animates; committing `active` re-centres it with no transition.
+  useLayoutEffect(() => {
+    setTrack('0px', false)
+  }, [active, items, setTrack])
+
+  const finishPage = useCallback(() => {
+    const a = anim.current
+    if (!a) return
+    window.clearTimeout(a.timer)
+    anim.current = null
+    activeRef.current = a.target
+    setActive(a.target)
+    setMoving(false)
+  }, [])
+
+  const page = useCallback(
+    (dir: 1 | -1) => {
+      const n = items.length
+      if (n < 2) return
+      finishPage()
+      const target = (((activeRef.current + dir) % n) + n) % n
+      setMoving(true)
+      setTrack(dir > 0 ? '-100%' : '100%', true)
+      anim.current = { target, timer: window.setTimeout(finishPage, PAGE_MS + 20) }
+    },
+    [items.length, finishPage, setTrack],
+  )
+
+  function chooseFilter(next: Filter) {
+    if (next === filter) return
+    if (anim.current) {
+      window.clearTimeout(anim.current.timer)
+      anim.current = null
+    }
+    drag.current = null
+    activeRef.current = 0
+    setFilter(next)
     setActive(0)
-    const el = scrollerRef.current
-    if (el) el.scrollTop = 0
-  }, [filter])
+    setMoving(false)
+  }
+
+  useEffect(() => () => window.clearTimeout(anim.current?.timer), [])
 
   const current = items[active]
   const { needsGesture, replay: unlockAudio } = useSubjectAudio(
@@ -109,35 +134,98 @@ export function WatchPage() {
     soundOn,
   )
 
-  const goTo = useCallback(
-    (index: number, behavior: ScrollBehavior = 'smooth') => {
-      const el = scrollerRef.current
-      if (!el || !items.length) return
-      const next = ((index % items.length) + items.length) % items.length
-      const h = el.clientHeight || window.innerHeight
-      scrollLock.current = true
-      el.scrollTo({ top: next * h, behavior })
-      setActive(next)
-      window.setTimeout(() => {
-        scrollLock.current = false
-      }, behavior === 'smooth' ? 450 : 50)
-    },
-    [items.length],
-  )
+  useEffect(() => {
+    if (!items.length || userPaused || moving) return
+    const timer = window.setTimeout(() => page(1), AUTO_MS)
+    return () => window.clearTimeout(timer)
+  }, [active, items, userPaused, moving, page])
 
   useEffect(() => {
-    if (!items.length || userPaused || holding) return
-    const timer = window.setTimeout(() => goTo(active + 1), AUTO_MS)
-    return () => window.clearTimeout(timer)
-  }, [active, items, userPaused, holding, goTo])
+    const onKey = (e: KeyboardEvent) => {
+      if (e.altKey || e.ctrlKey || e.metaKey) return
+      const t = e.target as HTMLElement | null
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return
+      if (e.key === 'ArrowDown') page(1)
+      else if (e.key === 'ArrowUp') page(-1)
+      else return
+      e.preventDefault()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [page])
 
-  function onScroll() {
-    const el = scrollerRef.current
-    if (!el || !items.length || scrollLock.current) return
-    const h = el.clientHeight || 1
-    const idx = Math.round(el.scrollTop / h)
-    const clamped = Math.max(0, Math.min(items.length - 1, idx))
-    if (clamped !== active) setActive(clamped)
+  useEffect(() => {
+    const html = document.documentElement
+    const prev = html.style.overscrollBehavior
+    html.style.overscrollBehavior = 'none'
+    return () => {
+      html.style.overscrollBehavior = prev
+    }
+  }, [])
+
+  function onPointerDown(e: ReactPointerEvent) {
+    wakeChrome()
+    if (e.pointerType === 'mouse' || !e.isPrimary || items.length < 2) return
+    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, dy: 0, on: false }
+  }
+
+  function onPointerMove(e: ReactPointerEvent) {
+    const d = drag.current
+    if (!d || e.pointerId !== d.id) return
+    const dx = e.clientX - d.x
+    const dy = e.clientY - d.y
+    if (!d.on) {
+      if (Math.hypot(dx, dy) < TAP_PX) return
+      if (Math.abs(dx) > Math.abs(dy)) {
+        drag.current = null
+        return
+      }
+      d.on = true
+      finishPage()
+      setMoving(true)
+    }
+    d.dy = dy
+    setTrack(`${dy}px`, false)
+  }
+
+  function onPointerUp(e: ReactPointerEvent) {
+    const d = drag.current
+    if (!d || e.pointerId !== d.id) return
+    drag.current = null
+    if (!d.on) return
+    suppressClickUntil.current = e.timeStamp + 500
+    const dy = e.clientY - d.y
+    const speed = dy / Math.max(1, e.timeStamp - d.t)
+    if (dy <= -SWIPE_PX || speed <= -FLICK_PX_PER_MS) page(1)
+    else if (dy >= SWIPE_PX || speed >= FLICK_PX_PER_MS) page(-1)
+    else {
+      setTrack('0px', true)
+      setMoving(false)
+    }
+  }
+
+  function onPointerCancel(e: ReactPointerEvent) {
+    const d = drag.current
+    if (!d || e.pointerId !== d.id) return
+    drag.current = null
+    if (!d.on) return
+    setTrack('0px', true)
+    setMoving(false)
+  }
+
+  function onWheel(e: ReactWheelEvent) {
+    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return
+    const w = wheel.current
+    if (e.timeStamp - w.last > WHEEL_GAP_MS) {
+      w.sum = 0
+      w.fired = false
+    }
+    w.last = e.timeStamp
+    if (w.fired) return
+    w.sum += e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * window.innerHeight : e.deltaY
+    if (Math.abs(w.sum) < WHEEL_PX) return
+    w.fired = true
+    page(w.sum > 0 ? 1 : -1)
   }
 
   if (!items.length) {
@@ -149,7 +237,20 @@ export function WatchPage() {
   }
 
   return (
-    <main className="watch-root" onPointerDown={wakeChrome}>
+    <main
+      className="watch-root"
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={onPointerUp}
+      onPointerCancel={onPointerCancel}
+      onWheel={onWheel}
+      onClickCapture={(e) => {
+        if (e.timeStamp < suppressClickUntil.current) {
+          e.preventDefault()
+          e.stopPropagation()
+        }
+      }}
+    >
       <div className={`watch-chrome${landscape && chromeHidden ? ' is-hidden' : ''}`}>
         <div className="chip-row">
           {([
@@ -162,7 +263,7 @@ export function WatchPage() {
               key={id}
               type="button"
               className={`chip${filter === id ? ' active' : ''}`}
-              onClick={() => setFilter(id)}
+              onClick={() => chooseFilter(id)}
             >
               {label}
             </button>
@@ -192,32 +293,28 @@ export function WatchPage() {
         </div>
       </div>
 
-      <div
-        className="reel-scroller"
-        ref={scrollerRef}
-        onScroll={onScroll}
-        onTouchStart={() => {
-          window.clearTimeout(holdTimer.current)
-          setHolding(true)
-        }}
-        onTouchEnd={() => {
-          holdTimer.current = window.setTimeout(() => setHolding(false), 1800)
-        }}
-      >
+      <div className="reel-track" ref={trackRef}>
         {items.map((item, i) => {
-          const distance = Math.min(Math.abs(i - active), items.length - Math.abs(i - active))
+          const n = items.length
+          let rel = (((i - active) % n) + n) % n
+          if (rel > n / 2) rel -= n
+          if (Math.abs(rel) > 2) return null
           return (
-            <section className="reel-slide" key={`${filter}-${item.id}`} data-subject={item.id}>
-              {distance <= 2 ? (
-                <SubjectSlide
-                  item={item}
-                  active={i === active}
-                  near={distance === 1}
-                  paused={userPaused}
-                  onUnlock={unlockAudio}
-                  needsGesture={needsGesture && i === active}
-                />
-              ) : null}
+            <section
+              className="reel-slide"
+              key={`${filter}-${item.id}`}
+              data-subject={item.id}
+              style={{ transform: `translate3d(0, ${rel * 100}%, 0)` }}
+              aria-hidden={rel !== 0}
+            >
+              <SubjectSlide
+                item={item}
+                active={rel === 0}
+                near={Math.abs(rel) === 1}
+                paused={userPaused}
+                onUnlock={unlockAudio}
+                needsGesture={needsGesture && rel === 0}
+              />
             </section>
           )
         })}
@@ -233,6 +330,14 @@ export function WatchPage() {
           background: var(--reel-bg);
           color: var(--reel-fg);
           overflow: hidden;
+          touch-action: none;
+          overscroll-behavior: none;
+          -webkit-user-select: none;
+          user-select: none;
+          -webkit-touch-callout: none;
+        }
+        .bottom-nav.reels-nav {
+          touch-action: none;
         }
         .watch-ctrls {
           display: flex;
@@ -269,20 +374,14 @@ export function WatchPage() {
         .watch-chrome .btn {
           pointer-events: auto;
         }
-        .reel-scroller {
+        .reel-track {
           position: absolute;
           inset: 0;
-          overflow-y: auto;
-          scroll-snap-type: y mandatory;
-          scroll-behavior: smooth;
-          -webkit-overflow-scrolling: touch;
-          overscroll-behavior: contain;
+          will-change: transform;
         }
         .reel-slide {
-          position: relative;
-          height: 100%;
-          scroll-snap-align: start;
-          scroll-snap-stop: always;
+          position: absolute;
+          inset: 0;
           overflow: hidden;
         }
         @media ${LANDSCAPE_PHONE} {

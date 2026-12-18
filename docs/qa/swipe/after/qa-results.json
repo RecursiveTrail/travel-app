@@ -1,0 +1,420 @@
+{
+  "base": "http://localhost:4191/travel-app/",
+  "results": [
+    {
+      "name": "iphone13 portrait: starts on first",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "iphone13 portrait: swipe down on first -> last",
+      "ok": true,
+      "detail": "raspberry"
+    },
+    {
+      "name": "iphone13 portrait: swipe up on last -> first",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "iphone13 portrait: 10 swipes up, each next",
+      "ok": true,
+      "detail": "tiger,elephant,giraffe,zebra,monkey,panda,koala,kangaroo,bear,wolf"
+    },
+    {
+      "name": "iphone13 portrait: 10 swipes down, each previous",
+      "ok": true,
+      "detail": "bear,kangaroo,koala,panda,monkey,zebra,giraffe,elephant,tiger,lion"
+    },
+    {
+      "name": "iphone13 portrait: 6 rapid swipes up -> index 6",
+      "ok": true,
+      "detail": "panda"
+    },
+    {
+      "name": "iphone13 portrait: 6 rapid swipes down -> index 0",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "iphone13 portrait: track follows finger mid-drag (-150px)",
+      "ok": true,
+      "detail": "matrix(1, 0, 0, 1, 0, -150)"
+    },
+    {
+      "name": "iphone13 portrait: 150px drag pages",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "iphone13 portrait: short slow 30px drag springs back",
+      "ok": true,
+      "detail": "tiger matrix(1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "name": "iphone13 portrait: swipe down starting on a chip -> previous",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "iphone13 portrait: swipe up starting on the name label -> next",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "iphone13 portrait: no reload or page scroll; touch-action none; overscroll none",
+      "ok": true,
+      "detail": "{\"marker\":1,\"scrollY\":0,\"touchAction\":\"none\",\"overscroll\":\"none\",\"rootOverscroll\":\"none\"}"
+    },
+    {
+      "name": "iphone13 portrait: tap Pause toggles",
+      "ok": true,
+      "detail": "Play"
+    },
+    {
+      "name": "iphone13 portrait: tap sound toggles",
+      "ok": true,
+      "detail": "true->false"
+    },
+    {
+      "name": "iphone13 portrait: tap \"Tap to hear\" handled",
+      "ok": true,
+      "detail": "button gone after tap"
+    },
+    {
+      "name": "iphone13 portrait: tap Birds chip filters",
+      "ok": true,
+      "detail": "eagle"
+    },
+    {
+      "name": "iphone13 portrait: Birds wraps down to last bird",
+      "ok": true,
+      "detail": "myna"
+    },
+    {
+      "name": "iphone13 portrait: after swipe, no auto-advance at 9s, advance by 11s",
+      "ok": true,
+      "detail": "tiger @9s=tiger @11s=elephant"
+    },
+    {
+      "name": "iphone13 portrait: no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pixel7 portrait: starts on first",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "pixel7 portrait: swipe down on first -> last",
+      "ok": true,
+      "detail": "raspberry"
+    },
+    {
+      "name": "pixel7 portrait: swipe up on last -> first",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "pixel7 portrait: 10 swipes up, each next",
+      "ok": true,
+      "detail": "tiger,elephant,giraffe,zebra,monkey,panda,koala,kangaroo,bear,wolf"
+    },
+    {
+      "name": "pixel7 portrait: 10 swipes down, each previous",
+      "ok": true,
+      "detail": "bear,kangaroo,koala,panda,monkey,zebra,giraffe,elephant,tiger,lion"
+    },
+    {
+      "name": "pixel7 portrait: 6 rapid swipes up -> index 6",
+      "ok": true,
+      "detail": "panda"
+    },
+    {
+      "name": "pixel7 portrait: 6 rapid swipes down -> index 0",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "pixel7 portrait: track follows finger mid-drag (-150px)",
+      "ok": true,
+      "detail": "matrix(1, 0, 0, 1, 0, -150)"
+    },
+    {
+      "name": "pixel7 portrait: 150px drag pages",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "pixel7 portrait: short slow 30px drag springs back",
+      "ok": true,
+      "detail": "tiger matrix(1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "name": "pixel7 portrait: swipe down starting on a chip -> previous",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "pixel7 portrait: swipe up starting on the name label -> next",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "pixel7 portrait: no reload or page scroll; touch-action none; overscroll none",
+      "ok": true,
+      "detail": "{\"marker\":1,\"scrollY\":0,\"touchAction\":\"none\",\"overscroll\":\"none\",\"rootOverscroll\":\"none\"}"
+    },
+    {
+      "name": "pixel7 portrait: tap Pause toggles",
+      "ok": true,
+      "detail": "Play"
+    },
+    {
+      "name": "pixel7 portrait: tap sound toggles",
+      "ok": true,
+      "detail": "true->false"
+    },
+    {
+      "name": "pixel7 portrait: tap \"Tap to hear\" handled",
+      "ok": true,
+      "detail": "button gone after tap"
+    },
+    {
+      "name": "pixel7 portrait: tap Birds chip filters",
+      "ok": true,
+      "detail": "eagle"
+    },
+    {
+      "name": "pixel7 portrait: Birds wraps down to last bird",
+      "ok": true,
+      "detail": "myna"
+    },
+    {
+      "name": "pixel7 portrait: after swipe, no auto-advance at 9s, advance by 11s",
+      "ok": true,
+      "detail": "tiger @9s=tiger @11s=elephant"
+    },
+    {
+      "name": "pixel7 portrait: no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "iphone13 landscape: starts on first",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "iphone13 landscape: swipe down on first -> last",
+      "ok": true,
+      "detail": "raspberry"
+    },
+    {
+      "name": "iphone13 landscape: swipe up on last -> first",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "iphone13 landscape: 10 swipes up, each next",
+      "ok": true,
+      "detail": "tiger,elephant,giraffe,zebra,monkey,panda,koala,kangaroo,bear,wolf"
+    },
+    {
+      "name": "iphone13 landscape: 10 swipes down, each previous",
+      "ok": true,
+      "detail": "bear,kangaroo,koala,panda,monkey,zebra,giraffe,elephant,tiger,lion"
+    },
+    {
+      "name": "iphone13 landscape: 6 rapid swipes up -> index 6",
+      "ok": true,
+      "detail": "panda"
+    },
+    {
+      "name": "iphone13 landscape: 6 rapid swipes down -> index 0",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "iphone13 landscape: track follows finger mid-drag (-150px)",
+      "ok": true,
+      "detail": "matrix(1, 0, 0, 1, 0, -150)"
+    },
+    {
+      "name": "iphone13 landscape: 150px drag pages",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "iphone13 landscape: short slow 30px drag springs back",
+      "ok": true,
+      "detail": "tiger matrix(1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "name": "iphone13 landscape: no reload or page scroll; touch-action none; overscroll none",
+      "ok": true,
+      "detail": "{\"marker\":1,\"scrollY\":0,\"touchAction\":\"none\",\"overscroll\":\"none\",\"rootOverscroll\":\"none\"}"
+    },
+    {
+      "name": "iphone13 landscape: tap wakes hidden chrome",
+      "ok": true,
+      "detail": "hidden=true shown=true"
+    },
+    {
+      "name": "iphone13 landscape: tap Pause toggles",
+      "ok": true,
+      "detail": "Play"
+    },
+    {
+      "name": "iphone13 landscape: tap sound toggles",
+      "ok": true,
+      "detail": "true->false"
+    },
+    {
+      "name": "iphone13 landscape: tap \"Tap to hear\" handled",
+      "ok": true,
+      "detail": "button gone after tap"
+    },
+    {
+      "name": "iphone13 landscape: tap Birds chip filters",
+      "ok": true,
+      "detail": "eagle"
+    },
+    {
+      "name": "iphone13 landscape: Birds wraps down to last bird",
+      "ok": true,
+      "detail": "myna"
+    },
+    {
+      "name": "iphone13 landscape: after swipe, no auto-advance at 9s, advance by 11s",
+      "ok": true,
+      "detail": "tiger @9s=tiger @11s=elephant"
+    },
+    {
+      "name": "iphone13 landscape: no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pixel7 landscape: starts on first",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "pixel7 landscape: swipe down on first -> last",
+      "ok": true,
+      "detail": "raspberry"
+    },
+    {
+      "name": "pixel7 landscape: swipe up on last -> first",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "pixel7 landscape: 10 swipes up, each next",
+      "ok": true,
+      "detail": "tiger,elephant,giraffe,zebra,monkey,panda,koala,kangaroo,bear,wolf"
+    },
+    {
+      "name": "pixel7 landscape: 10 swipes down, each previous",
+      "ok": true,
+      "detail": "bear,kangaroo,koala,panda,monkey,zebra,giraffe,elephant,tiger,lion"
+    },
+    {
+      "name": "pixel7 landscape: 6 rapid swipes up -> index 6",
+      "ok": true,
+      "detail": "panda"
+    },
+    {
+      "name": "pixel7 landscape: 6 rapid swipes down -> index 0",
+      "ok": true,
+      "detail": "lion"
+    },
+    {
+      "name": "pixel7 landscape: track follows finger mid-drag (-150px)",
+      "ok": true,
+      "detail": "matrix(1, 0, 0, 1, 0, -150)"
+    },
+    {
+      "name": "pixel7 landscape: 150px drag pages",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "pixel7 landscape: short slow 30px drag springs back",
+      "ok": true,
+      "detail": "tiger matrix(1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "name": "pixel7 landscape: no reload or page scroll; touch-action none; overscroll none",
+      "ok": true,
+      "detail": "{\"marker\":1,\"scrollY\":0,\"touchAction\":\"none\",\"overscroll\":\"none\",\"rootOverscroll\":\"none\"}"
+    },
+    {
+      "name": "pixel7 landscape: tap wakes hidden chrome",
+      "ok": true,
+      "detail": "hidden=true shown=true"
+    },
+    {
+      "name": "pixel7 landscape: tap Pause toggles",
+      "ok": true,
+      "detail": "Play"
+    },
+    {
+      "name": "pixel7 landscape: tap sound toggles",
+      "ok": true,
+      "detail": "true->false"
+    },
+    {
+      "name": "pixel7 landscape: tap \"Tap to hear\" handled",
+      "ok": true,
+      "detail": "button gone after tap"
+    },
+    {
+      "name": "pixel7 landscape: tap Birds chip filters",
+      "ok": true,
+      "detail": "eagle"
+    },
+    {
+      "name": "pixel7 landscape: Birds wraps down to last bird",
+      "ok": true,
+      "detail": "myna"
+    },
+    {
+      "name": "pixel7 landscape: after swipe, no auto-advance at 9s, advance by 11s",
+      "ok": true,
+      "detail": "tiger @9s=tiger @11s=elephant"
+    },
+    {
+      "name": "pixel7 landscape: no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: one wheel notch -> next",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "desktop: trackpad burst -> exactly one page",
+      "ok": true,
+      "detail": "elephant"
+    },
+    {
+      "name": "desktop: wheel up -> previous",
+      "ok": true,
+      "detail": "tiger"
+    },
+    {
+      "name": "desktop: ArrowDown next, ArrowUp previous, wraps",
+      "ok": true,
+      "detail": "elephant,tiger,raspberry"
+    },
+    {
+      "name": "desktop: no page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

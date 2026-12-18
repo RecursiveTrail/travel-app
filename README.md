@@ -65,6 +65,8 @@ Repo Settings → Pages → Source: **GitHub Actions**.
 
 Watch shows **one page per subject** for 10s and crossfades through its photos (10s ÷ count each). Photos are `object-fit: contain` (never cropped) over a blurred, darkened copy of the same photo.
 
+Paging on Watch is an explicit gesture pager, not native scroll-snap: pointer events on `.watch-root` (`touch-action: none`) drag a `transform` track; ≥40px or a flick pages, a shorter drag springs back, taps under 10px pass through. It wraps both ways, and any page change restarts the 10s timer. Desktop: wheel/trackpad (one page per gesture) and ↑/↓. QA: `docs/qa/swipe/qa-swipe.mjs` (real CDP touch swipes in iPhone 13 / Pixel 7 emulation).
+
 ```bash
 npm run catalog:count
 node scripts/source-catalog-images.mjs   # rebuild images[] from species articles (en + 10 languages)
