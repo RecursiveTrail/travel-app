@@ -15,7 +15,7 @@ Mobile-first static app for road-trip **place logging** and toddler **animal ree
 | `/` | Home hub — Log / Places / Watch |
 | `/log` | Native places form → Google Forms `formResponse` (when linked) |
 | `/places` | Newest-first list from published CSV (or sample fixture) |
-| `/watch` | Baby reels (≥100 catalog items, image + YouTube slides) |
+| `/watch` | Baby reels (≥100 catalog items, multi-image fade slideshow) |
 
 ## Local development
 
@@ -57,8 +57,10 @@ Repo Settings → Pages → Source: **GitHub Actions**.
 
 ## Catalog
 
-`src/data/catalog.json` — animals / birds / fruits with Wikimedia images + YouTube IDs.
+`src/data/catalog.json` — animals / birds / fruits with Wikimedia `images[]` (YouTube retired from Watch).
 
 ```bash
 npm run catalog:count
+# optional: re-expand images from Commons
+node scripts/expand-catalog-images.mjs
 ```

@@ -1,20 +1,22 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import catalogData from '../data/catalog.json'
 import type { CatalogCategory, CatalogItem } from '../data/types'
+import { itemImages } from '../data/types'
 import { speakEnThenHi } from '../lib/speech'
 
 type Filter = 'all' | CatalogCategory
-type SlideKind = 'image' | 'video'
 
 type FlatSlide = {
   key: string
   item: CatalogItem
-  kind: SlideKind
+  imageUrl: string
+  imageIndex: number
+  isFirstOfItem: boolean
 }
 
 const catalog = catalogData as CatalogItem[]
-const AUTO_A_MS = 4000
-const AUTO_B_MS = 8000
+const AUTO_MS = 10_000
+const FADE_MS = 750
 
 export function WatchPage() {
   const [filter, setFilter] = useState<Filter>('all')
@@ -24,7 +26,7 @@ export function WatchPage() {
   const scrollerRef = useRef<HTMLDivElement | null>(null)
   const touchRef = useRef(false)
   const cancelSpeech = useRef<(() => void) | null>(null)
-  const spokenFor = useRef<string | null>(null)
+  const spokenForItem = useRef<string | null>(null)
   const scrollLock = useRef(false)
 
   const items = useMemo(() => {
@@ -35,15 +37,23 @@ export function WatchPage() {
   const slides: FlatSlide[] = useMemo(() => {
     const out: FlatSlide[] = []
     for (const item of items) {
-      out.push({ key: `${item.id}-a`, item, kind: 'image' })
-      out.push({ key: `${item.id}-b`, item, kind: 'video' })
+      const imgs = itemImages(item)
+      imgs.forEach((imageUrl, imageIndex) => {
+        out.push({
+          key: `${item.id}-${imageIndex}`,
+          item,
+          imageUrl,
+          imageIndex,
+          isFirstOfItem: imageIndex === 0,
+        })
+      })
     }
     return out
   }, [items])
 
   useEffect(() => {
     setActive(0)
-    spokenFor.current = null
+    spokenForItem.current = null
     const el = scrollerRef.current
     if (el) el.scrollTop = 0
   }, [filter])
@@ -51,7 +61,7 @@ export function WatchPage() {
   const current = slides[active]
 
   const speakCurrent = useCallback(() => {
-    if (!current || current.kind !== 'image') return
+    if (!current) return
     cancelSpeech.current?.()
     try {
       cancelSpeech.current = speakEnThenHi(current.item.nameEn, current.item.nameHi)
@@ -62,12 +72,14 @@ export function WatchPage() {
   }, [current])
 
   useEffect(() => {
-    if (!current || current.kind !== 'image') {
+    if (!current) {
       cancelSpeech.current?.()
       return
     }
-    if (spokenFor.current === current.key) return
-    spokenFor.current = current.key
+    // Speak once per item when entering that item's first image page
+    if (!current.isFirstOfItem) return
+    if (spokenForItem.current === current.item.id) return
+    spokenForItem.current = current.item.id
     const t = window.setTimeout(() => speakCurrent(), 120)
     return () => window.clearTimeout(t)
   }, [current, speakCurrent])
@@ -90,10 +102,7 @@ export function WatchPage() {
 
   useEffect(() => {
     if (!slides.length || userPaused || touchRef.current) return
-    const slide = slides[active]
-    if (!slide) return
-    const ms = slide.kind === 'image' ? AUTO_A_MS : AUTO_B_MS
-    const timer = window.setTimeout(() => goTo(active + 1), ms)
+    const timer = window.setTimeout(() => goTo(active + 1), AUTO_MS)
     return () => window.clearTimeout(timer)
   }, [active, slides, userPaused, goTo])
 
@@ -104,18 +113,17 @@ export function WatchPage() {
     const idx = Math.round(el.scrollTop / h)
     const clamped = Math.max(0, Math.min(slides.length - 1, idx))
     if (clamped !== active) setActive(clamped)
-
-    // Endless: at last slide, after idle jump to first (and vice versa via auto)
-    if (clamped === slides.length - 1 && el.scrollTop > (slides.length - 1) * h - 2) {
-      // stay; auto-advance wraps via goTo
-    }
   }
 
+  // Prefetch next 1–2 images
   useEffect(() => {
-    const next = slides[(active + 1) % Math.max(slides.length, 1)]
-    if (!next) return
-    const img = new Image()
-    img.src = next.item.imageUrl
+    if (!slides.length) return
+    for (let offset = 1; offset <= 2; offset++) {
+      const next = slides[(active + offset) % slides.length]
+      if (!next?.imageUrl) continue
+      const img = new Image()
+      img.src = next.imageUrl
+    }
   }, [active, slides])
 
   if (!slides.length) {
@@ -169,23 +177,18 @@ export function WatchPage() {
           window.setTimeout(() => setUserPaused(false), 1800)
         }}
       >
-        {slides.map((slide, i) => {
-          const near = Math.abs(i - active) <= 1
-          return (
-            <section className="reel-slide" key={slide.key} data-kind={slide.kind}>
-              {slide.kind === 'image' ? (
-                <ImageSlide
-                  item={slide.item}
-                  active={i === active}
-                  onReplay={speakCurrent}
-                  needsGesture={needsGesture && i === active}
-                />
-              ) : (
-                <VideoSlide item={slide.item} mount={near && i === active} />
-              )}
-            </section>
-          )
-        })}
+        {slides.map((slide, i) => (
+          <section className="reel-slide" key={slide.key}>
+            <ImageSlide
+              key={slide.key}
+              item={slide.item}
+              imageUrl={slide.imageUrl}
+              active={i === active}
+              onReplay={speakCurrent}
+              needsGesture={needsGesture && i === active}
+            />
+          </section>
+        ))}
       </div>
 
       <style>{`
@@ -235,21 +238,30 @@ export function WatchPage() {
 
 function ImageSlide({
   item,
+  imageUrl,
   active,
   onReplay,
   needsGesture,
 }: {
   item: CatalogItem
+  imageUrl: string
   active: boolean
   onReplay: () => void
   needsGesture: boolean
 }) {
   const [failed, setFailed] = useState(false)
+
   return (
-    <div className="img-slide" onClick={onReplay} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && onReplay()}>
+    <div
+      className={`img-slide${active ? ' is-active' : ''}`}
+      onClick={onReplay}
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => e.key === 'Enter' && onReplay()}
+    >
       {!failed ? (
         <img
-          src={item.imageUrl}
+          src={imageUrl}
           alt={item.nameEn}
           loading={active ? 'eager' : 'lazy'}
           referrerPolicy="no-referrer"
@@ -263,7 +275,14 @@ function ImageSlide({
       <div className="img-labels">
         <h2 className="name-en">{item.nameEn}</h2>
         <p className="name-hi">{item.nameHi}</p>
-        <button type="button" className="btn btn-ghost" onClick={(e) => { e.stopPropagation(); onReplay() }}>
+        <button
+          type="button"
+          className="btn btn-ghost"
+          onClick={(e) => {
+            e.stopPropagation()
+            onReplay()
+          }}
+        >
           {needsGesture ? 'Tap to hear' : 'Replay'}
         </button>
       </div>
@@ -281,6 +300,12 @@ function ImageSlide({
           width: 100%;
           height: 100%;
           object-fit: cover;
+          opacity: 0;
+          transition: opacity ${FADE_MS}ms ease;
+        }
+        .img-slide.is-active img,
+        .img-slide.is-active .img-fallback {
+          opacity: 1;
         }
         .img-fallback {
           display: grid;
@@ -298,7 +323,13 @@ function ImageSlide({
           padding: 1rem 1.25rem;
           background: linear-gradient(transparent, rgba(15,31,24,0.92));
           text-align: center;
-          animation: fadeIn 0.45s ease;
+          opacity: 0;
+          transform: translateY(8px);
+          transition: opacity ${FADE_MS}ms ease, transform ${FADE_MS}ms ease;
+        }
+        .img-slide.is-active .img-labels {
+          opacity: 1;
+          transform: none;
         }
         .name-en {
           margin: 0;
@@ -310,89 +341,6 @@ function ImageSlide({
           margin: 0.35rem 0 0.85rem;
           font-size: clamp(1.4rem, 6vw, 2.2rem);
           opacity: 0.92;
-        }
-        @keyframes fadeIn {
-          from { opacity: 0; transform: translateY(8px); }
-          to { opacity: 1; transform: none; }
-        }
-      `}</style>
-    </div>
-  )
-}
-
-function VideoSlide({ item, mount }: { item: CatalogItem; mount: boolean }) {
-  const [playing, setPlaying] = useState(false)
-  const src = `https://www.youtube-nocookie.com/embed/${item.youtubeId}?playsinline=1&rel=0&modestbranding=1`
-
-  useEffect(() => {
-    if (!mount) setPlaying(false)
-  }, [mount])
-
-  return (
-    <div className="vid-slide">
-      {mount && playing ? (
-        <iframe
-          title={item.youtubeTitle || item.nameEn}
-          src={`${src}&autoplay=1&mute=1`}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-        />
-      ) : (
-        <button type="button" className="yt-fallback" onClick={() => setPlaying(true)}>
-          <img
-            src={`https://i.ytimg.com/vi/${item.youtubeId}/hqdefault.jpg`}
-            alt=""
-            loading="lazy"
-            referrerPolicy="no-referrer"
-          />
-          <span className="play-big">▶</span>
-          <span className="yt-caption">{item.nameEn}</span>
-        </button>
-      )}
-      <style>{`
-        .vid-slide {
-          height: 100%;
-          background: #000;
-          display: grid;
-        }
-        .vid-slide iframe {
-          width: 100%;
-          height: 100%;
-          border: 0;
-        }
-        .yt-fallback {
-          position: relative;
-          border: 0;
-          padding: 0;
-          margin: 0;
-          background: #000;
-          color: #fff;
-          cursor: pointer;
-          min-height: 100%;
-          width: 100%;
-        }
-        .yt-fallback img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          opacity: 0.85;
-        }
-        .play-big {
-          position: absolute;
-          inset: 0;
-          display: grid;
-          place-items: center;
-          font-size: 4rem;
-          text-shadow: 0 4px 20px rgba(0,0,0,0.5);
-        }
-        .yt-caption {
-          position: absolute;
-          left: 0;
-          right: 0;
-          bottom: calc(var(--nav-h) + 1.25rem);
-          font-family: var(--font-display);
-          font-size: clamp(1.8rem, 7vw, 2.8rem);
-          text-align: center;
         }
       `}</style>
     </div>

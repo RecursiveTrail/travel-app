@@ -62,7 +62,7 @@ Parent is on a road trip starting immediately and needs (1) a fast mobile way to
 
 1. From Home tap **Watch** (reels).
 2. Full-viewport vertical feed; auto-advances; swipe up/down works.
-3. Per creature: Slide A (image + big EN + HI labels + spoken names) → Slide B (muted-capable YouTube embed / thumbnail+play for autoplay policies).
+3. Per creature: multi-image fade slideshow (see superseding reels slideshow requirements). YouTube retired from Watch.
 4. Feed loops endlessly; category chips optional filter (All / Animals / Birds / Fruits) — default All.
 
 ## Form & Sheet schema (Places)

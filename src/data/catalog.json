@@ -4,1049 +4,1455 @@
     "category": "animal",
     "nameEn": "Lion",
     "nameHi": "शेर",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20leo%20(male).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lion%20waiting%20in%20Namibia.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20leo%20at%20Zurich%20Zoo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Asiatic%20lion.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20leo%20(male).jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Panthera leo (male).jpg",
-    "youtubeId": "uqWZ72rJ0mM",
-    "youtubeTitle": "Lion for kids"
+    "imageAttribution": "Wikimedia Commons — Panthera leo (male).jpg"
   },
   {
     "id": "tiger",
     "category": "animal",
     "nameEn": "Tiger",
     "nameHi": "बाघ",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20tigris%20tigris.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Siberian%20Tiger%20by%20Sergiy%20Yeliseev%20from%20Moscow%20Russia.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20tigris%20altaica%2013%20-%20Buffalo%20Zoo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bengal%20tiger.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20tigris%20tigris.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Panthera tigris tigris.jpg",
-    "youtubeId": "nT_DQN5XmPY",
-    "youtubeTitle": "Tiger for kids"
+    "imageAttribution": "Wikimedia Commons — Panthera tigris tigris.jpg"
   },
   {
     "id": "elephant",
     "category": "animal",
     "nameEn": "Elephant",
     "nameHi": "हाथी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Elephant%20at%20Amboseli.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20bush%20elephant.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Asian%20Elephant%20-%20Melbourne%20Zoo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant%20near%20ndutu.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Elephant%20at%20Amboseli.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — African Elephant at Amboseli.jpg",
-    "youtubeId": "ScMzIvxBSi4",
-    "youtubeTitle": "Elephant for kids"
+    "imageAttribution": "Wikimedia Commons — African Elephant at Amboseli.jpg"
   },
   {
     "id": "giraffe",
     "category": "animal",
     "nameEn": "Giraffe",
     "nameHi": "जिराफ़",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffe%20standing.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffe%20reticulated.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masai%20Giraffe.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffa%20camelopardalis.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffe%20standing.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Giraffe standing.jpg",
-    "youtubeId": "M7lc1UVf-VE",
-    "youtubeTitle": "Giraffe for kids"
+    "imageAttribution": "Wikimedia Commons — Giraffe standing.jpg"
   },
   {
     "id": "zebra",
     "category": "animal",
     "nameEn": "Zebra",
     "nameHi": "ज़ेबरा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20quagga.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Plains%20Zebra%20Equus%20quagga.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20quagga%20burchellii%20-%20Etosha%202015.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Zebra%20Botswana.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20quagga.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Equus quagga.jpg",
-    "youtubeId": "aqz-KE-bpKQ",
-    "youtubeTitle": "Zebra for kids"
+    "imageAttribution": "Wikimedia Commons — Equus quagga.jpg"
   },
   {
     "id": "monkey",
     "category": "animal",
     "nameEn": "Monkey",
     "nameHi": "बंदर",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rhesus%20Macaque.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Crab-eating%20macaque%20(Macaca%20fascicularis).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Barbary%20macaque.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese%20macaque.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhesus%20Macaque.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Rhesus Macaque.jpg",
-    "youtubeId": "LXb3EKWsInQ",
-    "youtubeTitle": "Monkey for kids"
+    "imageAttribution": "Wikimedia Commons — Rhesus Macaque.jpg"
   },
   {
     "id": "panda",
     "category": "animal",
     "nameEn": "Panda",
     "nameHi": "पाण्डा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Panda%202004-03-19.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ailuropoda%20melanoleuca%20Portrait.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Panda%20eating%20bamboo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Panda%20Cub%20sitting.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Panda%202004-03-19.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Giant Panda 2004-03-19.jpg",
-    "youtubeId": "C0DPdy98e4c",
-    "youtubeTitle": "Panda for kids"
+    "imageAttribution": "Wikimedia Commons — Giant Panda 2004-03-19.jpg"
   },
   {
     "id": "koala",
     "category": "animal",
     "nameEn": "Koala",
     "nameHi": "कोआला",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20climbing%20tree.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Phascolarctos%20cinereus%20-%20Brisbane.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20(Phascolarctos%20cinereus).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping%20koala.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Koala%20climbing%20tree.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Koala climbing tree.jpg",
-    "youtubeId": "eIho2S0ZahI",
-    "youtubeTitle": "Koala for kids"
+    "imageAttribution": "Wikimedia Commons — Koala climbing tree.jpg"
   },
   {
     "id": "kangaroo",
     "category": "animal",
     "nameEn": "Kangaroo",
     "nameHi": "कंगारू",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20grey%20kangaroo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20kangaroo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Macropus%20giganteus%20Zoo.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20grey%20kangaroo.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Eastern grey kangaroo.jpg",
-    "youtubeId": "IlU-zDU6aQ0",
-    "youtubeTitle": "Kangaroo for kids"
+    "imageAttribution": "Wikimedia Commons — Eastern grey kangaroo.jpg"
   },
   {
     "id": "bear",
     "category": "animal",
     "nameEn": "Bear",
     "nameHi": "भालू",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20bear.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ursus%20arctos%20-%20Norway.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20black%20bear.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grizzly%20Bear%20Yellowstone.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20bear.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Brown bear.jpg",
-    "youtubeId": "tgbNymZ7vqY",
-    "youtubeTitle": "Bear for kids"
+    "imageAttribution": "Wikimedia Commons — Brown bear.jpg"
   },
   {
     "id": "wolf",
     "category": "animal",
     "nameEn": "Wolf",
     "nameHi": "भेड़िया",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Canis%20lupus%20laying.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Gray%20Wolf%20Portrait.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Canis%20lupus%20occidentalis.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Arctic%20wolf.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Canis%20lupus%20laying.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Canis lupus laying.jpg",
-    "youtubeId": "hTWKbfoikeg",
-    "youtubeTitle": "Wolf for kids"
+    "imageAttribution": "Wikimedia Commons — Canis lupus laying.jpg"
   },
   {
     "id": "fox",
     "category": "animal",
     "nameEn": "Fox",
     "nameHi": "लोमड़ी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes%20vulpes%20sitting.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fox%20(Vulpes%20vulpes).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Arctic%20fox.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes%20vulpes%20sitting.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Vulpes vulpes sitting.jpg",
-    "youtubeId": "ktvTqknDobU",
-    "youtubeTitle": "Fox for kids"
+    "imageAttribution": "Wikimedia Commons — Vulpes vulpes sitting.jpg"
   },
   {
     "id": "deer",
     "category": "animal",
     "nameEn": "Deer",
     "nameHi": "हिरण",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cervus%20elaphus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White-tailed%20deer.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20deer%20stag.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Fallow%20deer.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cervus%20elaphus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Cervus elaphus.jpg",
-    "youtubeId": "YQHsXMglC9A",
-    "youtubeTitle": "Deer for kids"
+    "imageAttribution": "Wikimedia Commons — Cervus elaphus.jpg"
   },
   {
     "id": "rabbit",
     "category": "animal",
     "nameEn": "Rabbit",
     "nameHi": "खरगोश",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oryctolagus%20cuniculus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20rabbit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oryctolagus%20cuniculus1.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20rabbit.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oryctolagus%20cuniculus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Oryctolagus cuniculus.jpg",
-    "youtubeId": "OPf0YbXqDm0",
-    "youtubeTitle": "Rabbit for kids"
+    "imageAttribution": "Wikimedia Commons — Oryctolagus cuniculus.jpg"
   },
   {
     "id": "squirrel",
     "category": "animal",
     "nameEn": "Squirrel",
     "nameHi": "गिलहरी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sciurus%20vulgaris.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20Gray%20Squirrel.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20squirrel.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sciurus%20carolinensis.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sciurus%20vulgaris.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Sciurus vulgaris.jpg",
-    "youtubeId": "fJ9rUzIMcZQ",
-    "youtubeTitle": "Squirrel for kids"
+    "imageAttribution": "Wikimedia Commons — Sciurus vulgaris.jpg"
   },
   {
     "id": "hedgehog",
     "category": "animal",
     "nameEn": "Hedgehog",
     "nameHi": "कांटेदार चूहा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Erinaceus%20europaeus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/West%20European%20hedgehog.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Erinaceus%20europaeus%202.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hedgehog%20curled.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erinaceus%20europaeus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Erinaceus europaeus.jpg",
-    "youtubeId": "3JZ_D3ELwOQ",
-    "youtubeTitle": "Hedgehog for kids"
+    "imageAttribution": "Wikimedia Commons — Erinaceus europaeus.jpg"
   },
   {
     "id": "hippo",
     "category": "animal",
     "nameEn": "Hippo",
     "nameHi": "दरियाई घोड़ा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippopotamus%20amphibius.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippo%20yawn.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippopotamus%20amphibius%20in%20the%20water.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hippo%20Kenya.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippopotamus%20amphibius.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Hippopotamus amphibius.jpg",
-    "youtubeId": "kJQP7kiw5Fk",
-    "youtubeTitle": "Hippo for kids"
+    "imageAttribution": "Wikimedia Commons — Hippopotamus amphibius.jpg"
   },
   {
     "id": "rhino",
     "category": "animal",
     "nameEn": "Rhino",
     "nameHi": "गैंडा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rhinoceros%20unicornis.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20rhinoceros.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20rhinoceros.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Rhinoceros.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhinoceros%20unicornis.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Rhinoceros unicornis.jpg",
-    "youtubeId": "RgKAFK5djSk",
-    "youtubeTitle": "Rhino for kids"
+    "imageAttribution": "Wikimedia Commons — Rhinoceros unicornis.jpg"
   },
   {
     "id": "camel",
     "category": "animal",
     "nameEn": "Camel",
     "nameHi": "ऊंट",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Camelus%20dromedarius.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bactrian%20camel.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromedary%20camel.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Camelus%20bactrianus.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Camelus%20dromedarius.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Camelus dromedarius.jpg",
-    "youtubeId": "60ItHLz5WEA",
-    "youtubeTitle": "Camel for kids"
+    "imageAttribution": "Wikimedia Commons — Camelus dromedarius.jpg"
   },
   {
     "id": "horse",
     "category": "animal",
     "nameEn": "Horse",
     "nameHi": "घोड़ा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Horse%20in%20Iceland.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Arabian%20horse.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Horse%20galloping.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20horse.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Horse%20in%20Iceland.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Horse in Iceland.jpg",
-    "youtubeId": "2Vv-BfVoq4g",
-    "youtubeTitle": "Horse for kids"
+    "imageAttribution": "Wikimedia Commons — Horse in Iceland.jpg"
   },
   {
     "id": "donkey",
     "category": "animal",
     "nameEn": "Donkey",
     "nameHi": "गधा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20asinus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Donkey%201.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Burro.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Asinara%20donkey.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Equus%20asinus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Equus asinus.jpg",
-    "youtubeId": "pXRviuFVAaw",
-    "youtubeTitle": "Donkey for kids"
+    "imageAttribution": "Wikimedia Commons — Equus asinus.jpg"
   },
   {
     "id": "cow",
     "category": "animal",
     "nameEn": "Cow",
     "nameHi": "गाय",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cow%20female%20black%20white.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Holstein%20Friesian%20cattle.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20Swiss%20cow.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dairy%20cows.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cow%20female%20black%20white.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Cow female black white.jpg",
-    "youtubeId": "e-ORhEE9VVg",
-    "youtubeTitle": "Cow for kids"
+    "imageAttribution": "Wikimedia Commons — Cow female black white.jpg"
   },
   {
     "id": "buffalo",
     "category": "animal",
     "nameEn": "Buffalo",
     "nameHi": "भैंस",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Water%20buffalo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bubalus%20bubalis.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cape%20buffalo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Water%20buffalo%20in%20India.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Water%20buffalo.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Water buffalo.jpg",
-    "youtubeId": "CQYypEQE7q8",
-    "youtubeTitle": "Buffalo for kids"
+    "imageAttribution": "Wikimedia Commons — Water buffalo.jpg"
   },
   {
     "id": "goat",
     "category": "animal",
     "nameEn": "Goat",
     "nameHi": "बकरी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Goat%20portrait.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20goat.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Alpine%20goat.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Boer%20goat.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goat%20portrait.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Goat portrait.jpg",
-    "youtubeId": "jNQXAC9IVRw",
-    "youtubeTitle": "Goat for kids"
+    "imageAttribution": "Wikimedia Commons — Goat portrait.jpg"
   },
   {
     "id": "sheep",
     "category": "animal",
     "nameEn": "Sheep",
     "nameHi": "भेड़",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20sheep.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Merino%20sheep.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sheep%20flock.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dorset%20Horn%20sheep.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20sheep.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Domestic sheep.jpg",
-    "youtubeId": "L_jWHffIx5E",
-    "youtubeTitle": "Sheep for kids"
+    "imageAttribution": "Wikimedia Commons — Domestic sheep.jpg"
   },
   {
     "id": "pig",
     "category": "animal",
     "nameEn": "Pig",
     "nameHi": "सूअर",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sus%20scrofa%20domesticus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic%20pig.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sus%20scrofa%20domesticus%20head.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Piglet.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sus%20scrofa%20domesticus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Sus scrofa domesticus.jpg",
-    "youtubeId": "uqWZ72rJ0mM",
-    "youtubeTitle": "Pig for kids"
+    "imageAttribution": "Wikimedia Commons — Sus scrofa domesticus.jpg"
   },
   {
     "id": "dog",
     "category": "animal",
     "nameEn": "Dog",
     "nameHi": "कुत्ता",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20retriever%20smiling.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Labrador%20Retriever.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/German%20Shepherd%20Dog.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Beagle%20puppy.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20retriever%20smiling.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Golden retriever smiling.jpg",
-    "youtubeId": "nT_DQN5XmPY",
-    "youtubeTitle": "Dog for kids"
+    "imageAttribution": "Wikimedia Commons — Golden retriever smiling.jpg"
   },
   {
     "id": "cat",
     "category": "animal",
     "nameEn": "Cat",
     "nameHi": "बिल्ली",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20poster%201.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Felis%20catus-cat%20on%20snow.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Orange%20tabby%20cat.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20December%202006-1.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cat%20poster%201.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Cat poster 1.jpg",
-    "youtubeId": "ScMzIvxBSi4",
-    "youtubeTitle": "Cat for kids"
+    "imageAttribution": "Wikimedia Commons — Cat poster 1.jpg"
   },
   {
     "id": "mouse",
     "category": "animal",
     "nameEn": "Mouse",
     "nameHi": "चूहा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/House%20mouse.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%20musculus%20domesticus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wood%20mouse.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Field%20mouse.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20mouse.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — House mouse.jpg",
-    "youtubeId": "M7lc1UVf-VE",
-    "youtubeTitle": "Mouse for kids"
+    "imageAttribution": "Wikimedia Commons — House mouse.jpg"
   },
   {
     "id": "hamster",
     "category": "animal",
     "nameEn": "Hamster",
     "nameHi": "हैम्स्टर",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20hamster.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Syrian%20hamster.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Campbells%20dwarf%20hamster.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hamster%20eating.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20hamster.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Golden hamster.jpg",
-    "youtubeId": "aqz-KE-bpKQ",
-    "youtubeTitle": "Hamster for kids"
+    "imageAttribution": "Wikimedia Commons — Golden hamster.jpg"
   },
   {
     "id": "otter",
     "category": "animal",
     "nameEn": "Otter",
     "nameHi": "ऊदबिलाव",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lutra%20lutra.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/North%20American%20river%20otter.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Asian%20small-clawed%20otter.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sea%20otter.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lutra%20lutra.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Lutra lutra.jpg",
-    "youtubeId": "LXb3EKWsInQ",
-    "youtubeTitle": "Otter for kids"
+    "imageAttribution": "Wikimedia Commons — Lutra lutra.jpg"
   },
   {
     "id": "seal",
     "category": "animal",
     "nameEn": "Seal",
     "nameHi": "सील",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor%20seal.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Weddell%20seal.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grey%20seal.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor%20seal%20California.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harbor%20seal.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Harbor seal.jpg",
-    "youtubeId": "C0DPdy98e4c",
-    "youtubeTitle": "Seal for kids"
+    "imageAttribution": "Wikimedia Commons — Harbor seal.jpg"
   },
   {
     "id": "dolphin",
     "category": "animal",
     "nameEn": "Dolphin",
     "nameHi": "डॉल्फ़िन",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bottlenose%20dolphin.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20bottlenose%20dolphin.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Spinner%20dolphin.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dolphin%20jump.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bottlenose%20dolphin.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Bottlenose dolphin.jpg",
-    "youtubeId": "eIho2S0ZahI",
-    "youtubeTitle": "Dolphin for kids"
+    "imageAttribution": "Wikimedia Commons — Bottlenose dolphin.jpg"
   },
   {
     "id": "whale",
     "category": "animal",
     "nameEn": "Whale",
     "nameHi": "व्हेल",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Humpback%20whale%20breaching.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20whale.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Orca.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sperm%20whale.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Humpback%20whale%20breaching.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Humpback whale breaching.jpg",
-    "youtubeId": "IlU-zDU6aQ0",
-    "youtubeTitle": "Whale for kids"
+    "imageAttribution": "Wikimedia Commons — Humpback whale breaching.jpg"
   },
   {
     "id": "shark",
     "category": "animal",
     "nameEn": "Shark",
     "nameHi": "शार्क",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20white%20shark.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Whale%20shark.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tiger%20shark.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hammerhead%20shark.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20white%20shark.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Great white shark.jpg",
-    "youtubeId": "tgbNymZ7vqY",
-    "youtubeTitle": "Shark for kids"
+    "imageAttribution": "Wikimedia Commons — Great white shark.jpg"
   },
   {
     "id": "turtle",
     "category": "animal",
     "nameEn": "Turtle",
     "nameHi": "कछुआ",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20turtle%20swimming.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hawksbill%20turtle.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Loggerhead%20sea%20turtle.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Box%20turtle.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20turtle%20swimming.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Green turtle swimming.jpg",
-    "youtubeId": "hTWKbfoikeg",
-    "youtubeTitle": "Turtle for kids"
+    "imageAttribution": "Wikimedia Commons — Green turtle swimming.jpg"
   },
   {
     "id": "frog",
     "category": "animal",
     "nameEn": "Frog",
     "nameHi": "मेंढक",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20frog.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tree%20frog.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Poison%20dart%20frog.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20bullfrog.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20frog.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Common frog.jpg",
-    "youtubeId": "ktvTqknDobU",
-    "youtubeTitle": "Frog for kids"
+    "imageAttribution": "Wikimedia Commons — Common frog.jpg"
   },
   {
     "id": "crocodile",
     "category": "animal",
     "nameEn": "Crocodile",
     "nameHi": "मगरमच्छ",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Nile%20crocodile.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Saltwater%20crocodile.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20crocodile.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Crocodylus%20niloticus.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nile%20crocodile.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Nile crocodile.jpg",
-    "youtubeId": "YQHsXMglC9A",
-    "youtubeTitle": "Crocodile for kids"
+    "imageAttribution": "Wikimedia Commons — Nile crocodile.jpg"
   },
   {
     "id": "snake",
     "category": "animal",
     "nameEn": "Snake",
     "nameHi": "साँप",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20tree%20python.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ball%20python.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/King%20cobra.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Corn%20snake.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20tree%20python.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Green tree python.jpg",
-    "youtubeId": "OPf0YbXqDm0",
-    "youtubeTitle": "Snake for kids"
+    "imageAttribution": "Wikimedia Commons — Green tree python.jpg"
   },
   {
     "id": "lizard",
     "category": "animal",
     "nameEn": "Lizard",
     "nameHi": "छिपकली",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lacerta%20agilis.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20iguana.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Monitor%20lizard.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Gecko.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lacerta%20agilis.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Lacerta agilis.jpg",
-    "youtubeId": "fJ9rUzIMcZQ",
-    "youtubeTitle": "Lizard for kids"
+    "imageAttribution": "Wikimedia Commons — Lacerta agilis.jpg"
   },
   {
     "id": "chameleon",
     "category": "animal",
     "nameEn": "Chameleon",
     "nameHi": "गिरगिट",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chamaeleo%20calyptratus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Panther%20chameleon.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Veiled%20chameleon.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jackson%20chameleon.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chamaeleo%20calyptratus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Chamaeleo calyptratus.jpg",
-    "youtubeId": "3JZ_D3ELwOQ",
-    "youtubeTitle": "Chameleon for kids"
+    "imageAttribution": "Wikimedia Commons — Chamaeleo calyptratus.jpg"
   },
   {
     "id": "penguin",
     "category": "animal",
     "nameEn": "Penguin",
     "nameHi": "पेंगुइन",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Emperor%20penguins.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Adelie%20Penguin.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Penguin.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chinstrap%20Penguin.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emperor%20penguins.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Emperor penguins.jpg",
-    "youtubeId": "kJQP7kiw5Fk",
-    "youtubeTitle": "Penguin for kids"
+    "imageAttribution": "Wikimedia Commons — Emperor penguins.jpg"
   },
   {
     "id": "cheetah",
     "category": "animal",
     "nameEn": "Cheetah",
     "nameHi": "चीता",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20Kruger.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Acinonyx%20jubatus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20cubs.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20running.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah%20Kruger.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Cheetah Kruger.jpg",
-    "youtubeId": "RgKAFK5djSk",
-    "youtubeTitle": "Cheetah for kids"
+    "imageAttribution": "Wikimedia Commons — Cheetah Kruger.jpg"
   },
   {
     "id": "leopard",
     "category": "animal",
     "nameEn": "Leopard",
     "nameHi": "तेंदुआ",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20leopard.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20leopard.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Snow%20leopard.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Leopard%20Namibia.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20leopard.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — African leopard.jpg",
-    "youtubeId": "60ItHLz5WEA",
-    "youtubeTitle": "Leopard for kids"
+    "imageAttribution": "Wikimedia Commons — African leopard.jpg"
   },
   {
     "id": "jaguar",
     "category": "animal",
     "nameEn": "Jaguar",
     "nameHi": "जैगुआर",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20head%20shot.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20(Panthera%20onca).jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20Pantanal.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera%20onca%20at%20the%20Toronto%20Zoo.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar%20head%20shot.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Jaguar head shot.jpg",
-    "youtubeId": "2Vv-BfVoq4g",
-    "youtubeTitle": "Jaguar for kids"
+    "imageAttribution": "Wikimedia Commons — Jaguar head shot.jpg"
   },
   {
     "id": "eagle",
     "category": "bird",
     "nameEn": "Eagle",
     "nameHi": "चील",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20Eagle%20Portrait.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Eagle.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20eagle%20in%20flight.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White-tailed%20Eagle.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bald%20Eagle%20Portrait.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Bald Eagle Portrait.jpg",
-    "youtubeId": "LXb3EKWsInQ",
-    "youtubeTitle": "Eagle for kids"
+    "imageAttribution": "Wikimedia Commons — Bald Eagle Portrait.jpg"
   },
   {
     "id": "owl",
     "category": "bird",
     "nameEn": "Owl",
     "nameHi": "उल्लू",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Athene%20noctua.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Grey%20Owl.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Barn%20Owl.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Snowy%20Owl.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Athene%20noctua.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Athene noctua.jpg",
-    "youtubeId": "C0DPdy98e4c",
-    "youtubeTitle": "Owl for kids"
+    "imageAttribution": "Wikimedia Commons — Athene noctua.jpg"
   },
   {
     "id": "parrot",
     "category": "bird",
     "nameEn": "Parrot",
     "nameHi": "तोता",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ara%20ararauna.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Ara ararauna.jpg",
-    "youtubeId": "eIho2S0ZahI",
-    "youtubeTitle": "Parrot for kids"
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/African%20grey%20parrot.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon%20parrot.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Budgerigar.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ara%20ararauna.jpg?width=900"
+    ],
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20grey%20parrot.jpg?width=900",
+    "imageAttribution": "Wikimedia Commons — Ara ararauna.jpg"
   },
   {
     "id": "peacock",
     "category": "bird",
     "nameEn": "Peacock",
     "nameHi": "मोर",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peacock%20with%20open%20feathers.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian%20Peafowl.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peafowl%20display.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pavo%20cristatus.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peacock%20with%20open%20feathers.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Peacock with open feathers.jpg",
-    "youtubeId": "IlU-zDU6aQ0",
-    "youtubeTitle": "Peacock for kids"
+    "imageAttribution": "Wikimedia Commons — Peacock with open feathers.jpg"
   },
   {
     "id": "sparrow",
     "category": "bird",
     "nameEn": "Sparrow",
     "nameHi": "गौरैया",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Passer%20domesticus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/House%20Sparrow%20male.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tree%20sparrow.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20Tree%20Sparrow.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Passer%20domesticus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Passer domesticus.jpg",
-    "youtubeId": "tgbNymZ7vqY",
-    "youtubeTitle": "Sparrow for kids"
+    "imageAttribution": "Wikimedia Commons — Passer domesticus.jpg"
   },
   {
     "id": "crow",
     "category": "bird",
     "nameEn": "Crow",
     "nameHi": "कौआ",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corone.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Crow.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion%20Crow.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hooded%20Crow.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corone.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Corvus corone.jpg",
-    "youtubeId": "hTWKbfoikeg",
-    "youtubeTitle": "Crow for kids"
+    "imageAttribution": "Wikimedia Commons — Corvus corone.jpg"
   },
   {
     "id": "pigeon",
     "category": "bird",
     "nameEn": "Pigeon",
     "nameHi": "कबूतर",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Columba%20livia.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rock%20dove.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Feral%20pigeon.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wood%20pigeon.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Columba%20livia.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Columba livia.jpg",
-    "youtubeId": "ktvTqknDobU",
-    "youtubeTitle": "Pigeon for kids"
+    "imageAttribution": "Wikimedia Commons — Columba livia.jpg"
   },
   {
     "id": "duck",
     "category": "bird",
     "nameEn": "Duck",
     "nameHi": "बत्तख",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mallard%20duck.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wood%20duck.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mandarin%20duck.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peking%20duck.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mallard%20duck.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Mallard duck.jpg",
-    "youtubeId": "YQHsXMglC9A",
-    "youtubeTitle": "Duck for kids"
+    "imageAttribution": "Wikimedia Commons — Mallard duck.jpg"
   },
   {
     "id": "swan",
     "category": "bird",
     "nameEn": "Swan",
     "nameHi": "हंस",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mute%20swan.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20swan.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Whooper%20swan.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Trumpeter%20swan.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mute%20swan.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Mute swan.jpg",
-    "youtubeId": "OPf0YbXqDm0",
-    "youtubeTitle": "Swan for kids"
+    "imageAttribution": "Wikimedia Commons — Mute swan.jpg"
   },
   {
     "id": "goose",
     "category": "bird",
     "nameEn": "Goose",
     "nameHi": "हंस पक्षी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Greylag%20goose.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Canada%20goose.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian%20goose.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Snow%20goose.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Greylag%20goose.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Greylag goose.jpg",
-    "youtubeId": "fJ9rUzIMcZQ",
-    "youtubeTitle": "Goose for kids"
+    "imageAttribution": "Wikimedia Commons — Greylag goose.jpg"
   },
   {
     "id": "hen",
     "category": "bird",
     "nameEn": "Hen",
     "nameHi": "मुर्गी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Gallus%20gallus%20domesticus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken%20white.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rhode%20Island%20Red%20chicken.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hen%20with%20chicks.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gallus%20gallus%20domesticus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Gallus gallus domesticus.jpg",
-    "youtubeId": "3JZ_D3ELwOQ",
-    "youtubeTitle": "Hen for kids"
+    "imageAttribution": "Wikimedia Commons — Gallus gallus domesticus.jpg"
   },
   {
     "id": "rooster",
     "category": "bird",
     "nameEn": "Rooster",
     "nameHi": "मुर्गा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster%20portrait.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Junglefowl%20rooster.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster%20crowing.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sicilian%20Buttercup%20rooster.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooster%20portrait.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Rooster portrait.jpg",
-    "youtubeId": "kJQP7kiw5Fk",
-    "youtubeTitle": "Rooster for kids"
+    "imageAttribution": "Wikimedia Commons — Rooster portrait.jpg"
   },
   {
     "id": "flamingo",
     "category": "bird",
     "nameEn": "Flamingo",
     "nameHi": "फ्लेमिंगो",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Flamingo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Greater%20Flamingo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chilean%20flamingo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Flamingo%20flock.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Flamingo.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — American Flamingo.jpg",
-    "youtubeId": "RgKAFK5djSk",
-    "youtubeTitle": "Flamingo for kids"
+    "imageAttribution": "Wikimedia Commons — American Flamingo.jpg"
   },
   {
     "id": "pelican",
     "category": "bird",
     "nameEn": "Pelican",
     "nameHi": "हवासील",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pelecanus%20onocrotalus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20pelican.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20white%20pelican.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dalmatian%20pelican.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelecanus%20onocrotalus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Pelecanus onocrotalus.jpg",
-    "youtubeId": "60ItHLz5WEA",
-    "youtubeTitle": "Pelican for kids"
+    "imageAttribution": "Wikimedia Commons — Pelecanus onocrotalus.jpg"
   },
   {
     "id": "crane",
     "category": "bird",
     "nameEn": "Crane",
     "nameHi": "सारस",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grus%20grus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sandhill%20Crane.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Whooping%20Crane.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red-crowned%20Crane.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grus%20grus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Grus grus.jpg",
-    "youtubeId": "2Vv-BfVoq4g",
-    "youtubeTitle": "Crane for kids"
+    "imageAttribution": "Wikimedia Commons — Grus grus.jpg"
   },
   {
     "id": "stork",
     "category": "bird",
     "nameEn": "Stork",
     "nameHi": "सारस बगुला",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ciconia%20ciconia.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20Stork.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Marabou%20stork.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wood%20stork.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciconia%20ciconia.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Ciconia ciconia.jpg",
-    "youtubeId": "pXRviuFVAaw",
-    "youtubeTitle": "Stork for kids"
+    "imageAttribution": "Wikimedia Commons — Ciconia ciconia.jpg"
   },
   {
     "id": "heron",
     "category": "bird",
     "nameEn": "Heron",
     "nameHi": "बगुला",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grey%20Heron.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Blue%20Heron.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Black-crowned%20Night%20Heron.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Purple%20Heron.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grey%20Heron.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Grey Heron.jpg",
-    "youtubeId": "e-ORhEE9VVg",
-    "youtubeTitle": "Heron for kids"
+    "imageAttribution": "Wikimedia Commons — Grey Heron.jpg"
   },
   {
     "id": "kingfisher",
     "category": "bird",
     "nameEn": "Kingfisher",
     "nameHi": "किलकिला",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Kingfisher.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Belted%20Kingfisher.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sacred%20Kingfisher.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White-throated%20Kingfisher.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Kingfisher.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Common Kingfisher.jpg",
-    "youtubeId": "CQYypEQE7q8",
-    "youtubeTitle": "Kingfisher for kids"
+    "imageAttribution": "Wikimedia Commons — Common Kingfisher.jpg"
   },
   {
     "id": "woodpecker",
     "category": "bird",
     "nameEn": "Woodpecker",
     "nameHi": "कठफोड़वा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrocopos%20major.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pileated%20Woodpecker.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Spotted%20Woodpecker.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Downy%20Woodpecker.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dendrocopos%20major.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Dendrocopos major.jpg",
-    "youtubeId": "jNQXAC9IVRw",
-    "youtubeTitle": "Woodpecker for kids"
+    "imageAttribution": "Wikimedia Commons — Dendrocopos major.jpg"
   },
   {
     "id": "hummingbird",
     "category": "bird",
     "nameEn": "Hummingbird",
     "nameHi": "चिड़चिड़िया",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ruby-throated%20hummingbird.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20hummingbird.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rufous%20hummingbird.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Broad-billed%20hummingbird.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruby-throated%20hummingbird.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Ruby-throated hummingbird.jpg",
-    "youtubeId": "L_jWHffIx5E",
-    "youtubeTitle": "Hummingbird for kids"
+    "imageAttribution": "Wikimedia Commons — Ruby-throated hummingbird.jpg"
   },
   {
     "id": "toucan",
     "category": "bird",
     "nameEn": "Toucan",
     "nameHi": "टुकन",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ramphastos%20toco.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Keel-billed%20toucan.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Channel-billed%20Toucan.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Toucan%20toco.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramphastos%20toco.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Ramphastos toco.jpg",
-    "youtubeId": "uqWZ72rJ0mM",
-    "youtubeTitle": "Toucan for kids"
+    "imageAttribution": "Wikimedia Commons — Ramphastos toco.jpg"
   },
   {
     "id": "macaw",
     "category": "bird",
     "nameEn": "Macaw",
     "nameHi": "मकाओ",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlet%20Macaw.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Blue-and-yellow%20macaw.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyacinth%20macaw.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green-winged%20macaw.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlet%20Macaw.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Scarlet Macaw.jpg",
-    "youtubeId": "nT_DQN5XmPY",
-    "youtubeTitle": "Macaw for kids"
+    "imageAttribution": "Wikimedia Commons — Scarlet Macaw.jpg"
   },
   {
     "id": "cockatoo",
     "category": "bird",
     "nameEn": "Cockatoo",
     "nameHi": "कॉकटू",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sulphur-crested%20cockatoo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Umbrella%20Cockatoo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Galah.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Major%20Mitchell%20cockatoo.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sulphur-crested%20cockatoo.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Sulphur-crested cockatoo.jpg",
-    "youtubeId": "ScMzIvxBSi4",
-    "youtubeTitle": "Cockatoo for kids"
+    "imageAttribution": "Wikimedia Commons — Sulphur-crested cockatoo.jpg"
   },
   {
     "id": "canary",
     "category": "bird",
     "nameEn": "Canary",
     "nameHi": "कैनरी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Yellow%20canary.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Atlantic%20canary.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria%20domestica.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Serinus canaria.jpg",
-    "youtubeId": "M7lc1UVf-VE",
-    "youtubeTitle": "Canary for kids"
+    "imageAttribution": "Wikimedia Commons — Serinus canaria.jpg"
   },
   {
     "id": "robin",
     "category": "bird",
     "nameEn": "Robin",
     "nameHi": "रॉबिन",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Erithacus%20rubecula.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Robin.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20robin.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Erithacus%20rubecula%202.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erithacus%20rubecula.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Erithacus rubecula.jpg",
-    "youtubeId": "aqz-KE-bpKQ",
-    "youtubeTitle": "Robin for kids"
+    "imageAttribution": "Wikimedia Commons — Erithacus rubecula.jpg"
   },
   {
     "id": "bluejay",
     "category": "bird",
     "nameEn": "Blue Jay",
     "nameHi": "ब्लू जे",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cyanocitta%20cristata.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20Jay.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Stellers%20Jay.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cyanocitta%20cristata%20Florida.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyanocitta%20cristata.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Cyanocitta cristata.jpg",
-    "youtubeId": "LXb3EKWsInQ",
-    "youtubeTitle": "Blue Jay for kids"
+    "imageAttribution": "Wikimedia Commons — Cyanocitta cristata.jpg"
   },
   {
     "id": "cardinal",
     "category": "bird",
     "nameEn": "Cardinal",
     "nameHi": "कार्डिनल",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Cardinal.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Cardinal%20male.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cardinalis%20cardinalis%20female.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Cardinal%20in%20snow.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Cardinal.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Northern Cardinal.jpg",
-    "youtubeId": "C0DPdy98e4c",
-    "youtubeTitle": "Cardinal for kids"
+    "imageAttribution": "Wikimedia Commons — Northern Cardinal.jpg"
   },
   {
     "id": "dove",
     "category": "bird",
     "nameEn": "Dove",
     "nameHi": "कबूतर शांति",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Streptopelia%20turtur.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mourning%20Dove.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20Collared%20Dove.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20dove.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Streptopelia%20turtur.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Streptopelia turtur.jpg",
-    "youtubeId": "eIho2S0ZahI",
-    "youtubeTitle": "Dove for kids"
+    "imageAttribution": "Wikimedia Commons — Streptopelia turtur.jpg"
   },
   {
     "id": "seagull",
     "category": "bird",
     "nameEn": "Seagull",
     "nameHi": "समुद्री पक्षी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Larus%20argentatus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Herring%20Gull.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ring-billed%20Gull.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Black-headed%20Gull.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Larus%20argentatus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Larus argentatus.jpg",
-    "youtubeId": "IlU-zDU6aQ0",
-    "youtubeTitle": "Seagull for kids"
+    "imageAttribution": "Wikimedia Commons — Larus argentatus.jpg"
   },
   {
     "id": "albatross",
     "category": "bird",
     "nameEn": "Albatross",
     "nameHi": "ऐल्बट्रॉस",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wandering%20albatross.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Black-browed%20albatross.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Laysan%20albatross.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Royal%20albatross.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wandering%20albatross.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Wandering albatross.jpg",
-    "youtubeId": "tgbNymZ7vqY",
-    "youtubeTitle": "Albatross for kids"
+    "imageAttribution": "Wikimedia Commons — Wandering albatross.jpg"
   },
   {
     "id": "ostrich",
     "category": "bird",
     "nameEn": "Ostrich",
     "nameHi": "शुतुरमुर्ग",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Struthio%20camelus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Ostrich.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ostrich%20male.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Struthio%20camelus%20massaicus.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Struthio%20camelus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Struthio camelus.jpg",
-    "youtubeId": "hTWKbfoikeg",
-    "youtubeTitle": "Ostrich for kids"
+    "imageAttribution": "Wikimedia Commons — Struthio camelus.jpg"
   },
   {
     "id": "emu",
     "category": "bird",
     "nameEn": "Emu",
     "nameHi": "ईमू",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromaius%20novaehollandiae.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Emu%20South%20Australia.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dromaius%20novaehollandiae%20Zoo.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Emu%20closeup.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dromaius%20novaehollandiae.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Dromaius novaehollandiae.jpg",
-    "youtubeId": "ktvTqknDobU",
-    "youtubeTitle": "Emu for kids"
+    "imageAttribution": "Wikimedia Commons — Dromaius novaehollandiae.jpg"
   },
   {
     "id": "kiwi",
     "category": "bird",
     "nameEn": "Kiwi bird",
     "nameHi": "कीवी पक्षी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/North%20Island%20Brown%20Kiwi.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx%20rowi.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20bird.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apteryx.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Apteryx.jpg",
-    "youtubeId": "YQHsXMglC9A",
-    "youtubeTitle": "Kiwi bird for kids"
+    "imageAttribution": "Wikimedia Commons — Apteryx.jpg"
   },
   {
     "id": "falcon",
     "category": "bird",
     "nameEn": "Falcon",
     "nameHi": "बाज",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peregrine%20falcon.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Kestrel.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Falcon%20in%20flight.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peregrine%20falcon.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Peregrine falcon.jpg",
-    "youtubeId": "OPf0YbXqDm0",
-    "youtubeTitle": "Falcon for kids"
+    "imageAttribution": "Wikimedia Commons — Peregrine falcon.jpg"
   },
   {
     "id": "hawk",
     "category": "bird",
     "nameEn": "Hawk",
     "nameHi": "शिकरा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red-tailed%20hawk.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cooper%20Hawk.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Harris%20Hawk.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red-tailed%20hawk.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Red-tailed hawk.jpg",
-    "youtubeId": "fJ9rUzIMcZQ",
-    "youtubeTitle": "Hawk for kids"
+    "imageAttribution": "Wikimedia Commons — Red-tailed hawk.jpg"
   },
   {
     "id": "vulture",
     "category": "bird",
     "nameEn": "Vulture",
     "nameHi": "गिद्ध",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Gyps%20fulvus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Turkey%20Vulture.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Griffon%20Vulture.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20Vulture.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gyps%20fulvus.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Gyps fulvus.jpg",
-    "youtubeId": "3JZ_D3ELwOQ",
-    "youtubeTitle": "Vulture for kids"
+    "imageAttribution": "Wikimedia Commons — Gyps fulvus.jpg"
   },
   {
     "id": "magpie",
     "category": "bird",
     "nameEn": "Magpie",
     "nameHi": "मैगपाई",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pica%20pica.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Eurasian%20Magpie.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Black-billed%20Magpie.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Australian%20Magpie.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pica%20pica.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Pica pica.jpg",
-    "youtubeId": "kJQP7kiw5Fk",
-    "youtubeTitle": "Magpie for kids"
+    "imageAttribution": "Wikimedia Commons — Pica pica.jpg"
   },
   {
     "id": "raven",
     "category": "bird",
     "nameEn": "Raven",
     "nameHi": "काला कौआ",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corax.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Raven.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Raven%20portrait.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corax%20in%20flight.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20corax.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Corvus corax.jpg",
-    "youtubeId": "RgKAFK5djSk",
-    "youtubeTitle": "Raven for kids"
+    "imageAttribution": "Wikimedia Commons — Corvus corax.jpg"
   },
   {
     "id": "starling",
     "category": "bird",
     "nameEn": "Starling",
     "nameHi": "मैना",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sturnus%20vulgaris.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/European%20Starling.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Starling%20flock.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Spotless%20Starling.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sturnus%20vulgaris.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Sturnus vulgaris.jpg",
-    "youtubeId": "60ItHLz5WEA",
-    "youtubeTitle": "Starling for kids"
+    "imageAttribution": "Wikimedia Commons — Sturnus vulgaris.jpg"
   },
   {
     "id": "myna",
     "category": "bird",
     "nameEn": "Myna",
     "nameHi": "मैना पक्षी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Acridotheres%20tristis.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20Myna.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hill%20Myna.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20myna.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Acridotheres%20tristis.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Acridotheres tristis.jpg",
-    "youtubeId": "2Vv-BfVoq4g",
-    "youtubeTitle": "Myna for kids"
+    "imageAttribution": "Wikimedia Commons — Acridotheres tristis.jpg"
   },
   {
     "id": "apple",
     "category": "fruit",
     "nameEn": "Apple",
     "nameHi": "सेब",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Apple.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Granny%20smith.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Apples.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Apple.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Red Apple.jpg",
-    "youtubeId": "hTWKbfoikeg",
-    "youtubeTitle": "Apple for kids"
+    "imageAttribution": "Wikimedia Commons — Red Apple.jpg"
   },
   {
     "id": "banana",
     "category": "fruit",
     "nameEn": "Banana",
     "nameHi": "केला",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Banana%20and%20cross%20section.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bananas%20white%20background.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cavendish%20banana.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana-Single.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Banana-Single.jpg",
-    "youtubeId": "ktvTqknDobU",
-    "youtubeTitle": "Banana for kids"
+    "imageAttribution": "Wikimedia Commons — Banana-Single.jpg"
   },
   {
     "id": "mango",
     "category": "fruit",
     "nameEn": "Mango",
     "nameHi": "आम",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mangoes%20with%20cut%20mango.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mangifera%20indica%20fruit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonso%20mango.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mangoes%20with%20cut%20mango.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Mangoes with cut mango.jpg",
-    "youtubeId": "YQHsXMglC9A",
-    "youtubeTitle": "Mango for kids"
+    "imageAttribution": "Wikimedia Commons — Mangoes with cut mango.jpg"
   },
   {
     "id": "orange",
     "category": "fruit",
     "nameEn": "Orange",
     "nameHi": "संतरा",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Orange%20fruit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Oranges.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Navel%20orange.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orange%20fruit.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Orange fruit.jpg",
-    "youtubeId": "OPf0YbXqDm0",
-    "youtubeTitle": "Orange for kids"
+    "imageAttribution": "Wikimedia Commons — Orange fruit.jpg"
   },
   {
     "id": "grape",
     "category": "fruit",
     "nameEn": "Grape",
     "nameHi": "अंगूर",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grapes%2005.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grapes%20on%20vine.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Purple%20grapes.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20grapes.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grapes%2005.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Grapes 05.jpg",
-    "youtubeId": "fJ9rUzIMcZQ",
-    "youtubeTitle": "Grape for kids"
+    "imageAttribution": "Wikimedia Commons — Grapes 05.jpg"
   },
   {
     "id": "watermelon",
     "category": "fruit",
     "nameEn": "Watermelon",
     "nameHi": "तरबूज",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon%20cross%20section.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon%20slices.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Citrullus%20lanatus.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Watermelon.jpg",
-    "youtubeId": "3JZ_D3ELwOQ",
-    "youtubeTitle": "Watermelon for kids"
+    "imageAttribution": "Wikimedia Commons — Watermelon.jpg"
   },
   {
     "id": "strawberry",
     "category": "fruit",
     "nameEn": "Strawberry",
     "nameHi": "स्ट्रॉबेरी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberry%20fruit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Garden%20strawberry.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberries.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberry%20fruit.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Strawberry fruit.jpg",
-    "youtubeId": "kJQP7kiw5Fk",
-    "youtubeTitle": "Strawberry for kids"
+    "imageAttribution": "Wikimedia Commons — Strawberry fruit.jpg"
   },
   {
     "id": "pineapple",
     "category": "fruit",
     "nameEn": "Pineapple",
     "nameHi": "अनानास",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20and%20cross%20section.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ananas%20comosus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20field.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pineapple%20and%20cross%20section.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Pineapple and cross section.jpg",
-    "youtubeId": "RgKAFK5djSk",
-    "youtubeTitle": "Pineapple for kids"
+    "imageAttribution": "Wikimedia Commons — Pineapple and cross section.jpg"
   },
   {
     "id": "papaya",
     "category": "fruit",
     "nameEn": "Papaya",
     "nameHi": "पपीता",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20cross%20section%20DW.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20cut.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Carica%20papaya.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20fruit.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Papaya%20cross%20section%20DW.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Papaya cross section DW.jpg",
-    "youtubeId": "60ItHLz5WEA",
-    "youtubeTitle": "Papaya for kids"
+    "imageAttribution": "Wikimedia Commons — Papaya cross section DW.jpg"
   },
   {
     "id": "guava",
     "category": "fruit",
     "nameEn": "Guava",
     "nameHi": "अमरूद",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20guava.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Guava%20fruits.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Psidium%20guajava%20fruit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pink%20guava.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20guava.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Common guava.jpg",
-    "youtubeId": "2Vv-BfVoq4g",
-    "youtubeTitle": "Guava for kids"
+    "imageAttribution": "Wikimedia Commons — Common guava.jpg"
   },
   {
     "id": "pomegranate",
     "category": "fruit",
     "nameEn": "Pomegranate",
     "nameHi": "अनार",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20fruit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Punica%20granatum.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20arils.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate%20fruit.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Pomegranate fruit.jpg",
-    "youtubeId": "pXRviuFVAaw",
-    "youtubeTitle": "Pomegranate for kids"
+    "imageAttribution": "Wikimedia Commons — Pomegranate fruit.jpg"
   },
   {
     "id": "cherry",
     "category": "fruit",
     "nameEn": "Cherry",
     "nameHi": "चेरी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cherries.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sweet%20cherries.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rainier%20cherries.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cherries.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Cherries.jpg",
-    "youtubeId": "e-ORhEE9VVg",
-    "youtubeTitle": "Cherry for kids"
+    "imageAttribution": "Wikimedia Commons — Cherries.jpg"
   },
   {
     "id": "peach",
     "category": "fruit",
     "nameEn": "Peach",
     "nameHi": "आड़ू",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Autumn%20Red%20peaches.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peach%20and%20cross%20section.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Prunus%20persica.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/White%20peach.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autumn%20Red%20peaches.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Autumn Red peaches.jpg",
-    "youtubeId": "CQYypEQE7q8",
-    "youtubeTitle": "Peach for kids"
+    "imageAttribution": "Wikimedia Commons — Autumn Red peaches.jpg"
   },
   {
     "id": "pear",
     "category": "fruit",
     "nameEn": "Pear",
     "nameHi": "नाशपाती",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pears.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Conference%20pear.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bartlett%20pear.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pears.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Pears.jpg",
-    "youtubeId": "jNQXAC9IVRw",
-    "youtubeTitle": "Pear for kids"
+    "imageAttribution": "Wikimedia Commons — Pears.jpg"
   },
   {
     "id": "kiwi-fruit",
     "category": "fruit",
     "nameEn": "Kiwi",
     "nameHi": "कीवी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20aka.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20fruit.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Actinidia%20deliciosa.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sliced%20kiwi.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiwi%20aka.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Kiwi aka.jpg",
-    "youtubeId": "L_jWHffIx5E",
-    "youtubeTitle": "Kiwi for kids"
+    "imageAttribution": "Wikimedia Commons — Kiwi aka.jpg"
   },
   {
     "id": "lemon",
     "category": "fruit",
     "nameEn": "Lemon",
     "nameHi": "नींबू",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lemons.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon%20cross%20section.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Lemon.jpg",
-    "youtubeId": "uqWZ72rJ0mM",
-    "youtubeTitle": "Lemon for kids"
+    "imageAttribution": "Wikimedia Commons — Lemon.jpg"
   },
   {
     "id": "coconut",
     "category": "fruit",
     "nameEn": "Coconut",
     "nameHi": "नारियल",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20cross-section.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20cut.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20palm%20fruit.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20cross-section.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Coconut cross-section.jpg",
-    "youtubeId": "nT_DQN5XmPY",
-    "youtubeTitle": "Coconut for kids"
+    "imageAttribution": "Wikimedia Commons — Coconut cross-section.jpg"
   },
   {
     "id": "avocado",
     "category": "fruit",
     "nameEn": "Avocado",
     "nameHi": "एवोकाडो",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20with%20seed.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hass%20avocado.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20cut.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20with%20seed.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Avocado with seed.jpg",
-    "youtubeId": "ScMzIvxBSi4",
-    "youtubeTitle": "Avocado for kids"
+    "imageAttribution": "Wikimedia Commons — Avocado with seed.jpg"
   },
   {
     "id": "blueberry",
     "category": "fruit",
     "nameEn": "Blueberry",
     "nameHi": "ब्लूबेरी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Blueberries.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Vaccinium%20corymbosum.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wild%20blueberries.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blueberries.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Blueberries.jpg",
-    "youtubeId": "M7lc1UVf-VE",
-    "youtubeTitle": "Blueberry for kids"
+    "imageAttribution": "Wikimedia Commons — Blueberries.jpg"
   },
   {
     "id": "raspberry",
     "category": "fruit",
     "nameEn": "Raspberry",
     "nameHi": "रास्पबेरी",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20on%20bush.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberries.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rubus%20idaeus.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20raspberries.jpg?width=900"
+    ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raspberry%20on%20bush.jpg?width=900",
-    "imageAttribution": "Wikimedia Commons — Raspberry on bush.jpg",
-    "youtubeId": "aqz-KE-bpKQ",
-    "youtubeTitle": "Raspberry for kids"
+    "imageAttribution": "Wikimedia Commons — Raspberry on bush.jpg"
   }
 ]
